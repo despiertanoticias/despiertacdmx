@@ -1,11 +1,11 @@
 {
   "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "06:20 h",
+  "actualizado": "18:15 h",
   "clima": {
     "ahora": 6,
     "max": 12,
     "min": 4,
-    "texto": "Sábado nublado, frío y con lluvias fuertes por la primera tormenta invernal: mínima de 4 a 6 °C y máxima de 10 a 12 °C, rachas de viento de 30 a 50 km/h y posible nieve o aguanieve por encima de 2,800 metros (vía Uno TV). Protección Civil mantiene alerta naranja por frío en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, y amarilla en Azcapotzalco, Coyoacán, GAM, Iztapalapa, Miguel Hidalgo y Tláhuac (vía Maya Comunicación).",
+    "texto": "Tarde fría y lluviosa por la primera tormenta invernal: alerta naranja por lluvias en las 16 alcaldías para el sábado y la madrugada del domingo, y nieve en el Picacho-Ajusco, cuyo parque cerró (vía El Financiero). De las 20:00 h del sábado a las 9:00 h del domingo hay alertas amarilla y naranja por frío en 11 alcaldías; en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Tlalpan se esperan de 1 a 3 °C con heladas (vía El Economista).",
     "aire": "Reporte de las 5:00 h: calidad del aire buena y riesgo bajo en todas las estaciones con datos de la CDMX y el Edomex (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No",
@@ -16,7 +16,7 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Marcha de seguridad en todas las líneas por la lluvia este sábado (vía El Heraldo de México)",
+      "estado": "Línea 8 sin servicio entre Coyuya y Escuadrón 201 por revisión del sistema eléctrico, con servicios provisionales Garibaldi–Santa Anita y Atlalilco–Constitución de 1917; marcha de seguridad en todas las líneas por la lluvia. La Línea 9 dará servicio hasta la 1:30 h por el Flow Fest (vía Publimetro y SDP Noticias)",
       "nivel": "warn"
     },
     {
