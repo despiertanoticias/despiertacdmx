@@ -1,12 +1,12 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "18:15 h",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": 6,
-    "max": 12,
+    "max": 17,
     "min": 4,
-    "texto": "Tarde fría y lluviosa por la primera tormenta invernal: alerta naranja por lluvias en las 16 alcaldías para el sábado y la madrugada del domingo, y nieve en el Picacho-Ajusco, cuyo parque cerró (vía El Financiero). De las 20:00 h del sábado a las 9:00 h del domingo hay alertas amarilla y naranja por frío en 11 alcaldías; en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Tlalpan se esperan de 1 a 3 °C con heladas (vía El Economista).",
-    "aire": "Reporte de las 5:00 h: calidad del aire buena y riesgo bajo en todas las estaciones con datos de la CDMX y el Edomex (vía Infobae)",
+    "texto": "Domingo nublado y frío, con bancos de niebla por la mañana y lluvias aisladas de 0.1 a 5 mm por la tarde; vientos de 10 a 20 km/h con rachas de hasta 40 km/h (SMN, vía N+ y Uno TV). La tormenta invernal se debilita, pero la SGIRPC avisó que la nieve podría permanecer hasta la mañana en cumbres de más de 2,800 m, como el Ajusco. Para el lunes no se esperan lluvias.",
+    "aire": "Reporte de las 5:00 h: calidad del aire buena y riesgo bajo en las estaciones con datos de la CDMX y el Edomex (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No",
     "contingencia_estado": "ok"
@@ -16,33 +16,45 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Línea 8 sin servicio entre Coyuya y Escuadrón 201 por revisión del sistema eléctrico, con servicios provisionales Garibaldi–Santa Anita y Atlalilco–Constitución de 1917; marcha de seguridad en todas las líneas por la lluvia. La Línea 9 dará servicio hasta la 1:30 h por el Flow Fest (vía Publimetro y SDP Noticias)",
+      "estado": "Último reporte (sábado): Línea 8 sin servicio entre Coyuya y Escuadrón 201 por revisión del sistema eléctrico, con servicios provisionales Garibaldi–Santa Anita y Atlalilco–Constitución de 1917. No se encontró un reporte actualizado para este domingo (vía Publimetro y SDP Noticias)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Goma (L2) sin servicio hacia Tepalcates hasta este 28 de noviembre, según el último reporte; por el Bolo Fest se recomienda llegar en Metro o Metrobús a Reforma (vía Teleurban/Infobae y Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Sin reporte actualizado para este domingo. El colectivo Hasta Encontrarles estará a las 10:00 h en la estación Avenida Talismán (vía N+)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cierres en Paseo de la Reforma desde las 15:00 h por el Bolo Fest (Ángel a Monumento a la Revolución); alternativas: Circuito Interior, Eje 1 Norte, Chapultepec, Río de la Loza, Eje Central y Arcos de Belén. Posibles encharcamientos por lluvia",
+      "estado": "Posibles encharcamientos y niebla por la mañana; accesos restringidos al Ajusco, Nevado de Toluca y Paso de Cortés por la nieve. Partido Cruz Azul–León en el Estadio Banorte",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Sabatino (cuarto sábado)",
-    "color": "#6b7280",
-    "placas": "De 5:00 a 22:00 h no circulan holograma 2 (todas las terminaciones), holograma 1 con placa par (0, 2, 4, 6 y 8) y foráneos sin verificación; circulan holograma 0 y 00 y holograma 1 con placa impar (vía Récord)"
+    "engomado": "Domingo: circulan todos",
+    "color": "#16a34a",
+    "placas": "No aplica el Hoy No Circula; circulan todos los vehículos en la CDMX y el Edomex, salvo contingencia ambiental (vía El Congresista)"
   },
   "marchas": [
     {
+      "hora": "08:00",
+      "texto": "Iztacalco: sexta Caminata Deportiva por la Vida de la Organización Popular Francisco Villa, desde Zapotla 29, col. División del Norte (vía N+)"
+    },
+    {
+      "hora": "10:00",
+      "texto": "GAM: colectivo Hasta Encontrarles concluye un mural en la estación Avenida Talismán del Metrobús (vía N+)"
+    },
+    {
+      "hora": "11:00",
+      "texto": "Cuauhtémoc: Mexicanos con Ucrania, concentración por el Holodomor en la Fuente de las Américas, Alameda Central (vía N+)"
+    },
+    {
       "hora": "15:00",
-      "texto": "Bolo Fest, desfile navideño: del Ángel de la Independencia al Monumento a la Revolución por Reforma, con 2,221 policías de la SSC (vía Maya Comunicación). No se encontró la agenda de marchas de la SSC para este sábado"
+      "texto": "Iztapalapa: rodada de Malvados Stunt desde la Cabeza de Juárez. En total, la SSC prevé una caravana, una marcha, seis concentraciones y ocho rodadas ciclistas (vía N+)"
     }
   ]
 }

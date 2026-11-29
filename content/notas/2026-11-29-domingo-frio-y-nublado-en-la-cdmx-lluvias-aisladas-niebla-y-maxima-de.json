@@ -1,0 +1,22 @@
+{
+  "titulo": "Domingo frío y nublado en la CDMX: lluvias aisladas, niebla y máxima de hasta 17 grados",
+  "seccion": "ciudad",
+  "fecha": "2026-11-29T06:38",
+  "resumen": "El Servicio Meteorológico Nacional prevé para este domingo cielo nublado con bancos de niebla por la mañana y lluvias aisladas de 0.1 a 5 milímetros por la tarde, con una mínima de 4 a 6 grados y una máxima de 15 a 17 grados en la capital. La tormenta invernal se debilita y se convierte en vaguada, aunque la SGIRPC avisó que la nieve podría permanecer hasta la mañana en cumbres de más de 2,800 metros, como el Ajusco. Protección Civil recomienda vestirse en capas y no usar braseros en espacios cerrados; para el lunes no se esperan lluvias.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "N+",
+      "enlace": "https://www.nmas.com.mx/ciudad-de-mexico/clima/pronostico-del-tiempo/va-estar-nevando-cdmx-hoy-domingo-29-de-noviembre-nieve-efectos-tormenta-invernal-2026/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/clima-cdmx-hoy-29-de-noviembre-2026-seguira-el-ambiente-frio-este-domingo-acompanado-de-lluvias-y-niebla/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
