@@ -1,11 +1,11 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 6,
     "max": 17,
     "min": 4,
-    "texto": "Domingo nublado y frío, con bancos de niebla por la mañana y lluvias aisladas de 0.1 a 5 mm por la tarde; vientos de 10 a 20 km/h con rachas de hasta 40 km/h (SMN, vía N+ y Uno TV). La tormenta invernal se debilita, pero la SGIRPC avisó que la nieve podría permanecer hasta la mañana en cumbres de más de 2,800 m, como el Ajusco. Para el lunes no se esperan lluvias.",
+    "texto": "Domingo frío con máxima de 16 a 18 °C, cielo nublado y lluvias aisladas de 0.1 a 5 mm (SMN, vía MVS e Infobae). Para la madrugada y el amanecer del lunes 30, la SGIRPC activó alerta naranja en Milpa Alta y Tlalpan por heladas de 1 a 3 °C (00:00 a 08:00 h) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco, de 4 a 6 °C. Hoy, Belvedere Ajusco registró 5.1 °C (vía N+).",
     "aire": "Reporte de las 5:00 h: calidad del aire buena y riesgo bajo en las estaciones con datos de la CDMX y el Edomex (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No",
@@ -16,45 +16,45 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Último reporte (sábado): Línea 8 sin servicio entre Coyuya y Escuadrón 201 por revisión del sistema eléctrico, con servicios provisionales Garibaldi–Santa Anita y Atlalilco–Constitución de 1917. No se encontró un reporte actualizado para este domingo (vía Publimetro y SDP Noticias)",
+      "estado": "La Línea 8 reanudó su servicio el sábado tras la suspensión parcial entre Coyuya y Escuadrón 201 (vía adn40). Este domingo, trenes con marcha de seguridad por lluvia, que reduce la velocidad (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Sin reporte actualizado para este domingo. El colectivo Hasta Encontrarles estará a las 10:00 h en la estación Avenida Talismán (vía N+)",
-      "nivel": "ok"
+      "estado": "Línea 7 sin servicio de Hidalgo a Campo Marte por el Ciclotón y Línea 4 con desvío; estación Ing. Eduardo Molina sin servicio (vía Maya Comunicación)",
+      "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Posibles encharcamientos y niebla por la mañana; accesos restringidos al Ajusco, Nevado de Toluca y Paso de Cortés por la nieve. Partido Cruz Azul–León en el Estadio Banorte",
+      "estado": "Caravana del EZLN entra por la autopista México-Puebla (Ermita Zaragoza, Iztapalapa) rumbo al INPI en Xoco; Cruz Azul–León a las 21:00 h en el Estadio Banorte y Flow Fest en el Autódromo. Lunes con posibles heladas en zonas altas",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
     "engomado": "Domingo: circulan todos",
     "color": "#16a34a",
-    "placas": "No aplica el Hoy No Circula; circulan todos los vehículos en la CDMX y el Edomex, salvo contingencia ambiental (vía El Congresista)"
+    "placas": "Hoy domingo circulan todos. Mañana lunes 30 no circulan engomado amarillo, placas 5 y 6 (vía Maya Comunicación)"
   },
   "marchas": [
     {
       "hora": "08:00",
-      "texto": "Iztacalco: sexta Caminata Deportiva por la Vida de la Organización Popular Francisco Villa, desde Zapotla 29, col. División del Norte (vía N+)"
-    },
-    {
-      "hora": "10:00",
-      "texto": "GAM: colectivo Hasta Encontrarles concluye un mural en la estación Avenida Talismán del Metrobús (vía N+)"
+      "texto": "Iztacalco: sexta Caminata Deportiva por la Vida de la Organización Popular Francisco Villa, desde Zapotla 29 (vía Publimetro)"
     },
     {
       "hora": "11:00",
-      "texto": "Cuauhtémoc: Mexicanos con Ucrania, concentración por el Holodomor en la Fuente de las Américas, Alameda Central (vía N+)"
+      "texto": "Cuauhtémoc: Mexicanos con Ucrania en la Fuente de las Américas y Plataforma de Solidaridad con Palestina en el Hemiciclo a Juárez, con encuentro musical a las 14:00 (vía Publimetro)"
     },
     {
-      "hora": "15:00",
-      "texto": "Iztapalapa: rodada de Malvados Stunt desde la Cabeza de Juárez. En total, la SSC prevé una caravana, una marcha, seis concentraciones y ocho rodadas ciclistas (vía N+)"
+      "hora": "12:00",
+      "texto": "Cuauhtémoc: Hijas de la Cannabis en Plaza Tlaxcoaque; a las 11:00, Colectiva Hilos en la Glorieta del Ahuehuete y el Jardín Hidalgo de Coyoacán (vía Publimetro)"
+    },
+    {
+      "hora": "Todo el día",
+      "texto": "Caravana del EZLN (aforo estimado de 1,500) desde la autopista México-Puebla, Iztapalapa, hacia el INPI en Xoco, Benito Juárez; hora de llegada sin confirmar (vía Infobae y Publimetro)"
     }
   ]
 }

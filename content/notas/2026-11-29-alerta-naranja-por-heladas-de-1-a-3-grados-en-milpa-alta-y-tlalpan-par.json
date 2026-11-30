@@ -1,0 +1,18 @@
+{
+  "titulo": "Alerta naranja por heladas de 1 a 3 grados en Milpa Alta y Tlalpan para la madrugada del lunes",
+  "seccion": "ciudad",
+  "fecha": "2026-11-29T18:39",
+  "resumen": "La SGIRPC activó alertas por frío para la madrugada y el amanecer del lunes 30 de noviembre: naranja en Milpa Alta y Tlalpan, con 1 a 3 °C y heladas entre las 00:00 y las 08:00 horas, y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco, con 4 a 6 °C. Este domingo, la estación Belvedere Ajusco registró 5.1 °C, Santa Fe 5.4 °C y Ecoguardas 6.7 °C, según N+.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "N+",
+      "enlace": "https://www.nmas.com.mx/ciudad-de-mexico/clima/pronostico-del-tiempo/baja-temperatura-cdmx-5-grados-esta-es-alcaldia-clima-extremo-hoy-29-de-noviembre-2026/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
