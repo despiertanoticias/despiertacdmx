@@ -1,12 +1,12 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Lunes 30 de noviembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": 6,
-    "max": 17,
-    "min": 4,
-    "texto": "Domingo frío con máxima de 16 a 18 °C, cielo nublado y lluvias aisladas de 0.1 a 5 mm (SMN, vía MVS e Infobae). Para la madrugada y el amanecer del lunes 30, la SGIRPC activó alerta naranja en Milpa Alta y Tlalpan por heladas de 1 a 3 °C (00:00 a 08:00 h) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco, de 4 a 6 °C. Hoy, Belvedere Ajusco registró 5.1 °C (vía N+).",
-    "aire": "Reporte de las 5:00 h: calidad del aire buena y riesgo bajo en las estaciones con datos de la CDMX y el Edomex (vía Infobae)",
+    "max": 23,
+    "min": 1,
+    "texto": "Lunes con mañana nublada, niebla y mínima de 1 a 3 °C, sobre todo en zonas altas; tarde con máxima de 21 a 23 °C y sin lluvias, viento de 10 a 20 km/h con rachas de 35 km/h (SMN, vía Uno TV). La SGIRPC mantiene alerta naranja en Milpa Alta y Tlalpan y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco.",
+    "aire": "Reporte de las 5:00 h: calidad del aire aceptable y riesgo moderado en la CDMX y el Edomex; la mayoría de las estaciones en nivel bueno (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No",
     "contingencia_estado": "ok"
@@ -16,45 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "La Línea 8 reanudó su servicio el sábado tras la suspensión parcial entre Coyuya y Escuadrón 201 (vía adn40). Este domingo, trenes con marcha de seguridad por lluvia, que reduce la velocidad (vía Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Inició servicio con normalidad a las 5:00 h, según el propio Metro (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 7 sin servicio de Hidalgo a Campo Marte por el Ciclotón y Línea 4 con desvío; estación Ing. Eduardo Molina sin servicio (vía Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Inició servicio a las 4:30 h sin incidencias reportadas al arranque (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Caravana del EZLN entra por la autopista México-Puebla (Ermita Zaragoza, Iztapalapa) rumbo al INPI en Xoco; Cruz Azul–León a las 21:00 h en el Estadio Banorte y Flow Fest en el Autódromo. Lunes con posibles heladas en zonas altas",
+      "estado": "Caravana del EZLN de la autopista México-Puebla (Ermita Zaragoza, Iztapalapa) al INPI en Xoco durante el día; marcha de PILARES a las 10:00 de Barranca del Muerto a Olivo 39 (Álvaro Obregón). Niebla y frío al amanecer",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Domingo: circulan todos",
-    "color": "#16a34a",
-    "placas": "Hoy domingo circulan todos. Mañana lunes 30 no circulan engomado amarillo, placas 5 y 6 (vía Maya Comunicación)"
+    "engomado": "Amarillo",
+    "color": "#eab308",
+    "placas": "Hoy lunes no circulan los autos con engomado amarillo, placas terminadas en 5 y 6, con holograma 1 y 2 (vía Publimetro y Heraldo de México)"
   },
   "marchas": [
     {
-      "hora": "08:00",
-      "texto": "Iztacalco: sexta Caminata Deportiva por la Vida de la Organización Popular Francisco Villa, desde Zapotla 29 (vía Publimetro)"
+      "hora": "08:45",
+      "texto": "GAM: Comité de Lucha de la ESE y colectivos de búsqueda pegan fichas en la ENCB Zacatenco, Av. Wilfrido Massieu 399 (vía SinEmbargo)"
+    },
+    {
+      "hora": "09:30",
+      "texto": "Cuauhtémoc: Colectiva Tonantzi en Dr. Río de la Loza y Dr. Vértiz, colonia Doctores (vía SinEmbargo)"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Álvaro Obregón: marcha de la Asamblea General de PILARES de Barranca del Muerto 24 a la Sectei, Olivo 39; unas 150 personas (vía SinEmbargo)"
     },
     {
       "hora": "11:00",
-      "texto": "Cuauhtémoc: Mexicanos con Ucrania en la Fuente de las Américas y Plataforma de Solidaridad con Palestina en el Hemiciclo a Juárez, con encuentro musical a las 14:00 (vía Publimetro)"
+      "texto": "Cuauhtémoc: Movimiento de Unificación y Lucha Triqui Independiente en la Secretaría de Gobierno, Plaza de la Constitución 1 (vía SinEmbargo)"
     },
     {
       "hora": "12:00",
-      "texto": "Cuauhtémoc: Hijas de la Cannabis en Plaza Tlaxcoaque; a las 11:00, Colectiva Hilos en la Glorieta del Ahuehuete y el Jardín Hidalgo de Coyoacán (vía Publimetro)"
+      "texto": "Jubilados de Luz y Fuerza en Insurgentes Sur 1931 (Álvaro Obregón) y SUTIEMS en la Junta Local de Conciliación, Río de la Loza 68 (vía SinEmbargo)"
     },
     {
       "hora": "Todo el día",
-      "texto": "Caravana del EZLN (aforo estimado de 1,500) desde la autopista México-Puebla, Iztapalapa, hacia el INPI en Xoco, Benito Juárez; hora de llegada sin confirmar (vía Infobae y Publimetro)"
+      "texto": "Caravana del EZLN (unas 1,500 personas) de la autopista México-Puebla, Iztapalapa, al INPI en Xoco, Benito Juárez (vía SinEmbargo y N+)"
     }
   ]
 }
