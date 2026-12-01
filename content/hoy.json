@@ -1,11 +1,11 @@
 {
   "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": 6,
     "max": 23,
     "min": 1,
-    "texto": "Lunes con mañana nublada, niebla y mínima de 1 a 3 °C, sobre todo en zonas altas; tarde con máxima de 21 a 23 °C y sin lluvias, viento de 10 a 20 km/h con rachas de 35 km/h (SMN, vía Uno TV). La SGIRPC mantiene alerta naranja en Milpa Alta y Tlalpan y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco.",
+    "texto": "Lunes con mínima de 1 a 3 °C al amanecer y tarde templada sin lluvias. Para el martes 1 de diciembre el SMN prevé en la CDMX mínima de 7 a 9 °C, máxima de 20 a 22 °C, sin lluvia y viento de 10 a 20 km/h con rachas de 30 km/h (vía Ámbito). La SGIRPC mantuvo alerta naranja en Milpa Alta y Tlalpan y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco.",
     "aire": "Reporte de las 5:00 h: calidad del aire aceptable y riesgo moderado en la CDMX y el Edomex; la mayoría de las estaciones en nivel bueno (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No",
@@ -16,7 +16,7 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició servicio con normalidad a las 5:00 h, según el propio Metro (vía Infobae)",
+      "estado": "Activó su protocolo sísmico en las 12 líneas tras la alerta de las 7:36 h y desalojó trenes de forma preventiva; reanudó sin daños reportados (vía N+ y Ámbito)",
       "nivel": "ok"
     },
     {
@@ -30,7 +30,7 @@
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Caravana del EZLN de la autopista México-Puebla (Ermita Zaragoza, Iztapalapa) al INPI en Xoco durante el día; marcha de PILARES a las 10:00 de Barranca del Muerto a Olivo 39 (Álvaro Obregón). Niebla y frío al amanecer",
+      "estado": "Caravana del EZLN de la México-Puebla (Iztapalapa) al INPI en Xoco; bloqueo en la colonia Doctores (Dr. Río de la Loza y Dr. Vértiz) y marcha en Congreso de la Unión por la mañana. Sin daños en vialidades tras el sismo, según la SSC",
       "nivel": "warn"
     }
   ],
@@ -47,6 +47,10 @@
     {
       "hora": "09:30",
       "texto": "Cuauhtémoc: Colectiva Tonantzi en Dr. Río de la Loza y Dr. Vértiz, colonia Doctores (vía SinEmbargo)"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Venustiano Carranza: manifestación de Congreso de la Unión y Fray Servando hacia Emiliano Zapata; afectó Lorenzo Boturini y Eduardo Molina (vía N+)"
     },
     {
       "hora": "10:00",
