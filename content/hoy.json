@@ -1,13 +1,13 @@
 {
-  "fecha": "Lunes 30 de noviembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
     "ahora": 6,
-    "max": 23,
-    "min": 1,
-    "texto": "Lunes con mínima de 1 a 3 °C al amanecer y tarde templada sin lluvias. Para el martes 1 de diciembre el SMN prevé en la CDMX mínima de 7 a 9 °C, máxima de 20 a 22 °C, sin lluvia y viento de 10 a 20 km/h con rachas de 30 km/h (vía Ámbito). La SGIRPC mantuvo alerta naranja en Milpa Alta y Tlalpan y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco.",
-    "aire": "Reporte de las 5:00 h: calidad del aire aceptable y riesgo moderado en la CDMX y el Edomex; la mayoría de las estaciones en nivel bueno (vía Infobae)",
-    "aire_estado": "ok",
+    "max": 24,
+    "min": 6,
+    "texto": "Martes de mañana fría y tarde templada: el SMN prevé mínima de 6 a 8 °C y máxima de 22 a 24 °C, cielo parcialmente nublado, sin lluvia y viento de 5 a 15 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (hasta 1 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía El Financiero).",
+    "aire": "Reporte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; nivel malo en Azcapotzalco, Tultitlán y Coacalco (vía Infobae)",
+    "aire_estado": "bad",
     "contingencia": "No",
     "contingencia_estado": "ok"
   },
@@ -16,57 +16,61 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Activó su protocolo sísmico en las 12 líneas tras la alerta de las 7:36 h y desalojó trenes de forma preventiva; reanudó sin daños reportados (vía N+ y Ámbito)",
+      "estado": "Todas las estaciones abrieron con normalidad a las 5:00 h, según su cuenta oficial (vía Infobae)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició servicio a las 4:30 h sin incidencias reportadas al arranque (vía Infobae)",
-      "nivel": "ok"
+      "estado": "Sin servicio en Campo Marte (L7, ambos sentidos), Ing. Eduardo Molina (L4 Ruta Sur) y Goma (L2, dirección Tepalcates) por mantenimiento (vía Infobae)",
+      "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Caravana del EZLN de la México-Puebla (Iztapalapa) al INPI en Xoco; bloqueo en la colonia Doctores (Dr. Río de la Loza y Dr. Vértiz) y marcha en Congreso de la Unión por la mañana. Sin daños en vialidades tras el sismo, según la SSC",
+      "estado": "Marcha de trabajadores y jubilados del IMSS del CMN Siglo XXI a Reforma 476 a las 15:00 h; por la noche, marcha del Ángel al Monumento a la Revolución y concentración feminista en el Ángel y el Zócalo",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Amarillo",
-    "color": "#eab308",
-    "placas": "Hoy lunes no circulan los autos con engomado amarillo, placas terminadas en 5 y 6, con holograma 1 y 2 (vía Publimetro y Heraldo de México)"
+    "engomado": "Rosa",
+    "color": "#ec4899",
+    "placas": "Hoy martes no circulan los autos con engomado rosa, placas terminadas en 7 y 8, con holograma 1 y 2 (vía Expansión)"
   },
   "marchas": [
     {
-      "hora": "08:45",
-      "texto": "GAM: Comité de Lucha de la ESE y colectivos de búsqueda pegan fichas en la ENCB Zacatenco, Av. Wilfrido Massieu 399 (vía SinEmbargo)"
+      "hora": "06:00",
+      "texto": "Tlalpan: rodada del grupo Ciclópolis de Miguel Ángel de Quevedo 287 rumbo a la carretera Picacho-Ajusco (vía N+)"
     },
     {
-      "hora": "09:30",
-      "texto": "Cuauhtémoc: Colectiva Tonantzi en Dr. Río de la Loza y Dr. Vértiz, colonia Doctores (vía SinEmbargo)"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Venustiano Carranza: manifestación de Congreso de la Unión y Fray Servando hacia Emiliano Zapata; afectó Lorenzo Boturini y Eduardo Molina (vía N+)"
+      "hora": "09:00",
+      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (vía N+ e Infobae)"
     },
     {
       "hora": "10:00",
-      "texto": "Álvaro Obregón: marcha de la Asamblea General de PILARES de Barranca del Muerto 24 a la Sectei, Olivo 39; unas 150 personas (vía SinEmbargo)"
+      "texto": "Cuauhtémoc: Frente Nacional de Recuperación de Pensiones del Seguro Social frente al IMSS, Reforma 476 (vía Infobae)"
     },
     {
-      "hora": "11:00",
-      "texto": "Cuauhtémoc: Movimiento de Unificación y Lucha Triqui Independiente en la Secretaría de Gobierno, Plaza de la Constitución 1 (vía SinEmbargo)"
+      "hora": "10:00",
+      "texto": "Álvaro Obregón: protesta contra la posible llegada de pandas en la sección consular de la Embajada de China, Tizapán San Ángel (vía Infobae)"
     },
     {
-      "hora": "12:00",
-      "texto": "Jubilados de Luz y Fuerza en Insurgentes Sur 1931 (Álvaro Obregón) y SUTIEMS en la Junta Local de Conciliación, Río de la Loza 68 (vía SinEmbargo)"
+      "hora": "13:00",
+      "texto": "Iztapalapa: familiares de una víctima de feminicidio en los juzgados del Reclusorio Oriente (vía Infobae)"
     },
     {
-      "hora": "Todo el día",
-      "texto": "Caravana del EZLN (unas 1,500 personas) de la autopista México-Puebla, Iztapalapa, al INPI en Xoco, Benito Juárez (vía SinEmbargo y N+)"
+      "hora": "15:00",
+      "texto": "Cuauhtémoc: marcha de trabajadores y jubilados del IMSS (unas 500 personas) del CMN Siglo XXI, Av. Cuauhtémoc 330, a Reforma 476 (vía Infobae y N+)"
+    },
+    {
+      "hora": "17:00",
+      "texto": "Tlalpan: habitantes de San Miguel Topilejo en la carretera federal a Cuernavaca, km 36.5 (vía Infobae)"
+    },
+    {
+      "hora": "19:00",
+      "texto": "Marcha silenciosa por el Día Mundial del Sida del Ángel al Monumento a la Revolución, y Encuentro Nacional Feminista en el Ángel y el Zócalo (vía Infobae y N+)"
     }
   ]
 }
