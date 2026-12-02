@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street operará 23 horas al día a partir del 6 de diciembre",
+  "seccion": "economia",
+  "fecha": "2026-12-02T06:27",
+  "resumen": "La Bolsa de Nueva York, el Nasdaq y NYSE Arca ampliarán su horario de negociación a 23 horas diarias de lunes a viernes desde el 6 de diciembre. La nueva sesión nocturna irá de las 21:00 a las 4:00 horas del este de Estados Unidos, con una pausa de una hora.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Excélsior",
+      "enlace": "https://www.excelsior.com.mx/opinion/el-contador/contador-2-diciembre-2026"
+    },
+    {
+      "medio": "Euronews",
+      "enlace": "https://es.euronews.com/business/2026/08/18/nasdaq-confirma-negociacion-23-horas-desde-diciembre-con-nueva-sesion-nocturna"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

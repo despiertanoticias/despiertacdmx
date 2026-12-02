@@ -1,11 +1,11 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 6,
-    "max": 24,
-    "min": 6,
-    "texto": "Martes de mañana fría y tarde templada: el SMN prevé mínima de 6 a 8 °C y máxima de 22 a 24 °C, cielo parcialmente nublado, sin lluvia y viento de 5 a 15 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (hasta 1 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía El Financiero). Para la madrugada del miércoles 2 se repite la alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en las mismas cinco alcaldías (4 a 6 °C), de 1:00 a 8:00 h (vía Crónica).",
+    "ahora": 7,
+    "max": 25,
+    "min": 7,
+    "texto": "Miércoles de mañana fría y tarde templada: el SMN prevé mínima de 7 a 9 °C y máxima de 23 a 25 °C, cielo parcialmente nublado con bruma, sin lluvia y viento de 10 a 20 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía Crónica).",
     "aire": "Reporte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; nivel malo en Azcapotzalco, Tultitlán y Coacalco (vía Infobae)",
     "aire_estado": "bad",
     "contingencia": "No",
@@ -16,61 +16,57 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Abrió todas sus estaciones a las 5:00 h. Por la tarde, un hombre murió tras caer dentro de la estación Calle 11 (L12); el acceso poniente se restringió un tiempo y la estación ya opera con normalidad (vía Infobae y N+)",
+      "estado": "Inició servicio a las 5:00 h con todas sus estaciones abiertas, según el STC (vía Infobae)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Reporte de las 11:14 h: sin servicio en Campo Marte (L7, ambos sentidos), Ing. Eduardo Molina (L4 Ruta Sur, ambos sentidos) y Goma (L2, dirección Tepalcates) (vía Infobae)",
-      "nivel": "warn"
+      "estado": "Inició servicio a las 4:30 h; sin cierres reportados en el corte de la mañana (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Marcha de trabajadores y jubilados del IMSS del CMN Siglo XXI a Reforma 476 desde las 15:00 h; a las 19:00 h, marcha silenciosa por el Día Mundial del Sida del Ángel al Monumento a la Revolución. Alternativas: Circuito Interior, Eje Central, Viaducto y Av. Chapultepec (vía Excélsior)",
+      "estado": "Posibles afectaciones en el Centro Histórico, la Suprema Corte, la Secretaría de Gobierno, la Cámara de Diputados y el Zócalo por concentraciones; el EZLN y madres buscadoras se reúnen en el INPI, Xoco (vía Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rosa",
-    "color": "#ec4899",
-    "placas": "Hoy martes no circulan los autos con engomado rosa, placas terminadas en 7 y 8, con holograma 1 y 2 (vía Expansión)"
+    "engomado": "Rojo",
+    "color": "#dc2626",
+    "placas": "Hoy miércoles no circulan los autos con engomado rojo, placas terminadas en 3 y 4, con holograma 1 y 2, de 5:00 a 22:00 h (vía Expansión)"
   },
   "marchas": [
     {
-      "hora": "06:00",
-      "texto": "Tlalpan: rodada del grupo Ciclópolis de Miguel Ángel de Quevedo 287 rumbo a la carretera Picacho-Ajusco (vía N+)"
+      "hora": "08:00",
+      "texto": "Cuauhtémoc: trabajadores activos y jubilados del IMSS (unas 120 personas) en la Plaza del Seminario, Centro Histórico (vía Infobae)"
     },
     {
       "hora": "09:00",
-      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (vía N+ e Infobae)"
+      "texto": "Cuauhtémoc: trabajadores de la CFE (unas 150 personas) en la Suprema Corte, Pino Suárez 2 (vía Infobae)"
+    },
+    {
+      "hora": "09:00",
+      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (vía Infobae)"
+    },
+    {
+      "hora": "09:30",
+      "texto": "Cuauhtémoc: familiares de una víctima de un hecho de tránsito en los Juzgados Penales, colonia Doctores (vía Infobae)"
     },
     {
       "hora": "10:00",
-      "texto": "Cuauhtémoc: Frente Nacional de Recuperación de Pensiones del Seguro Social frente al IMSS, Reforma 476 (vía Infobae)"
+      "texto": "Cuauhtémoc: extrabajadores de la Ruta 100 (unas 150 personas) en la Secretaría de Gobierno, Centro Histórico (vía Infobae)"
     },
     {
-      "hora": "10:00",
-      "texto": "Álvaro Obregón: protesta contra la posible llegada de pandas en la sección consular de la Embajada de China, Tizapán San Ángel (vía Infobae)"
-    },
-    {
-      "hora": "13:00",
-      "texto": "Iztapalapa: familiares de una víctima de feminicidio en los juzgados del Reclusorio Oriente (vía Infobae)"
-    },
-    {
-      "hora": "15:00",
-      "texto": "Cuauhtémoc: marcha de trabajadores y jubilados del IMSS (unas 500 personas) del CMN Siglo XXI, Av. Cuauhtémoc 330, a Reforma 476 (vía Infobae y N+)"
+      "hora": "Todo el día",
+      "texto": "Benito Juárez: EZLN y madres buscadoras (unas 1,500 personas) en el INPI, Xoco; colectivo Dignidad Politécnica en la Secretaría de Hacienda (vía Infobae)"
     },
     {
       "hora": "17:00",
-      "texto": "Tlalpan: habitantes de San Miguel Topilejo en la carretera federal a Cuernavaca, km 36.5 (vía Infobae)"
-    },
-    {
-      "hora": "19:00",
-      "texto": "Marcha silenciosa por el Día Mundial del Sida del Ángel al Monumento a la Revolución, y Encuentro Nacional Feminista en el Ángel y el Zócalo (vía Infobae y N+)"
+      "texto": "Cuauhtémoc: Movimiento Sin Techo en la Secretaría de Gobierno, Centro Histórico (vía Infobae)"
     }
   ]
 }
