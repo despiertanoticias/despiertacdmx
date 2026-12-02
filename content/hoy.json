@@ -1,11 +1,11 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": 6,
     "max": 24,
     "min": 6,
-    "texto": "Martes de mañana fría y tarde templada: el SMN prevé mínima de 6 a 8 °C y máxima de 22 a 24 °C, cielo parcialmente nublado, sin lluvia y viento de 5 a 15 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (hasta 1 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía El Financiero).",
+    "texto": "Martes de mañana fría y tarde templada: el SMN prevé mínima de 6 a 8 °C y máxima de 22 a 24 °C, cielo parcialmente nublado, sin lluvia y viento de 5 a 15 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (hasta 1 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía El Financiero). Para la madrugada del miércoles 2 se repite la alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en las mismas cinco alcaldías (4 a 6 °C), de 1:00 a 8:00 h (vía Crónica).",
     "aire": "Reporte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; nivel malo en Azcapotzalco, Tultitlán y Coacalco (vía Infobae)",
     "aire_estado": "bad",
     "contingencia": "No",
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Todas las estaciones abrieron con normalidad a las 5:00 h, según su cuenta oficial (vía Infobae)",
+      "estado": "Abrió todas sus estaciones a las 5:00 h. Por la tarde, un hombre murió tras caer dentro de la estación Calle 11 (L12); el acceso poniente se restringió un tiempo y la estación ya opera con normalidad (vía Infobae y N+)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Sin servicio en Campo Marte (L7, ambos sentidos), Ing. Eduardo Molina (L4 Ruta Sur) y Goma (L2, dirección Tepalcates) por mantenimiento (vía Infobae)",
+      "estado": "Reporte de las 11:14 h: sin servicio en Campo Marte (L7, ambos sentidos), Ing. Eduardo Molina (L4 Ruta Sur, ambos sentidos) y Goma (L2, dirección Tepalcates) (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Marcha de trabajadores y jubilados del IMSS del CMN Siglo XXI a Reforma 476 a las 15:00 h; por la noche, marcha del Ángel al Monumento a la Revolución y concentración feminista en el Ángel y el Zócalo",
+      "estado": "Marcha de trabajadores y jubilados del IMSS del CMN Siglo XXI a Reforma 476 desde las 15:00 h; a las 19:00 h, marcha silenciosa por el Día Mundial del Sida del Ángel al Monumento a la Revolución. Alternativas: Circuito Interior, Eje Central, Viaducto y Av. Chapultepec (vía Excélsior)",
       "nivel": "warn"
     }
   ],
