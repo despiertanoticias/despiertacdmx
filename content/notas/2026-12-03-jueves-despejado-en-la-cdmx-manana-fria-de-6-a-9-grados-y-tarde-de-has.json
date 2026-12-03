@@ -1,0 +1,22 @@
+{
+  "titulo": "Jueves despejado en la CDMX: mañana fría de 6 a 9 grados y tarde de hasta 26",
+  "seccion": "ciudad",
+  "fecha": "2026-12-03T06:35",
+  "resumen": "El pronóstico para este jueves 3 de diciembre en la Ciudad de México prevé cielo despejado a parcialmente nublado, con bruma, sin lluvia. La mínima rondará de 6 a 9 °C al amanecer y la máxima de 24 a 26 °C por la tarde, según el SMN citado por SinEmbargo y el reporte de UnoTV; el viento soplará de 10 a 20 km/h con rachas de hasta 35 km/h. En las zonas altas del Edomex la mínima puede bajar de -5 a 0 °C, con heladas.",
+  "cuerpo": "",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "SinEmbargo",
+      "enlace": "https://www.sinembargo.mx/4913833/clima-cdmx-jueves-3-de-diciembre-el-smn-anuncia-las-temperaturas-maximas-y-minimas/"
+    },
+    {
+      "medio": "UnoTV",
+      "enlace": "https://www.unotv.com/clima/clima-en-cdmx-hoy-jueves-3-de-diciembre-frio-al-amanecer-y-tarde-calida/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

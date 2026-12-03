@@ -1,14 +1,14 @@
 {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Jueves 3 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": 7,
-    "max": 25,
+    "max": 26,
     "min": 7,
-    "texto": "Tarde templada y sin lluvia tras una mañana fría (mínima de 7 a 9 °C y máxima de 23 a 25 °C, según el SMN). Para el jueves 3 se prevé mínima de 6 a 8 °C y máxima de 24 a 26 °C; de 1:00 a 8:00 h habrá alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac y Xochimilco (4 a 6 °C) (vía Crónica).",
-    "aire": "Corte de las 15:00 h: calidad del aire muy mala y riesgo muy alto en la CDMX y el Edomex; el ozono llegó a 167 ppb en el Centro de Ciencias de la Atmósfera, Coyoacán (vía Expansión e Infobae)",
+    "texto": "Cielo despejado a parcialmente nublado, con bruma y sin lluvia. Mínima de 6 a 9 °C al amanecer y máxima de 24 a 26 °C por la tarde; viento de 10 a 20 km/h con rachas de hasta 35 km/h (SMN, vía SinEmbargo y UnoTV).",
+    "aire": "Corte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; mala en Benito Juárez, Azcapotzalco, GAM, Venustiano Carranza, Álvaro Obregón y Coyoacán (UAX) (vía Infobae)",
     "aire_estado": "bad",
-    "contingencia": "Sí, Fase 1 por ozono (CAMe)",
+    "contingencia": "Sí, Fase 1 por ozono (CAMe), vigente este jueves",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,61 +16,65 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Todas sus estaciones abrieron desde las 5:00 h, según el STC; sin cierres reportados en el último corte (vía Infobae)",
+      "estado": "Inició a las 5:00 h con todas sus estaciones abiertas en las 12 líneas, según el STC (vía Infobae)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Opera con normalidad salvo la estación Escandón de la Línea 2, que no da servicio este miércoles (vía Infobae)",
-      "nivel": "warn"
+      "estado": "Inició a las 4:30 h en sus 7 líneas; sin cierres reportados en el primer corte (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Por la Fase 1 de contingencia, el jueves aplica doble Hoy No Circula y la carga no circula de 6:00 a 10:00 h; esta noche hay eventos en el Teatro Metropolitan y la Carpa Santa Fe (vía Expansión e Infobae)",
+      "estado": "Doble Hoy No Circula por contingencia de 5:00 a 22:00 h; la carga no circula de 6:00 a 10:00 h. Marcha del Ángel al Zócalo a las 10:00 h (vía Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rojo",
-    "color": "#dc2626",
-    "placas": "Hoy miércoles no circulan los autos con engomado rojo, placas 3 y 4, de 5:00 a 22:00 h. Jueves 3, por contingencia: no circulan holograma 2, holograma 1 con terminación 1, 2, 4, 6, 8 y 0, y holograma 0 y 00 con engomado verde y terminación 1 y 2 (vía Expansión)"
+    "engomado": "Verde",
+    "color": "#16a34a",
+    "placas": "Por la Fase 1 de contingencia, de 5:00 a 22:00 h no circulan: holograma 2; holograma 1 con terminación 1, 2, 4, 6, 8 y 0; holograma 0 y 00 con engomado verde y terminación 1 y 2; y autos sin holograma. Las motos están exentas (vía Infobae)"
   },
   "marchas": [
     {
-      "hora": "08:00",
-      "texto": "Cuauhtémoc: trabajadores activos y jubilados del IMSS (unas 120 personas) en la Plaza del Seminario, Centro Histórico (vía Infobae)"
-    },
-    {
       "hora": "09:00",
-      "texto": "Cuauhtémoc: trabajadores de la CFE (unas 150 personas) en la Suprema Corte, Pino Suárez 2 (vía Infobae)"
-    },
-    {
-      "hora": "09:00",
-      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (vía Infobae)"
-    },
-    {
-      "hora": "09:30",
-      "texto": "Cuauhtémoc: familiares de una víctima de un hecho de tránsito en los Juzgados Penales, colonia Doctores (vía Infobae)"
+      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (unas 80 personas) (vía Infobae)"
     },
     {
       "hora": "10:00",
-      "texto": "Cuauhtémoc: extrabajadores de la Ruta 100 (unas 150 personas) en la Secretaría de Gobierno, Centro Histórico (vía Infobae)"
+      "texto": "Cuauhtémoc: Colectivo de Personas con Discapacidad México, marcha del Ángel de la Independencia al Zócalo (100 personas) (vía Infobae)"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Cuauhtémoc: colectivo Dignidad Politécnica en Gobernación, Abraham González 48, colonia Juárez (vía Infobae)"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Benito Juárez: Federación Nacional de Estudiantes Revolucionarios en la SEP, avenida Universidad 1200, Xoco (300 personas) (vía Infobae)"
+    },
+    {
+      "hora": "11:00",
+      "texto": "Miguel Hidalgo: comuneros de Eloxochitlán de Flores Magón, Oaxaca, en la ONU-DH, Mariano Escobedo 526, Polanco (vía Infobae)"
+    },
+    {
+      "hora": "14:00",
+      "texto": "Iztacalco: colonos solicitantes de vivienda en la Secretaría de Vivienda, Canela 660 (vía Infobae)"
+    },
+    {
+      "hora": "15:30",
+      "texto": "Venustiano Carranza: Frente Común Lupilla Xiu en la Cámara de Diputados (vía Infobae)"
     },
     {
       "hora": "Todo el día",
-      "texto": "Benito Juárez: EZLN y madres buscadoras (unas 1,500 personas) en el INPI, Xoco; colectivo Dignidad Politécnica en la Secretaría de Hacienda (vía Infobae)"
+      "texto": "Benito Juárez: EZLN y madres buscadoras en el INPI, Xoco (hasta 1,500 personas); Xochimilco: trabajadores de la alcaldía en Prolongación División del Norte (vía Infobae)"
     },
     {
-      "hora": "17:00",
-      "texto": "Cuauhtémoc: Movimiento Sin Techo en la Secretaría de Gobierno, Centro Histórico (vía Infobae)"
-    },
-    {
-      "hora": "21:00",
-      "texto": "Cuauhtémoc: concierto de Eslabón Armado en el Teatro Metropolitan (hasta 3,165 asistentes); Cuajimalpa: Cirque du Soleil en la Carpa Santa Fe, Vasco de Quiroga 2000 (vía Infobae)"
+      "hora": "19:45",
+      "texto": "Rodadas: ciclistas de Ermita Iztapalapa al Nacimiento Gigante (19:45 h), motociclistas de Zaragoza a Chapultepec (20:00 h) y patinadores desde el Centro (21:30 h) (vía Infobae)"
     }
   ]
 }
