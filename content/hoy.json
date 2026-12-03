@@ -1,43 +1,43 @@
 {
   "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": 7,
     "max": 25,
     "min": 7,
-    "texto": "Miércoles de mañana fría y tarde templada: el SMN prevé mínima de 7 a 9 °C y máxima de 23 a 25 °C, cielo parcialmente nublado con bruma, sin lluvia y viento de 10 a 20 km/h con rachas de hasta 35 km/h (vía Uno TV). De 1:00 a 8:00 h rige alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) (vía Crónica).",
-    "aire": "Reporte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; nivel malo en Azcapotzalco, Tultitlán y Coacalco (vía Infobae)",
+    "texto": "Tarde templada y sin lluvia tras una mañana fría (mínima de 7 a 9 °C y máxima de 23 a 25 °C, según el SMN). Para el jueves 3 se prevé mínima de 6 a 8 °C y máxima de 24 a 26 °C; de 1:00 a 8:00 h habrá alerta naranja en Tlalpan (1 a 3 °C, posibles heladas) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac y Xochimilco (4 a 6 °C) (vía Crónica).",
+    "aire": "Corte de las 15:00 h: calidad del aire muy mala y riesgo muy alto en la CDMX y el Edomex; el ozono llegó a 167 ppb en el Centro de Ciencias de la Atmósfera, Coyoacán (vía Expansión e Infobae)",
     "aire_estado": "bad",
-    "contingencia": "No",
-    "contingencia_estado": "ok"
+    "contingencia": "Sí, Fase 1 por ozono (CAMe)",
+    "contingencia_estado": "bad"
   },
   "transporte": [
     {
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició servicio a las 5:00 h con todas sus estaciones abiertas, según el STC (vía Infobae)",
+      "estado": "Todas sus estaciones abrieron desde las 5:00 h, según el STC; sin cierres reportados en el último corte (vía Infobae)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició servicio a las 4:30 h; sin cierres reportados en el corte de la mañana (vía Infobae)",
-      "nivel": "ok"
+      "estado": "Opera con normalidad salvo la estación Escandón de la Línea 2, que no da servicio este miércoles (vía Infobae)",
+      "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Posibles afectaciones en el Centro Histórico, la Suprema Corte, la Secretaría de Gobierno, la Cámara de Diputados y el Zócalo por concentraciones; el EZLN y madres buscadoras se reúnen en el INPI, Xoco (vía Infobae)",
+      "estado": "Por la Fase 1 de contingencia, el jueves aplica doble Hoy No Circula y la carga no circula de 6:00 a 10:00 h; esta noche hay eventos en el Teatro Metropolitan y la Carpa Santa Fe (vía Expansión e Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
     "engomado": "Rojo",
     "color": "#dc2626",
-    "placas": "Hoy miércoles no circulan los autos con engomado rojo, placas terminadas en 3 y 4, con holograma 1 y 2, de 5:00 a 22:00 h (vía Expansión)"
+    "placas": "Hoy miércoles no circulan los autos con engomado rojo, placas 3 y 4, de 5:00 a 22:00 h. Jueves 3, por contingencia: no circulan holograma 2, holograma 1 con terminación 1, 2, 4, 6, 8 y 0, y holograma 0 y 00 con engomado verde y terminación 1 y 2 (vía Expansión)"
   },
   "marchas": [
     {
@@ -67,6 +67,10 @@
     {
       "hora": "17:00",
       "texto": "Cuauhtémoc: Movimiento Sin Techo en la Secretaría de Gobierno, Centro Histórico (vía Infobae)"
+    },
+    {
+      "hora": "21:00",
+      "texto": "Cuauhtémoc: concierto de Eslabón Armado en el Teatro Metropolitan (hasta 3,165 asistentes); Cuajimalpa: Cirque du Soleil en la Carpa Santa Fe, Vasco de Quiroga 2000 (vía Infobae)"
     }
   ]
 }
