@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
-    "ahora": 24,
+    "ahora": 7,
     "max": 26,
     "min": 7,
-    "texto": "Tarde despejada a parcialmente nublada, sin lluvia y con temperaturas cercanas a 24 °C. Para la madrugada del viernes, alerta naranja por frío en Tlalpan (1 a 3 °C) y amarilla en siete alcaldías (4 a 6 °C) (SGIRPC, vía La Crónica).",
-    "aire": "Calidad del aire muy mala por la tarde: 139 ppb de ozono en Los Laureles (Ecatepec) a las 15:00 h; hacia las 17:00 h, muy mala en tres estaciones de la CDMX y una del Edomex (vía Grupo Animal y N+)",
+    "texto": "Sin lluvia: madrugada fría con alerta naranja en Tlalpan y amarilla en siete alcaldías (1 a 3 °C, posibles heladas, de 00:00 a 08:00 h); mínima de 6 a 8 °C y máxima de 24 a 26 °C, cielo despejado a parcialmente nublado (SMN y SGIRPC, vía N+).",
+    "aire": "Mala, con riesgo alto, en cinco estaciones de la CDMX (Benito Juárez, Coyoacán, GAM y Venustiano Carranza) y tres del Edomex en el corte de las 5:00 h; la CAMe prevé calidad mala a muy mala (vía Infobae y Publimetro)",
     "aire_estado": "bad",
-    "contingencia": "Sí, Fase 1 por ozono vigente este jueves; la CAMe informará a las 20:00 h si sigue el viernes 4",
+    "contingencia": "Sí, sigue la Fase 1 por ozono este viernes 4 (máximo del jueves: 155 ppb en La Presa, Tlalnepantla); próximo boletín de la CAMe a las 10:00 h",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,65 +16,57 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Usuarios reportan trenes llenos y retrasos en las líneas 12 y B; el STC reportó afluencia alta en las líneas 3 y B (vía Publimetro)",
-      "nivel": "warn"
+      "estado": "Inició a las 5:00 h con todas las estaciones de sus 12 líneas en servicio; sin afectaciones reportadas al arranque (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Corte de la tarde: obstrucción de carril en La Joya (L1), intervenciones en Escandón (L2) y Goma (L3) y manifestación en El Caballito y Campo Marte (L7); L4, L5 y L6 sin afectaciones (vía Infobae)",
-      "nivel": "warn"
+      "estado": "Inició a las 4:30 h en sus siete líneas; sin afectaciones reportadas al arranque (vía Infobae)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Doble Hoy No Circula por contingencia hasta las 22:00 h. Rodadas nocturnas: ciclistas desde Iztapalapa (19:45 h), motociclistas hacia Chapultepec (20:00 h) y patinadores desde el Centro (21:30 h) (vía Infobae)",
+      "estado": "Doble Hoy No Circula por contingencia de 5:00 a 22:00 h. Rodadas: ciclista a las 18:15 h y motociclista a las 19:30 h de Cuautepec al Monumento a la Revolución (vía Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Verde",
-    "color": "#16a34a",
-    "placas": "Por la Fase 1 de contingencia, de 5:00 a 22:00 h no circulan: holograma 2; holograma 1 con terminación 1, 2, 4, 6, 8 y 0; holograma 0 y 00 con engomado verde y terminación 1 y 2; y autos sin holograma. Las motos están exentas (vía Infobae)"
+    "engomado": "Azul",
+    "color": "#2563eb",
+    "placas": "Por la Fase 1 de contingencia, de 5:00 a 22:00 h no circulan: holograma 2 y autos sin holograma; holograma 1 con terminación 1, 3, 5, 7, 9 y 0; holograma 0 y 00 con engomado azul y terminación 9 y 0. Exentos: eléctricos, híbridos y motos (vía Publimetro)"
   },
   "marchas": [
     {
       "hora": "09:00",
-      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados en la Cámara de Diputados, puerta 1 (unas 80 personas) (vía Infobae)"
+      "texto": "Venustiano Carranza: Alianza Nacional de Jubilados frente a la Cámara de Diputados, puerta 1 (vía Infobae)"
     },
     {
       "hora": "10:00",
-      "texto": "Cuauhtémoc: Colectivo de Personas con Discapacidad México, marcha del Ángel de la Independencia al Zócalo (100 personas) (vía Infobae)"
+      "texto": "Cuauhtémoc: colectivo Memoria, Verdad y Justicia en la FGR, Río Pánuco (vía Infobae)"
     },
     {
       "hora": "10:00",
-      "texto": "Cuauhtémoc: colectivo Dignidad Politécnica en Gobernación, Abraham González 48, colonia Juárez (vía Infobae)"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Benito Juárez: Federación Nacional de Estudiantes Revolucionarios en la SEP, avenida Universidad 1200, Xoco (300 personas) (vía Infobae)"
+      "texto": "Cuauhtémoc: Frente de Escuelas Democráticas Febrero 25 en Gobernación, Abraham González, colonia Juárez (vía Infobae)"
     },
     {
       "hora": "11:00",
-      "texto": "Miguel Hidalgo: comuneros de Eloxochitlán de Flores Magón, Oaxaca, en la ONU-DH, Mariano Escobedo 526, Polanco (vía Infobae)"
+      "texto": "Cuauhtémoc: Sindicato Mexicano de Electricistas en el CEN de Morena, Liverpool 3, colonia Juárez (vía Infobae)"
     },
     {
-      "hora": "14:00",
-      "texto": "Iztacalco: colonos solicitantes de vivienda en la Secretaría de Vivienda, Canela 660 (vía Infobae)"
-    },
-    {
-      "hora": "15:30",
-      "texto": "Venustiano Carranza: Frente Común Lupilla Xiu en la Cámara de Diputados (vía Infobae)"
+      "hora": "12:00",
+      "texto": "Benito Juárez: Plataforma 4:20 en el Monumento a la Madre y División del Norte y Cuauhtémoc, Narvarte (vía Infobae)"
     },
     {
       "hora": "Todo el día",
-      "texto": "Benito Juárez: EZLN y madres buscadoras en el INPI, Xoco (hasta 1,500 personas); Xochimilco: trabajadores de la alcaldía en Prolongación División del Norte (vía Infobae)"
+      "texto": "Benito Juárez: EZLN en el INPI, Xoco (unas 1,500 personas); Centro: Movimiento Indígena de la CDMX en Venustiano Carranza y 20 de Noviembre (vía Infobae)"
     },
     {
-      "hora": "19:45",
-      "texto": "Rodadas: ciclistas de Ermita Iztapalapa al Nacimiento Gigante (19:45 h), motociclistas de Zaragoza a Chapultepec (20:00 h) y patinadores desde el Centro (21:30 h) (vía Infobae)"
+      "hora": "18:15",
+      "texto": "Rodadas: ciclistas a las 18:15 h y motociclistas a las 19:30 h desde Cuautepec hacia el Monumento a la Revolución (vía Infobae)"
     }
   ]
 }
