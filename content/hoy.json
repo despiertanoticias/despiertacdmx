@@ -1,14 +1,14 @@
 {
   "fecha": "Jueves 3 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "clima": {
-    "ahora": 7,
+    "ahora": 24,
     "max": 26,
     "min": 7,
-    "texto": "Cielo despejado a parcialmente nublado, con bruma y sin lluvia. Mínima de 6 a 9 °C al amanecer y máxima de 24 a 26 °C por la tarde; viento de 10 a 20 km/h con rachas de hasta 35 km/h (SMN, vía SinEmbargo y UnoTV).",
-    "aire": "Corte de las 5:00 h: calidad del aire mala y riesgo alto en la CDMX y el Edomex; mala en Benito Juárez, Azcapotzalco, GAM, Venustiano Carranza, Álvaro Obregón y Coyoacán (UAX) (vía Infobae)",
+    "texto": "Tarde despejada a parcialmente nublada, sin lluvia y con temperaturas cercanas a 24 °C. Para la madrugada del viernes, alerta naranja por frío en Tlalpan (1 a 3 °C) y amarilla en siete alcaldías (4 a 6 °C) (SGIRPC, vía La Crónica).",
+    "aire": "Calidad del aire muy mala por la tarde: 139 ppb de ozono en Los Laureles (Ecatepec) a las 15:00 h; hacia las 17:00 h, muy mala en tres estaciones de la CDMX y una del Edomex (vía Grupo Animal y N+)",
     "aire_estado": "bad",
-    "contingencia": "Sí, Fase 1 por ozono (CAMe), vigente este jueves",
+    "contingencia": "Sí, Fase 1 por ozono vigente este jueves; la CAMe informará a las 20:00 h si sigue el viernes 4",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 h con todas sus estaciones abiertas en las 12 líneas, según el STC (vía Infobae)",
-      "nivel": "ok"
+      "estado": "Usuarios reportan trenes llenos y retrasos en las líneas 12 y B; el STC reportó afluencia alta en las líneas 3 y B (vía Publimetro)",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició a las 4:30 h en sus 7 líneas; sin cierres reportados en el primer corte (vía Infobae)",
-      "nivel": "ok"
+      "estado": "Corte de la tarde: obstrucción de carril en La Joya (L1), intervenciones en Escandón (L2) y Goma (L3) y manifestación en El Caballito y Campo Marte (L7); L4, L5 y L6 sin afectaciones (vía Infobae)",
+      "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Doble Hoy No Circula por contingencia de 5:00 a 22:00 h; la carga no circula de 6:00 a 10:00 h. Marcha del Ángel al Zócalo a las 10:00 h (vía Infobae)",
+      "estado": "Doble Hoy No Circula por contingencia hasta las 22:00 h. Rodadas nocturnas: ciclistas desde Iztapalapa (19:45 h), motociclistas hacia Chapultepec (20:00 h) y patinadores desde el Centro (21:30 h) (vía Infobae)",
       "nivel": "warn"
     }
   ],
