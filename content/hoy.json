@@ -1,14 +1,14 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 7,
     "max": 26,
     "min": 7,
     "texto": "Sin lluvia: madrugada fría con alerta naranja en Tlalpan y amarilla en siete alcaldías (1 a 3 °C, posibles heladas, de 00:00 a 08:00 h); mínima de 6 a 8 °C y máxima de 24 a 26 °C, cielo despejado a parcialmente nublado (SMN y SGIRPC, vía N+).",
-    "aire": "Mala, con riesgo alto, en cinco estaciones de la CDMX (Benito Juárez, Coyoacán, GAM y Venustiano Carranza) y tres del Edomex en el corte de las 5:00 h; la CAMe prevé calidad mala a muy mala (vía Infobae y Publimetro)",
+    "aire": "Muy mala: el ozono llegó a 155 ppb en Tultitlán (Edomex) a las 15:00 h; la calidad ya era mala desde las 13:00 h (vía MVS)",
     "aire_estado": "bad",
-    "contingencia": "Sí, sigue la Fase 1 por ozono este viernes 4 (máximo del jueves: 155 ppb en La Presa, Tlalnepantla); próximo boletín de la CAMe a las 10:00 h",
+    "contingencia": "Sí, sigue la Fase 1 por ozono y, según Crónica, se extiende al sábado 5 con Doble Hoy No Circula de 5:00 a 22:00 h; la CAMe dará otro reporte a las 20:00 h",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,14 +16,14 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 h con todas las estaciones de sus 12 líneas en servicio; sin afectaciones reportadas al arranque (vía Infobae)",
-      "nivel": "ok"
+      "estado": "Todas las estaciones abiertas; en la mañana hubo afluencia alta y retrasos en las líneas 9 y A, y usuarios reportaron saturación en la Línea 12 (vía Publimetro)",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició a las 4:30 h en sus siete líneas; sin afectaciones reportadas al arranque (vía Infobae)",
+      "estado": "Servicio regular en las líneas 1, 4, 5, 6 y 7; intervenciones en las estaciones Escandón (Línea 2) y Goma (Línea 3) en el reporte de las 7:15 h (vía Infobae)",
       "nivel": "ok"
     },
     {
