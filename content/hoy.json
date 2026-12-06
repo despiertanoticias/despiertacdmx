@@ -1,14 +1,14 @@
 {
-  "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Domingo 6 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
     "ahora": 8,
     "max": 26,
-    "min": 8,
-    "texto": "Noche despejada y sin lluvia; de 0 a 5 °C en zonas altas del sur y poniente. Alerta amarilla por frío de 1:00 a 8:00 h del domingo 6 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco (4 a 6 °C). Hoy la máxima fue de 24 a 26 °C; el domingo seguirá despejado, con mañana muy fría y tarde templada (SMN y SGIRPC, vía Maya Comunicación).",
-    "aire": "Sin contingencia. Sedema prevé calidad del aire mala por ozono el domingo 6: limitar actividades al aire libre de 13:00 a 19:00 h; grupos sensibles, en interiores (vía Maya Comunicación)",
+    "min": 4,
+    "texto": "Cielo despejado, con bruma y frío por la mañana; sin lluvia. Alerta amarilla por bajas temperaturas en la madrugada y mañana en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco (4 a 6 °C). Tarde templada de 24 a 26 °C; viento de 10 a 20 km/h con rachas de hasta 40 km/h (SGIRPC y SMN, vía Uno TV e Infobae).",
+    "aire": "A las 5:00 h, calidad buena en la mayoría de las estaciones de la CDMX y mala en Gustavo A. Madero (y en Tultitlán y Coacalco, Edomex). Sedema prevé ozono en nivel malo por la tarde: limitar actividades al aire libre de 13:00 a 19:00 h (vía Infobae y Maya Comunicación)",
     "aire_estado": "bad",
-    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes a las 20:00 h y, al corte de las 18:15 h del sábado, no había una nueva para el domingo (vía Maya Comunicación)",
+    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes a las 20:00 h y no se ha reportado una nueva (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,61 +16,41 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Servicio con horario de sábado hasta las 24:00 h; sin fallas reportadas por la tarde. Si regresas tarde del Estadio Banorte, consulta los canales oficiales (vía Maya Comunicación)",
+      "estado": "Servicio con horario de domingo. Sin reportes de fallas al corte; consulta los canales oficiales del STC antes de salir",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Mantenimiento en Héroe de Nacozari (L3, ambos sentidos, 5 y 6 de dic.), Iztacalco (L2, carril confinado, hasta el 6) y Teatro del Pueblo (L4, dirección Buenavista, hasta el 7) (vía Maya Comunicación)",
+      "estado": "Posibles afectaciones en la Línea 7 por la marcha en Reforma desde las 10:00 h (vía Expansión). Siguen los mantenimientos en Héroe de Nacozari (L3, 5 y 6 de dic.), Iztacalco (L2, hasta el 6) y Teatro del Pueblo (L4, dirección Buenavista, hasta el 7) (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Operativo vial en Santa Úrsula Coapa por Cruz Azul vs. Toluca (21:00 h), con tránsito antes del partido y cerca de la medianoche; Bronco en la Arena CDMX (Azcapotzalco) a las 21:00 h; incendio en Oyamel y Abedules, Santa María Insurgentes: evitar la zona",
+      "estado": "Cortes en Paseo de la Reforma entre el Auditorio Nacional y el Ángel por la marcha del INE; alternativas: Masaryk, Circuito Interior e Insurgentes (vía N+). El Paseo Dominical se recorta a 36 km (8:00 a 14:00 h) por Condesa, División del Norte, Patriotismo, Eje 7 Sur y Coyoacán (vía Expansión)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Sabatino (primer sábado)",
-    "color": "#6b7280",
-    "placas": "Programa normal de 5:00 a 22:00 h (sin contingencia): no circulan holograma 1 con terminación impar (1, 3, 5, 7 y 9), holograma 2, placas foráneas y autos con permiso. Hologramas 0 y 00 circulan sin restricción (vía La Razón y Uno TV)"
+    "engomado": "Domingo: circulan todos",
+    "color": "#16a34a",
+    "placas": "Sin restricción: los domingos circulan todos los vehículos, salvo que se active una contingencia ambiental (vía Infobae y El Congresista)"
   },
   "marchas": [
     {
-      "hora": "05:50",
-      "texto": "Cuauhtémoc/Miguel Hidalgo: carrera atlética de la Torre Mayor a la Torre BBVA; precaución en Reforma a la altura de la Estela de Luz (vía Maya Comunicación)"
-    },
-    {
-      "hora": "09:00",
-      "texto": "Marcha de personas con discapacidad del Ángel de la Independencia al Zócalo (unas 300); jubilados en la puerta 1 de la Cámara de Diputados (vía Maya Comunicación, agenda SSC)"
+      "hora": "08:00",
+      "texto": "Paseo Dominical «Muévete en Bici» con ruta recortada a 36 km hasta las 14:00 h; Reforma, Centro Histórico, Calzada de Guadalupe y Eje 2 Norte quedan fuera (vía Expansión)"
     },
     {
       "hora": "10:00",
-      "texto": "Trabajadores de un colegio intercultural de Oaxaca del Zócalo a Eje Central y Av. Hidalgo; Súper Bombero 2026 en el Monumento a la Revolución (vía Maya Comunicación)"
+      "texto": "Miguel Hidalgo/Cuauhtémoc: marcha «INE Ciudadano Ya» de Marea Mexicana del Auditorio Nacional al Ángel de la Independencia por Reforma; pronunciamiento con José Woldenberg (vía Expansión y N+)"
     },
     {
-      "hora": "11:00",
-      "texto": "Cuauhtémoc: concentración en solidaridad con Palestina en el Hemiciclo a Juárez (vía Maya Comunicación)"
-    },
-    {
-      "hora": "12:00",
-      "texto": "Concentraciones en el Monumento a la Madre, Plaza Tlaxcoaque y Jardín de San Fernando; rodada motociclista de Minas de Cristo hacia Santa Fe (vía Maya Comunicación)"
-    },
-    {
-      "hora": "13:00",
-      "texto": "Carnaval Internacional Villa Zapata México 2026 del Ángel de la Independencia al Zócalo, hasta 20,000 asistentes (vía Maya Comunicación)"
-    },
-    {
-      "hora": "21:00",
-      "texto": "Coyoacán: Cruz Azul vs. Toluca, vuelta de semifinal en el Estadio Banorte; operativo con 2,026 policías (SSC, vía Maya Comunicación)"
-    },
-    {
-      "hora": "21:00",
-      "texto": "Azcapotzalco: concierto de Bronco en la Arena CDMX; posible tránsito en la zona (vía Maya Comunicación)"
+      "hora": "20:07",
+      "texto": "Fuera de la ciudad: Chivas vs. Monterrey, vuelta de semifinal en el Estadio Akron; define al rival de Cruz Azul en la final (vía Claro Sports)"
     }
   ]
 }
