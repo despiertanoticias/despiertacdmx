@@ -1,14 +1,14 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": 8,
     "max": 26,
     "min": 8,
-    "texto": "Sin lluvia: mañana despejada, fría y con bruma; alerta amarilla por frío de 1:00 a 8:00 h en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco (4 a 6 °C). Mínima de 8 a 10 °C y máxima de 24 a 26 °C, viento de 10 a 20 km/h con rachas de 30 km/h (SMN y SGIRPC, vía N+).",
-    "aire": "Mala a las 5:00 h en Benito Juárez, Azcapotzalco, Coyoacán, GAM y Álvaro Obregón, y en Nezahualcóyotl, Tultitlán y Coacalco (Edomex), según el reporte de monitoreo atmosférico (vía Infobae)",
+    "texto": "Noche despejada y sin lluvia; de 0 a 5 °C en zonas altas del sur y poniente. Alerta amarilla por frío de 1:00 a 8:00 h del domingo 6 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco (4 a 6 °C). Hoy la máxima fue de 24 a 26 °C; el domingo seguirá despejado, con mañana muy fría y tarde templada (SMN y SGIRPC, vía Maya Comunicación).",
+    "aire": "Sin contingencia. Sedema prevé calidad del aire mala por ozono el domingo 6: limitar actividades al aire libre de 13:00 a 19:00 h; grupos sensibles, en interiores (vía Maya Comunicación)",
     "aire_estado": "bad",
-    "contingencia": "No. La CAMe suspendió la Fase 1 por ozono el viernes a las 20:00 h, tras más de 53 horas; ve poco probable una nueva contingencia (vía La Razón y Uno TV)",
+    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes a las 20:00 h y, al corte de las 18:15 h del sábado, no había una nueva para el domingo (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Servicio desde las 6:00 h con horario de sábado hasta las 24:00 h; sin fallas reportadas al inicio del día (vía Maya Comunicación)",
+      "estado": "Servicio con horario de sábado hasta las 24:00 h; sin fallas reportadas por la tarde. Si regresas tarde del Estadio Banorte, consulta los canales oficiales (vía Maya Comunicación)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 7 solo de Indios Verdes a La Diana; Línea 2 sin servicio en Metro Coyuya dirección Tepalcates; Línea 3 sin servicio en Héroe de Nacozari. Líneas 1, 5 y 6 regulares (vía Maya Comunicación e Infobae)",
+      "estado": "Mantenimiento en Héroe de Nacozari (L3, ambos sentidos, 5 y 6 de dic.), Iztacalco (L2, carril confinado, hasta el 6) y Teatro del Pueblo (L4, dirección Buenavista, hasta el 7) (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cortes en Calzada de Guadalupe a la altura del Eje 2 Norte por peregrinos (alternativas: Eduardo Molina y Ferrocarril Hidalgo); carrera en Reforma desde las 5:50 h y carnaval del Ángel al Zócalo a las 13:00 h",
+      "estado": "Operativo vial en Santa Úrsula Coapa por Cruz Azul vs. Toluca (21:00 h), con tránsito antes del partido y cerca de la medianoche; Bronco en la Arena CDMX (Azcapotzalco) a las 21:00 h; incendio en Oyamel y Abedules, Santa María Insurgentes: evitar la zona",
       "nivel": "warn"
     }
   ],
@@ -66,7 +66,11 @@
     },
     {
       "hora": "21:00",
-      "texto": "Coyoacán: Cruz Azul vs. Toluca, vuelta de semifinal en el Estadio Banorte"
+      "texto": "Coyoacán: Cruz Azul vs. Toluca, vuelta de semifinal en el Estadio Banorte; operativo con 2,026 policías (SSC, vía Maya Comunicación)"
+    },
+    {
+      "hora": "21:00",
+      "texto": "Azcapotzalco: concierto de Bronco en la Arena CDMX; posible tránsito en la zona (vía Maya Comunicación)"
     }
   ]
 }
