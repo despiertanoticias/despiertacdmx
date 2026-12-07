@@ -1,14 +1,14 @@
 {
-  "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Lunes 7 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 23,
-    "max": 26,
+    "ahora": 6,
+    "max": 24,
     "min": 4,
-    "texto": "Tarde despejada y sin lluvia; la SGIRPC reportó 23 °C a las 17:14 h. Noche fría: se recomienda chamarra después de las 22:00 h, sobre todo en Tlalpan, Cuajimalpa, Magdalena Contreras, Milpa Alta y Álvaro Obregón, con posibles heladas en zonas altas del sur y poniente en la madrugada del lunes. Lunes despejado, de 10 a 22 °C en Cuauhtémoc (vía Maya Comunicación).",
-    "aire": "El índice Aire y Salud marcó calidad mala, con riesgo alto, por ozono y PM2.5 este domingo; el pronóstico para el lunes también es malo (vía Maya Comunicación)",
+    "texto": "Mañana fría, con bruma y cielo despejado; la SGIRPC mantiene alerta amarilla por temperaturas de 4 a 6 °C en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco. Por la tarde, máxima de 22 a 24 °C, sin lluvia y con rachas de viento de hasta 35 km/h (SMN, vía Uno TV).",
+    "aire": "A las 5:00 el índice general marcó calidad mala, con riesgo alto; solo la estación de Gustavo A. Madero estaba en mala y el resto de la ciudad entre buena y aceptable (vía Infobae)",
     "aire_estado": "bad",
-    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes y no hubo nueva activación hasta las 18:00 h del domingo (vía Maya Comunicación)",
+    "contingencia": "No. No hay contingencia ambiental ni Doble Hoy No Circula este lunes (vía Expansión)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,45 +16,49 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Servicio con horario de domingo. Más afluencia en Insurgentes (Línea 1) por actividades decembrinas; en las líneas B y 9 se agiliza la salida de trenes (vía Maya Comunicación)",
+      "estado": "Inició servicio a las 5:00 sin reportes de fallas (vía Infobae)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 6 con retraso por congestionamiento entre Deportivo 18 de Marzo y Hospital Infantil La Villa; Línea 7 ya opera en toda la ruta, con retraso (vía Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Inició servicio a las 4:30; la estación Iztacalco de la Línea 2 reabre tras las obras del fin de semana (vía Infobae y Maya Comunicación)",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Reforma reabrió en ambos sentidos entre Periférico y Circuito Interior a las 17:22 h, tras la marcha y el desfile; carga vehicular de Eje 3 Poniente a Insurgentes. Cierre en Calzada Minas de Arena (Álvaro Obregón) y afluencia por eventos en el Palacio de los Deportes y la Arena México (vía Maya Comunicación)",
+      "estado": "Se prevén afectaciones por movilizaciones en Gustavo A. Madero, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza, Tlalpan y Xochimilco; sigue el Operativo Basílica en GAM y por la noche hay concierto en el Estadio GNP Seguros (vía Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Domingo: circulan todos",
-    "color": "#16a34a",
-    "placas": "Sin restricción: los domingos circulan todos los vehículos, salvo que se active una contingencia ambiental (vía Infobae y El Congresista)"
+    "engomado": "Amarillo",
+    "color": "#eab308",
+    "placas": "No circulan de 5:00 a 22:00 los autos con engomado amarillo, terminación de placa 5 y 6 y holograma 1 o 2. Holograma 0 y 00, eléctricos e híbridos circulan (vía Expansión)"
   },
   "marchas": [
     {
-      "hora": "10:00",
-      "texto": "Concluyó la marcha «INE Ciudadano Ya» del Auditorio Nacional al Ángel; Marea Mexicana habla de más de 100 mil asistentes y las autoridades, de 16 a 17 mil (vía Infobae)"
+      "hora": "07:00",
+      "texto": "Caravana de mujeres transportistas, unas 500 personas, de Indios Verdes (GAM) a la SCT en Calzada de las Bombas, Coyoacán (vía Infobae)"
     },
     {
-      "hora": "18:30",
-      "texto": "Glorieta del Ahuehuete (Reforma): velada nacional del Colectivo Glorieta de las y los Desaparecidos, unas 100 personas (vía Infobae)"
+      "hora": "08:00",
+      "texto": "Sección 9 del SNTE, del Auditorio Nacional a Lomas de Sotelo (Miguel Hidalgo); piden abrogar la Ley del ISSSTE de 2007 (vía Infobae)"
     },
     {
-      "hora": "19:00",
-      "texto": "Iztacalco: evento en el Palacio de los Deportes, con posible afectación vial en la zona (vía Maya Comunicación)"
+      "hora": "09:00",
+      "texto": "Alianza Nacional de Jubilados, en la Puerta 1 de la Cámara de Diputados, Venustiano Carranza (vía Infobae)"
     },
     {
-      "hora": "20:07",
-      "texto": "Fuera de la ciudad: Chivas vs. Monterrey, vuelta de semifinal en el Estadio Akron; define al rival de Cruz Azul en la final (vía Claro Sports)"
+      "hora": "15:00",
+      "texto": "Normalistas de Ayotzinapa frente a Gobernación (Abraham González 48, colonia Juárez); piden plazas para egresados (vía Infobae)"
+    },
+    {
+      "hora": "21:00",
+      "texto": "Concierto de Bruno Mars en el Estadio GNP Seguros (Iztacalco), con unos 70 mil asistentes previstos (vía Infobae)"
     }
   ]
 }
