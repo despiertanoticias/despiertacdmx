@@ -1,14 +1,14 @@
 {
   "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:35 h",
   "clima": {
-    "ahora": 8,
+    "ahora": 23,
     "max": 26,
     "min": 4,
-    "texto": "Cielo despejado, con bruma y frío por la mañana; sin lluvia. Alerta amarilla por bajas temperaturas en la madrugada y mañana en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco (4 a 6 °C). Tarde templada de 24 a 26 °C; viento de 10 a 20 km/h con rachas de hasta 40 km/h (SGIRPC y SMN, vía Uno TV e Infobae).",
-    "aire": "A las 5:00 h, calidad buena en la mayoría de las estaciones de la CDMX y mala en Gustavo A. Madero (y en Tultitlán y Coacalco, Edomex). Sedema prevé ozono en nivel malo por la tarde: limitar actividades al aire libre de 13:00 a 19:00 h (vía Infobae y Maya Comunicación)",
+    "texto": "Tarde despejada y sin lluvia; la SGIRPC reportó 23 °C a las 17:14 h. Noche fría: se recomienda chamarra después de las 22:00 h, sobre todo en Tlalpan, Cuajimalpa, Magdalena Contreras, Milpa Alta y Álvaro Obregón, con posibles heladas en zonas altas del sur y poniente en la madrugada del lunes. Lunes despejado, de 10 a 22 °C en Cuauhtémoc (vía Maya Comunicación).",
+    "aire": "El índice Aire y Salud marcó calidad mala, con riesgo alto, por ozono y PM2.5 este domingo; el pronóstico para el lunes también es malo (vía Maya Comunicación)",
     "aire_estado": "bad",
-    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes a las 20:00 h y no se ha reportado una nueva (vía Maya Comunicación)",
+    "contingencia": "No. La CAMe suspendió la Fase 1 el viernes y no hubo nueva activación hasta las 18:00 h del domingo (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Servicio con horario de domingo. Sin reportes de fallas al corte; consulta los canales oficiales del STC antes de salir",
+      "estado": "Servicio con horario de domingo. Más afluencia en Insurgentes (Línea 1) por actividades decembrinas; en las líneas B y 9 se agiliza la salida de trenes (vía Maya Comunicación)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Posibles afectaciones en la Línea 7 por la marcha en Reforma desde las 10:00 h (vía Expansión). Siguen los mantenimientos en Héroe de Nacozari (L3, 5 y 6 de dic.), Iztacalco (L2, hasta el 6) y Teatro del Pueblo (L4, dirección Buenavista, hasta el 7) (vía Maya Comunicación)",
+      "estado": "Línea 6 con retraso por congestionamiento entre Deportivo 18 de Marzo y Hospital Infantil La Villa; Línea 7 ya opera en toda la ruta, con retraso (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cortes en Paseo de la Reforma entre el Auditorio Nacional y el Ángel por la marcha del INE; alternativas: Masaryk, Circuito Interior e Insurgentes (vía N+). El Paseo Dominical se recorta a 36 km (8:00 a 14:00 h) por Condesa, División del Norte, Patriotismo, Eje 7 Sur y Coyoacán (vía Expansión)",
+      "estado": "Reforma reabrió en ambos sentidos entre Periférico y Circuito Interior a las 17:22 h, tras la marcha y el desfile; carga vehicular de Eje 3 Poniente a Insurgentes. Cierre en Calzada Minas de Arena (Álvaro Obregón) y afluencia por eventos en el Palacio de los Deportes y la Arena México (vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
@@ -41,12 +41,16 @@
   },
   "marchas": [
     {
-      "hora": "08:00",
-      "texto": "Paseo Dominical «Muévete en Bici» con ruta recortada a 36 km hasta las 14:00 h; Reforma, Centro Histórico, Calzada de Guadalupe y Eje 2 Norte quedan fuera (vía Expansión)"
+      "hora": "10:00",
+      "texto": "Concluyó la marcha «INE Ciudadano Ya» del Auditorio Nacional al Ángel; Marea Mexicana habla de más de 100 mil asistentes y las autoridades, de 16 a 17 mil (vía Infobae)"
     },
     {
-      "hora": "10:00",
-      "texto": "Miguel Hidalgo/Cuauhtémoc: marcha «INE Ciudadano Ya» de Marea Mexicana del Auditorio Nacional al Ángel de la Independencia por Reforma; pronunciamiento con José Woldenberg (vía Expansión y N+)"
+      "hora": "18:30",
+      "texto": "Glorieta del Ahuehuete (Reforma): velada nacional del Colectivo Glorieta de las y los Desaparecidos, unas 100 personas (vía Infobae)"
+    },
+    {
+      "hora": "19:00",
+      "texto": "Iztacalco: evento en el Palacio de los Deportes, con posible afectación vial en la zona (vía Maya Comunicación)"
     },
     {
       "hora": "20:07",
