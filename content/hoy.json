@@ -1,14 +1,14 @@
 {
-  "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "18:50 h",
+  "fecha": "Martes 8 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
-    "ahora": 6,
-    "max": 24,
-    "min": 4,
-    "texto": "Mañana fría, con bruma y cielo despejado; la SGIRPC mantiene alerta amarilla por temperaturas de 4 a 6 °C en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco. Por la tarde, máxima de 22 a 24 °C, sin lluvia y con rachas de viento de hasta 35 km/h (SMN, vía Uno TV).",
-    "aire": "A las 15:00 la estación Benito Juárez registró 161 ppb de ozono y la CAMe activó la fase 1 de contingencia ambiental; se recomienda evitar actividades al aire libre de 13:00 a 19:00 (vía Uno TV y La Silla Rota)",
+    "ahora": 9,
+    "max": 25,
+    "min": 6,
+    "texto": "Mañana fría a muy fría, con bruma y bancos de niebla; la SGIRPC activó alerta naranja por 1 a 3 °C en Milpa Alta y Tlalpan, y amarilla (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco. Tarde templada, sin lluvia, con máxima de 23 a 25 °C y rachas de viento de hasta 30 km/h (SMN, vía Uno TV y Maya Comunicación). A las 5:00 el SIMAT marcaba 9 °C.",
+    "aire": "A las 5:00 el índice Aire y Salud marcaba calidad mala y riesgo alto por PM10 y PM2.5; se recomienda evitar actividades al aire libre de 13:00 a 19:00. Próximo aviso de la CAMe a las 10:00 (vía Maya Comunicación)",
     "aire_estado": "bad",
-    "contingencia": "Sí. Fase 1 por ozono activada a las 15:00; el martes 8 aplica Doble Hoy No Circula de 5:00 a 22:00: holograma 2, holograma 1 con placas 2, 4, 6, 7, 8 y 0, y holograma 0 y 00 con engomado rosa (vía Uno TV)",
+    "contingencia": "Sí. Se mantiene la fase 1 por ozono; hoy aplica Doble Hoy No Circula de 5:00 a 22:00: holograma 2, holograma 1 con placas 2, 4, 6, 7, 8 y 0, y holograma 0 y 00 con engomado rosa (placas 7 y 8) (vía El Financiero y Maya Comunicación)",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,45 +16,45 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "La Línea A operó en dos tramos desde las 12:00 por mantenimiento; el servicio se normalizó de Pantitlán a La Paz tras unos 40 minutos (vía N+)",
+      "estado": "Inició servicio a las 5:00 sin avisos de fallas; afluencia baja en las líneas 4, 5 y 6 y moderada en el resto (vía Maya Comunicación)",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició servicio a las 4:30; la estación Iztacalco de la Línea 2 reabre tras las obras del fin de semana (vía Infobae y Maya Comunicación)",
-      "nivel": "ok"
+      "estado": "Inició a las 4:30. Línea 2: Escandón sin servicio hacia Tepalcates y Goma cerrada en ambos sentidos hasta el miércoles 9; Línea 4: Teatro del Pueblo sin servicio hacia Buenavista hasta el viernes 11 (vía Maya Comunicación e Infobae)",
+      "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "La Sección 9 liberó la lateral del Periférico en la colonia Militar y se trasladó a Gobernación; a las 18:00, comuneros de Eloxochitlán en Segob y a las 21:00 concierto de Bruno Mars en el Estadio GNP Seguros (vía Cadena Política e Infobae)",
+      "estado": "Cerradas por manifestantes República de Cuba a la altura de Héroes del 57 (Centro) y Zamora entre Juan Escutia y Fernando Montes de Oca (Cuauhtémoc); cerrada Calzada Manuel Villalongín en Río Neva y Río Pánuco. A las 21:00, concierto en el Estadio GNP Seguros (vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Amarillo",
-    "color": "#eab308",
-    "placas": "No circulan de 5:00 a 22:00 los autos con engomado amarillo, terminación de placa 5 y 6 y holograma 1 o 2. Holograma 0 y 00, eléctricos e híbridos circulan (vía Expansión)"
+    "engomado": "Rosa",
+    "color": "#ec4899",
+    "placas": "Doble Hoy No Circula por contingencia, de 5:00 a 22:00: no circulan holograma 2; holograma 1 con terminación 2, 4, 6, 7, 8 y 0; y holograma 0 y 00 con engomado rosa (placas 7 y 8) (vía El Financiero)"
   },
   "marchas": [
     {
-      "hora": "Mañana",
-      "texto": "Sección 9 del SNTE bloqueó la lateral del Periférico (colonia Militar, Miguel Hidalgo); liberó la vía y se trasladó a Gobernación (vía Cadena Política)"
+      "hora": "7:00",
+      "texto": "Trabajadores del IMSS en Defensa de la Seguridad Social, en el Zócalo (vía Infobae)"
     },
     {
-      "hora": "15:00",
-      "texto": "Normalistas de Ayotzinapa frente a Gobernación (Abraham González 48, colonia Juárez); piden plazas para egresados (vía Infobae)"
+      "hora": "9:00",
+      "texto": "Alianza Nacional de Jubilados frente a la Cámara de Diputados (Venustiano Carranza) y CNTE ante Gobernación, colonia Juárez (vía Infobae)"
     },
     {
-      "hora": "18:00",
-      "texto": "Comuneros de Eloxochitlán de Flores Magón, Oaxaca, en la oficina de atención a organizaciones de Gobernación (General Prim 21); piden cancelar órdenes de aprehensión (vía Infobae)"
+      "hora": "12:00",
+      "texto": "Frente Nacional de Organizaciones para Personas Ciegas y de Baja Visión frente al Congreso capitalino (Donceles y Allende) (vía Infobae)"
     },
     {
-      "hora": "21:00",
-      "texto": "Concierto de Bruno Mars en el Estadio GNP Seguros (Iztacalco), con unos 70 mil asistentes previstos (vía Infobae)"
+      "hora": "14:00",
+      "texto": "Extrabajadores de Ruta 100 en la Secretaría de Gobierno, Plaza de la Constitución; a las 16:00, agrupación Queremos Trabajo Digno en el Zócalo (vía Infobae)"
     }
   ]
 }
