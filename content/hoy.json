@@ -1,22 +1,22 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:50 h",
   "clima": {
     "ahora": 6,
     "max": 24,
     "min": 4,
     "texto": "Mañana fría, con bruma y cielo despejado; la SGIRPC mantiene alerta amarilla por temperaturas de 4 a 6 °C en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tláhuac, Tlalpan y Xochimilco. Por la tarde, máxima de 22 a 24 °C, sin lluvia y con rachas de viento de hasta 35 km/h (SMN, vía Uno TV).",
-    "aire": "A las 5:00 el índice general marcó calidad mala, con riesgo alto; solo la estación de Gustavo A. Madero estaba en mala y el resto de la ciudad entre buena y aceptable (vía Infobae)",
+    "aire": "A las 15:00 la estación Benito Juárez registró 161 ppb de ozono y la CAMe activó la fase 1 de contingencia ambiental; se recomienda evitar actividades al aire libre de 13:00 a 19:00 (vía Uno TV y La Silla Rota)",
     "aire_estado": "bad",
-    "contingencia": "No. No hay contingencia ambiental ni Doble Hoy No Circula este lunes (vía Expansión)",
-    "contingencia_estado": "ok"
+    "contingencia": "Sí. Fase 1 por ozono activada a las 15:00; el martes 8 aplica Doble Hoy No Circula de 5:00 a 22:00: holograma 2, holograma 1 con placas 2, 4, 6, 7, 8 y 0, y holograma 0 y 00 con engomado rosa (vía Uno TV)",
+    "contingencia_estado": "bad"
   },
   "transporte": [
     {
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició servicio a las 5:00 sin reportes de fallas (vía Infobae)",
+      "estado": "La Línea A operó en dos tramos desde las 12:00 por mantenimiento; el servicio se normalizó de Pantitlán a La Paz tras unos 40 minutos (vía N+)",
       "nivel": "ok"
     },
     {
@@ -30,7 +30,7 @@
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Se prevén afectaciones por movilizaciones en Gustavo A. Madero, Cuauhtémoc, Miguel Hidalgo, Venustiano Carranza, Tlalpan y Xochimilco; sigue el Operativo Basílica en GAM y por la noche hay concierto en el Estadio GNP Seguros (vía Infobae)",
+      "estado": "La Sección 9 liberó la lateral del Periférico en la colonia Militar y se trasladó a Gobernación; a las 18:00, comuneros de Eloxochitlán en Segob y a las 21:00 concierto de Bruno Mars en el Estadio GNP Seguros (vía Cadena Política e Infobae)",
       "nivel": "warn"
     }
   ],
@@ -41,20 +41,16 @@
   },
   "marchas": [
     {
-      "hora": "07:00",
-      "texto": "Caravana de mujeres transportistas, unas 500 personas, de Indios Verdes (GAM) a la SCT en Calzada de las Bombas, Coyoacán (vía Infobae)"
-    },
-    {
-      "hora": "08:00",
-      "texto": "Sección 9 del SNTE, del Auditorio Nacional a Lomas de Sotelo (Miguel Hidalgo); piden abrogar la Ley del ISSSTE de 2007 (vía Infobae)"
-    },
-    {
-      "hora": "09:00",
-      "texto": "Alianza Nacional de Jubilados, en la Puerta 1 de la Cámara de Diputados, Venustiano Carranza (vía Infobae)"
+      "hora": "Mañana",
+      "texto": "Sección 9 del SNTE bloqueó la lateral del Periférico (colonia Militar, Miguel Hidalgo); liberó la vía y se trasladó a Gobernación (vía Cadena Política)"
     },
     {
       "hora": "15:00",
       "texto": "Normalistas de Ayotzinapa frente a Gobernación (Abraham González 48, colonia Juárez); piden plazas para egresados (vía Infobae)"
+    },
+    {
+      "hora": "18:00",
+      "texto": "Comuneros de Eloxochitlán de Flores Magón, Oaxaca, en la oficina de atención a organizaciones de Gobernación (General Prim 21); piden cancelar órdenes de aprehensión (vía Infobae)"
     },
     {
       "hora": "21:00",
