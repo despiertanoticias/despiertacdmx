@@ -1,14 +1,14 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:40 h",
   "clima": {
-    "ahora": 9,
+    "ahora": 23,
     "max": 25,
     "min": 6,
-    "texto": "Mañana fría a muy fría, con bruma y bancos de niebla; la SGIRPC activó alerta naranja por 1 a 3 °C en Milpa Alta y Tlalpan, y amarilla (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Tláhuac y Xochimilco. Tarde templada, sin lluvia, con máxima de 23 a 25 °C y rachas de viento de hasta 30 km/h (SMN, vía Uno TV y Maya Comunicación). A las 5:00 el SIMAT marcaba 9 °C.",
-    "aire": "A las 5:00 el índice Aire y Salud marcaba calidad mala y riesgo alto por PM10 y PM2.5; se recomienda evitar actividades al aire libre de 13:00 a 19:00. Próximo aviso de la CAMe a las 10:00 (vía Maya Comunicación)",
+    "texto": "Tarde cálida y despejada, sin lluvia: a las 17:05 la SGIRPC marcaba 23 °C. Esta noche bajará la temperatura; para la madrugada del miércoles hay alerta amarilla por frío en Álvaro Obregón, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco. Hasta el sábado 12 se esperan mínimas de 7 a 11 °C en el valle y de 1 a 6 °C en zonas serranas (vía Maya Comunicación).",
+    "aire": "A las 15:00 la calidad del aire llegó a muy mala, con 145 ppb de ozono en la estación Centro de Ciencias de la Atmósfera (Coyoacán). Se recomienda evitar actividad física intensa al aire libre (vía Maya Comunicación y La Crónica)",
     "aire_estado": "bad",
-    "contingencia": "Sí. Se mantiene la fase 1 por ozono; hoy aplica Doble Hoy No Circula de 5:00 a 22:00: holograma 2, holograma 1 con placas 2, 4, 6, 7, 8 y 0, y holograma 0 y 00 con engomado rosa (placas 7 y 8) (vía El Financiero y Maya Comunicación)",
+    "contingencia": "Sí. La CAMe mantiene la fase 1 por ozono: el Doble Hoy No Circula de hoy aplica hasta las 22:00 y se repetirá el miércoles 9 de 5:00 a 22:00 (vía Maya Comunicación y La Crónica)",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició servicio a las 5:00 sin avisos de fallas; afluencia baja en las líneas 4, 5 y 6 y moderada en el resto (vía Maya Comunicación)",
-      "nivel": "ok"
+      "estado": "Línea 1 tuvo retrasos por la tarde tras el desalojo de un tren en San Lázaro (objeto metálico en las vías); Línea B agiliza trenes tras retirar uno para revisión. Líneas 1 y 2 operan en todas sus estaciones (vía Infobae y Maya Comunicación)",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició a las 4:30. Línea 2: Escandón sin servicio hacia Tepalcates y Goma cerrada en ambos sentidos hasta el miércoles 9; Línea 4: Teatro del Pueblo sin servicio hacia Buenavista hasta el viernes 11 (vía Maya Comunicación e Infobae)",
+      "estado": "Línea 1 sin servicio entre Ciudad Universitaria y Villa Olímpica por movilizaciones (opera de Indios Verdes a Doctor Gálvez y de El Caminero a Corregidora); Línea 2 con retraso y Goma y Escandón con cierres hasta el miércoles 9 (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cerradas por manifestantes República de Cuba a la altura de Héroes del 57 (Centro) y Zamora entre Juan Escutia y Fernando Montes de Oca (Cuauhtémoc); cerrada Calzada Manuel Villalongín en Río Neva y Río Pánuco. A las 21:00, concierto en el Estadio GNP Seguros (vía Maya Comunicación)",
+      "estado": "Bloqueo de manifestantes en Insurgentes Sur antes de Camino a Santa Teresa (alternativas: Calzada de Tlalpan o Picacho-Ajusco). Carga en Periférico, Circuito Interior y Viaducto; lentitud en Chapultepec de Balderas a Insurgentes (corte 18:00, vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
