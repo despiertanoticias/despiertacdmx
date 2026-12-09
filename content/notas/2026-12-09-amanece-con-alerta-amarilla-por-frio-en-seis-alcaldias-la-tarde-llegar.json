@@ -1,0 +1,26 @@
+{
+  "titulo": "Amanece con alerta amarilla por frío en seis alcaldías; la tarde llegará hasta 26 grados",
+  "seccion": "ciudad",
+  "fecha": "2026-12-09T06:22",
+  "resumen": "La SGIRPC activó alerta amarilla de 3:00 a 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con mínimas de 4 a 6 °C. El SMN prevé un día sin lluvia, con niebla temprano y una máxima de 24 a 26 °C. Para el jueves 10 al sábado 12 se esperan lluvias ligeras y aisladas por la tarde, mínimas de 7 a 11 °C en el valle y rachas de viento de hasta 45 km/h.",
+  "cuerpo": "",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Publimetro",
+      "enlace": "https://www.publimetro.com.mx/noticias/2026/12/09/abrigate-bien-cdmx-amanecera-con-temperaturas-de-hasta-4-grados-en-seis-alcaldias/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/pronostico-clima-ciudad-mexico/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/estados/ciudad-de-mexico/prepara-el-abrigo-pronostican-frios-y-lluvias-del-10-al-12-de-diciembre-en-la-cdmx/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

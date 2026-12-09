@@ -1,14 +1,14 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
     "ahora": 23,
-    "max": 25,
-    "min": 6,
-    "texto": "Tarde cálida y despejada, sin lluvia: a las 17:05 la SGIRPC marcaba 23 °C. Esta noche bajará la temperatura; para la madrugada del miércoles hay alerta amarilla por frío en Álvaro Obregón, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco. Hasta el sábado 12 se esperan mínimas de 7 a 11 °C en el valle y de 1 a 6 °C en zonas serranas (vía Maya Comunicación).",
-    "aire": "A las 15:00 la calidad del aire llegó a muy mala, con 145 ppb de ozono en la estación Centro de Ciencias de la Atmósfera (Coyoacán). Se recomienda evitar actividad física intensa al aire libre (vía Maya Comunicación y La Crónica)",
+    "max": 26,
+    "min": 4,
+    "texto": "Mañana fría y tarde cálida, sin lluvia: el SMN prevé mínima de 4 a 6 °C con niebla temprano y máxima de 24 a 26 °C. Alerta amarilla por frío de 3:00 a 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco. Del jueves 10 al sábado 12 podría haber lluvias ligeras y aisladas por la tarde (vía Uno TV y Publimetro, con datos de SMN y SGIRPC).",
+    "aire": "La CAMe prevé ozono en niveles malos a muy malos por viento débil, cielo despejado y fuerte radiación solar. Se recomienda evitar actividades al aire libre de 13:00 a 19:00, sobre todo niñas, niños, adultos mayores y personas con padecimientos respiratorios (vía Maya Comunicación)",
     "aire_estado": "bad",
-    "contingencia": "Sí. La CAMe mantiene la fase 1 por ozono: el Doble Hoy No Circula de hoy aplica hasta las 22:00 y se repetirá el miércoles 9 de 5:00 a 22:00 (vía Maya Comunicación y La Crónica)",
+    "contingencia": "Sí. Sigue la fase 1 por ozono (octava contingencia del año): Doble Hoy No Circula de 5:00 a 22:00. La CAMe dará su siguiente aviso a las 10:00 (vía Maya Comunicación)",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,45 +16,37 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Línea 1 tuvo retrasos por la tarde tras el desalojo de un tren en San Lázaro (objeto metálico en las vías); Línea B agiliza trenes tras retirar uno para revisión. Líneas 1 y 2 operan en todas sus estaciones (vía Infobae y Maya Comunicación)",
+      "estado": "Inició a las 5:00 con todas sus estaciones abiertas; se reportan atrasos en la Línea B (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 1 sin servicio entre Ciudad Universitaria y Villa Olímpica por movilizaciones (opera de Indios Verdes a Doctor Gálvez y de El Caminero a Corregidora); Línea 2 con retraso y Goma y Escandón con cierres hasta el miércoles 9 (vía Maya Comunicación)",
+      "estado": "Línea 1 afectada por una manifestación en El Chopo-Hamburgo; estaciones Escandón y Goma con intervención. Líneas 4, 5, 6 y 7 operan con normalidad (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Bloqueo de manifestantes en Insurgentes Sur antes de Camino a Santa Teresa (alternativas: Calzada de Tlalpan o Picacho-Ajusco). Carga en Periférico, Circuito Interior y Viaducto; lentitud en Chapultepec de Balderas a Insurgentes (corte 18:00, vía Maya Comunicación)",
+      "estado": "Aplica el Doble Hoy No Circula de 5:00 a 22:00 y se reporta una marcha en Reforma. Hacia el 11 y 12 de diciembre habrá cierres al tránsito en el Tepeyac por el operativo Basílica (vía Maya Comunicación e Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rosa",
-    "color": "#ec4899",
-    "placas": "Doble Hoy No Circula por contingencia, de 5:00 a 22:00: no circulan holograma 2; holograma 1 con terminación 2, 4, 6, 7, 8 y 0; y holograma 0 y 00 con engomado rosa (placas 7 y 8) (vía El Financiero)"
+    "engomado": "Rojo",
+    "color": "#dc2626",
+    "placas": "Doble Hoy No Circula por contingencia, de 5:00 a 22:00: no circulan holograma 2 ni autos sin holograma; holograma 1 con terminación 1, 3, 4, 5, 7 y 9; y holograma 0 y 00 con engomado rojo (placas 3 y 4). Taxis con holograma 00, 0, 1 o 2 no circulan de 10:00 a 22:00 (vía Maya Comunicación)"
   },
   "marchas": [
     {
-      "hora": "7:00",
-      "texto": "Trabajadores del IMSS en Defensa de la Seguridad Social, en el Zócalo (vía Infobae)"
-    },
-    {
-      "hora": "9:00",
-      "texto": "Alianza Nacional de Jubilados frente a la Cámara de Diputados (Venustiano Carranza) y CNTE ante Gobernación, colonia Juárez (vía Infobae)"
+      "hora": "Mañana",
+      "texto": "Manifestación que afecta la Línea 1 del Metrobús en El Chopo-Hamburgo (vía Infobae) y marcha reportada sobre Paseo de la Reforma (vía Maya Comunicación)"
     },
     {
       "hora": "12:00",
-      "texto": "Frente Nacional de Organizaciones para Personas Ciegas y de Baja Visión frente al Congreso capitalino (Donceles y Allende) (vía Infobae)"
-    },
-    {
-      "hora": "14:00",
-      "texto": "Extrabajadores de Ruta 100 en la Secretaría de Gobierno, Plaza de la Constitución; a las 16:00, agrupación Queremos Trabajo Digno en el Zócalo (vía Infobae)"
+      "texto": "Funciones de teatro de la comitiva zapatista en la explanada de La Espiga, CCU de la UNAM; segunda función a las 14:00 (vía Infobae)"
     }
   ]
 }

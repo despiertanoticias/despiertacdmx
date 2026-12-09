@@ -1,0 +1,22 @@
+{
+  "titulo": "Empresas de EU atribuyen a la inteligencia artificial 28% de los despidos anunciados en noviembre",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-09T06:10",
+  "resumen": "Según el informe de Challenger, Gray & Christmas, los recortes anunciados en Estados Unidos sumaron 75,321 en noviembre, 71% más que en octubre, y en 20,992 casos los empleadores citaron la IA como motivo. En lo que va del año, la IA aparece en 142,393 de 692,510 despidos anunciados, cerca de 21%.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "AI.info",
+      "enlace": "https://ai.info/es/news/us-november-job-cut-plans-ai-2026"
+    },
+    {
+      "medio": "Challenger, Gray & Christmas",
+      "enlace": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
