@@ -1,0 +1,22 @@
+{
+  "titulo": "La Fed sube su tasa a 4.00-4.25% por unanimidad, pese a la petición de Trump",
+  "seccion": "economia",
+  "fecha": "2026-12-09T18:16",
+  "resumen": "La Reserva Federal de Estados Unidos aumentó su tasa 25 puntos base, con 12 votos a favor y ninguno en contra, en su segunda alza del año. El presidente Donald Trump había pedido públicamente bajarla. La mayoría de los integrantes del comité prevé más aumentos en 2027, y el presidente del organismo, Kevin Warsh, se comprometió a regresar la inflación a su meta, que es de 2%. El S&P 500 perdía cerca de 1% tras el anuncio.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Forbes",
+      "enlace": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/fed-unanimously-votes-to-raise-interest-rates-even-after-trumps-appeal/"
+    },
+    {
+      "medio": "Yahoo Finance",
+      "enlace": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

@@ -1,0 +1,26 @@
+{
+  "titulo": "La contingencia por ozono cumple 48 horas; a las 20:00 se define el Doble Hoy No Circula del jueves",
+  "seccion": "ciudad",
+  "fecha": "2026-12-09T18:19",
+  "resumen": "La CAMe mantuvo la fase 1 en el Valle de México después de que el aire llegara a «muy mala» calidad a las 15:00, con un máximo de 139 partes por billón de ozono en Ajusco Medio, Tlalpan. El siguiente aviso, previsto para las 20:00, dirá si la medida sigue el jueves 10. Si se mantiene, de 5:00 a 22:00 no circularían los autos con holograma 2 o sin holograma, los de holograma 1 con placa terminada en número par y los de holograma 0 y 00 con engomado verde (placas 1 y 2).",
+  "cuerpo": "",
+  "imagen_tema": "angel",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Jornada",
+      "enlace": "https://www.jornada.com.mx/noticia/2026/12/09/capital/came-continua-fase-1-de-contingencia-ambiental-por-muy-mala-calidad-del-aire"
+    },
+    {
+      "medio": "Expansión Política",
+      "enlace": "https://politica.expansion.mx/cdmx/2026/12/09/doble-hoy-no-circula-cdmx-edomex-jueves-10-de-diciembre"
+    },
+    {
+      "medio": "Diario de México",
+      "enlace": "https://www.diariodemexico.com/mi-ciudad/mantienen-contingencia-ambiental-en-valle-mexico-se-perfila-doble-hoy-no-circula-10-diciembre"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

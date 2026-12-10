@@ -1,14 +1,14 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:20 h",
   "clima": {
     "ahora": 23,
     "max": 26,
     "min": 4,
-    "texto": "Mañana fría y tarde cálida, sin lluvia: el SMN prevé mínima de 4 a 6 °C con niebla temprano y máxima de 24 a 26 °C. Alerta amarilla por frío de 3:00 a 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco. Del jueves 10 al sábado 12 podría haber lluvias ligeras y aisladas por la tarde (vía Uno TV y Publimetro, con datos de SMN y SGIRPC).",
-    "aire": "La CAMe prevé ozono en niveles malos a muy malos por viento débil, cielo despejado y fuerte radiación solar. Se recomienda evitar actividades al aire libre de 13:00 a 19:00, sobre todo niñas, niños, adultos mayores y personas con padecimientos respiratorios (vía Maya Comunicación)",
+    "texto": "Noche fresca. Para el jueves 10 hay alerta amarilla por frío hasta las 8:00, con 4 a 6 °C, en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Tlalpan; máxima de 20 a 22 °C y lluvia ligera y aislada por la tarde. El viernes sería más frío, con mínima de 6 a 8 °C y máxima de 18 a 20 °C (vía Uno TV y Maya Comunicación, con datos de la SGIRPC).",
+    "aire": "Muy mala a las 15:00, con máximo de 139 ppb de ozono en Ajusco Medio, Tlalpan. La CAMe prevé que siga entre mala y muy mala en las próximas horas (vía La Jornada)",
     "aire_estado": "bad",
-    "contingencia": "Sí. Sigue la fase 1 por ozono (octava contingencia del año): Doble Hoy No Circula de 5:00 a 22:00. La CAMe dará su siguiente aviso a las 10:00 (vía Maya Comunicación)",
+    "contingencia": "Sí. Sigue la fase 1 por ozono tras 48 horas (octava contingencia del año). La CAMe informará a las 20:00 si continúa el jueves 10 (vía La Jornada y Expansión Política)",
     "contingencia_estado": "bad"
   },
   "transporte": [
@@ -16,37 +16,37 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 con todas sus estaciones abiertas; se reportan atrasos en la Línea B (vía Infobae)",
+      "estado": "Todas las estaciones abrieron. Por la mañana hubo retrasos y saturación en las líneas 3, 7 y B; sin reporte nuevo de la tarde (vía Publimetro y La Razón)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 1 afectada por una manifestación en El Chopo-Hamburgo; estaciones Escandón y Goma con intervención. Líneas 4, 5, 6 y 7 operan con normalidad (vía Infobae)",
+      "estado": "Por la mañana, Línea 1 afectada por una manifestación en El Chopo-Hamburgo y estaciones Escandón y Goma con intervención; sin reporte nuevo de la tarde (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Aplica el Doble Hoy No Circula de 5:00 a 22:00 y se reporta una marcha en Reforma. Hacia el 11 y 12 de diciembre habrá cierres al tránsito en el Tepeyac por el operativo Basílica (vía Maya Comunicación e Infobae)",
+      "estado": "Doble Hoy No Circula hasta las 22:00. Ya se reabrió el acceso a la Terminal 1 del AICM tras el bloqueo de la mañana. El 11 y 12 de diciembre habrá cierres en el Tepeyac por el operativo Basílica (vía La Razón, Uno TV e Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
     "engomado": "Rojo",
     "color": "#dc2626",
-    "placas": "Doble Hoy No Circula por contingencia, de 5:00 a 22:00: no circulan holograma 2 ni autos sin holograma; holograma 1 con terminación 1, 3, 4, 5, 7 y 9; y holograma 0 y 00 con engomado rojo (placas 3 y 4). Taxis con holograma 00, 0, 1 o 2 no circulan de 10:00 a 22:00 (vía Maya Comunicación)"
+    "placas": "Doble Hoy No Circula por contingencia, de 5:00 a 22:00: no circulan holograma 2 ni autos sin holograma; holograma 1 con terminación 1, 3, 4, 5, 7 y 9; y holograma 0 y 00 con engomado rojo (placas 3 y 4). Taxis con holograma 00, 0, 1 o 2 no circulan de 10:00 a 22:00 (vía Maya Comunicación). Jueves 10: engomado verde (1 y 2); si sigue la contingencia, tampoco circularían holograma 2, autos sin holograma ni holograma 1 con terminación par (vía Diario de México)"
   },
   "marchas": [
     {
-      "hora": "Mañana",
-      "texto": "Manifestación que afecta la Línea 1 del Metrobús en El Chopo-Hamburgo (vía Infobae) y marcha reportada sobre Paseo de la Reforma (vía Maya Comunicación)"
+      "hora": "19:00",
+      "texto": "Serenata de aficionados de Chivas frente al hotel Hyatt Regency, Insurgentes Sur 724, colonia Del Valle (vía Uno TV)"
     },
     {
-      "hora": "12:00",
-      "texto": "Funciones de teatro de la comitiva zapatista en la explanada de La Espiga, CCU de la UNAM; segunda función a las 14:00 (vía Infobae)"
+      "hora": "21:00",
+      "texto": "Lectura de poesía del colectivo Mujeres Mazatecas en la Suprema Corte, Pino Suárez 2, Centro Histórico (vía Uno TV e Infobae)"
     }
   ]
 }
