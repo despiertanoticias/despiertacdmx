@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "06:50 h",
   "clima": {
-    "ahora": 23,
-    "max": 22,
-    "min": 4,
-    "texto": "Tarde templada, con máxima de 21 a 24 °C, y noche fría, de unos 10 °C. Protección Civil emitió una alerta especial por frío y lluvias del 10 al 12 de diciembre: madrugadas de 7 a 11 °C en zonas urbanas y de 1 a 6 °C en zonas serranas, lluvias ligeras aisladas y rachas de más de 40 km/h; se recomienda paraguas sobre todo el viernes por la tarde (vía Expansión, con datos de la SGIRPC).",
-    "aire": "Mala a las 15:00 en la mayor parte de la CDMX y la zona conurbada, según el índice Aire y Salud; grupos sensibles deben reducir actividades al aire libre (vía El Heraldo de México)",
+    "ahora": 8,
+    "max": 24,
+    "min": 7,
+    "texto": "Mañana fría a muy fría, con bancos de niebla; tarde templada. Conagua prevé mínima de 7 a 9 °C y máxima de 22 a 24 °C, cielo nublado a medio nublado, sin lluvia, y rachas de viento de hasta 40 km/h. Alerta naranja por frío (1 a 3 °C) en Magdalena Contreras y Tlalpan, y amarilla (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Milpa Alta y Xochimilco, de la 1:00 a las 9:00 (vía N+ y TV Azteca, con datos de Conagua y la SGIRPC).",
+    "aire": "El jueves a las 15:00 fue mala en la mayor parte de la CDMX y la zona conurbada, según el índice Aire y Salud; grupos sensibles deben limitar actividades al aire libre por la tarde (vía El Heraldo de México)",
     "aire_estado": "bad",
-    "contingencia": "No. Sin contingencia activada hasta la tarde; el viernes aplica el Hoy No Circula normal, salvo que la CAMe active la fase 1 (vía El Heraldo de México)",
+    "contingencia": "No. Sin contingencia ambiental activa; el viernes aplica el Hoy No Circula normal (vía Publimetro)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,41 +16,49 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 con todas sus estaciones abiertas; se reportan retrasos en la Línea A hacia Pantitlán (vía Infobae)",
+      "estado": "Inició a las 5:00 con todas sus estaciones abiertas; usuarios reportan atrasos de unos 15 minutos en la Línea 3 (Potrero, dirección Universidad). Por el operativo Basílica 2026 podrían cerrarse accesos cercanos a la Basílica (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Estaciones Escandón y Goma con intervención; afectaciones temporales en la Línea 6 (La Villa a Martín Carrera) y la Línea 7 (Gustavo A. Madero y De los Misterios) por las peregrinaciones. Líneas 1, 4 y 5, con servicio regular (vía Infobae)",
+      "estado": "Inició a las 4:30. Estaciones de las líneas 6 y 7 cercanas a la Basílica, cerradas o con afectaciones el viernes y el sábado por las peregrinaciones; sin incidencias reportadas en el resto (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cierres en Calzada de Guadalupe, Misterios y vías cercanas a la Basílica por el operativo guadalupano, con prioridad al paso peatonal. A las 20:00 se juega la final de ida Cruz Azul-Chivas en el Estadio Banorte; se prevé mucha afluencia en Calzada de Tlalpan (vía La Jornada e Infobae)",
+      "estado": "Cerradas hasta el sábado Insurgentes Norte, Cantera, Talismán, Martín Carrera y Ferrocarril Hidalgo; alternativas: Eduardo Molina, Eje 3 Norte, Calzada Vallejo, Eje Central y Periférico. Por la noche, conciertos de Ed Sheeran (Estadio Ciudad de los Deportes) y Gorillaz (Palacio de los Deportes) (vía UnoTV e Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Verde",
-    "color": "#16a34a",
-    "placas": "Programa normal, sin contingencia: descansan los autos con engomado verde, placas terminadas en 1 y 2, según su holograma (vía La Silla Rota y Publimetro)"
+    "engomado": "Azul",
+    "color": "#2563eb",
+    "placas": "Programa normal, sin contingencia: descansan los autos con engomado azul, placas terminadas en 9 y 0, con holograma 1 o 2, de 5:00 a 22:00 (vía Publimetro)"
   },
   "marchas": [
     {
+      "hora": "09:00",
+      "texto": "Asamblea Nacional de Usuarios de Energía Eléctrica, de la CFE (Reforma 164) a Palacio Nacional; unas 3 mil personas (vía Infobae)"
+    },
+    {
+      "hora": "09:00",
+      "texto": "Alianza Nacional de Jubilados, en la Cámara de Diputados (vía Infobae)"
+    },
+    {
+      "hora": "12:00",
+      "texto": "Luciérnagas Buscadoras, en la Estela de Luz (vía Infobae)"
+    },
+    {
       "hora": "17:00",
-      "texto": "Núcleo de Solicitantes de Vivienda en la Secretaría de Vivienda, Canela 660, Granjas México (vía Infobae)"
+      "texto": "México Unido Contra la Delincuencia en la Estela de Luz; vecinos desalojados de la Roma Norte en la Secretaría de Vivienda, Canela 660 (vía Infobae)"
     },
     {
       "hora": "Noche",
-      "texto": "Al menos cinco rodadas ciclistas desde Iztapalapa, Cuauhtémoc y Benito Juárez hacia el alumbrado del Zócalo, Lindavista, Lomas de Sotelo y el Cerro de la Estrella (vía Infobae)"
-    },
-    {
-      "hora": "20:00",
-      "texto": "Final de ida Cruz Azul-Chivas en el Estadio Banorte, con asistencia estimada de hasta 87 mil personas (vía Infobae)"
+      "texto": "Rodadas y peregrinaciones hacia la Basílica desde Mixquic, Metro Coyuya y Tláhuac; Mañanitas a la Virgen a las 00:00 (vía Infobae y Récord)"
     }
   ]
 }

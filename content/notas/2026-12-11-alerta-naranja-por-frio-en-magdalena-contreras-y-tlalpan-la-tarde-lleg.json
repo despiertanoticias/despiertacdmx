@@ -1,0 +1,22 @@
+{
+  "titulo": "Alerta naranja por frío en Magdalena Contreras y Tlalpan; la tarde llegará a 24 grados",
+  "seccion": "ciudad",
+  "fecha": "2026-12-11T06:56",
+  "resumen": "Protección Civil activó la alerta naranja, con temperaturas de 1 a 3 °C, en Magdalena Contreras y Tlalpan, y la amarilla, de 4 a 6 °C, en Álvaro Obregón, Cuajimalpa, Milpa Alta y Xochimilco; el frío más intenso va de la 1:00 a las 9:00. Conagua prevé una mínima de 7 a 9 °C y una máxima de 22 a 24 °C en la ciudad, cielo nublado por la mañana, sin lluvia, y rachas de viento de hasta 40 km/h.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "N+",
+      "enlace": "https://www.nmas.com.mx/ciudad-de-mexico/clima/pronostico-del-tiempo/frio-cdmx-11-de-diciembre-2026-como-estara-clima-previo-celebracion-virgen-de-guadalupe/"
+    },
+    {
+      "medio": "TV Azteca",
+      "enlace": "https://www.tvazteca.com/aztecanoticias/clima-y-frio-extremo-en-cdmx-hoy-11-de-diciembre-alcaldias-en-alerta-por-heladas-y-bajas-temperatura-a-que-hora-baja-el-termometro/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
