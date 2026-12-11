@@ -1,14 +1,14 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 23,
     "max": 22,
     "min": 4,
-    "texto": "Mañana fría con nubosidad, bruma y niebla: mínima de 4 a 6 °C y máxima de 20 a 22 °C, con lluvias aisladas y rachas de viento de hasta 40 km/h. Alerta amarilla por frío hasta las 8:00 en cinco alcaldías, entre ellas Álvaro Obregón, Magdalena Contreras, Milpa Alta y Tlalpan (vía Uno TV, con datos de SMN y SGIRPC).",
-    "aire": "Mala a las 5:00, con riesgo alto para la salud; las estaciones de Gustavo A. Madero e Iztacalco registraban mala calidad. Personas sensibles deben tomar precauciones (vía Infobae)",
+    "texto": "Tarde templada, con máxima de 21 a 24 °C, y noche fría, de unos 10 °C. Protección Civil emitió una alerta especial por frío y lluvias del 10 al 12 de diciembre: madrugadas de 7 a 11 °C en zonas urbanas y de 1 a 6 °C en zonas serranas, lluvias ligeras aisladas y rachas de más de 40 km/h; se recomienda paraguas sobre todo el viernes por la tarde (vía Expansión, con datos de la SGIRPC).",
+    "aire": "Mala a las 15:00 en la mayor parte de la CDMX y la zona conurbada, según el índice Aire y Salud; grupos sensibles deben reducir actividades al aire libre (vía El Heraldo de México)",
     "aire_estado": "bad",
-    "contingencia": "No. La CAMe suspendió la fase 1 por ozono el miércoles a las 20:00; hoy no hay Doble Hoy No Circula (vía La Silla Rota y N+)",
+    "contingencia": "No. Sin contingencia activada hasta la tarde; el viernes aplica el Hoy No Circula normal, salvo que la CAMe active la fase 1 (vía El Heraldo de México)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -30,7 +30,7 @@
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cierres totales, parciales o intermitentes en Calzada de Guadalupe, Misterios y otras vías cercanas a la Basílica por el operativo, vigente hasta el 13 de diciembre. A las 20:00 hay final en el Estadio Banorte (vía Ámbito e Infobae)",
+      "estado": "Cierres en Calzada de Guadalupe, Misterios y vías cercanas a la Basílica por el operativo guadalupano, con prioridad al paso peatonal. A las 20:00 se juega la final de ida Cruz Azul-Chivas en el Estadio Banorte; se prevé mucha afluencia en Calzada de Tlalpan (vía La Jornada e Infobae)",
       "nivel": "warn"
     }
   ],
@@ -41,32 +41,16 @@
   },
   "marchas": [
     {
-      "hora": "09:00",
-      "texto": "Alianza Nacional de Jubilados en la Cámara de Diputados, Venustiano Carranza, por pensiones y la reforma al artículo 127 (vía Infobae)"
-    },
-    {
-      "hora": "09:00",
-      "texto": "Frente Común Lupilla Xiu, concentración en los Juzgados Penales, colonia Doctores (vía Infobae)"
-    },
-    {
-      "hora": "09:30",
-      "texto": "Comité de Solidaridad con El Salvador en la embajada de ese país, Polanco (vía Infobae)"
-    },
-    {
-      "hora": "11:00",
-      "texto": "Frente Nacional de Movimientos y Organizaciones Populares en el Zócalo, por salario y vivienda (vía Infobae)"
-    },
-    {
-      "hora": "11:00",
-      "texto": "Unidad Nacional Independiente en Resistencia, conferencia de prensa en la Secretaría de Gobernación (vía Infobae)"
-    },
-    {
-      "hora": "12:00",
-      "texto": "Extrabajadores de Ruta 100 en el Hemiciclo a Juárez (vía Infobae)"
-    },
-    {
       "hora": "17:00",
       "texto": "Núcleo de Solicitantes de Vivienda en la Secretaría de Vivienda, Canela 660, Granjas México (vía Infobae)"
+    },
+    {
+      "hora": "Noche",
+      "texto": "Al menos cinco rodadas ciclistas desde Iztapalapa, Cuauhtémoc y Benito Juárez hacia el alumbrado del Zócalo, Lindavista, Lomas de Sotelo y el Cerro de la Estrella (vía Infobae)"
+    },
+    {
+      "hora": "20:00",
+      "texto": "Final de ida Cruz Azul-Chivas en el Estadio Banorte, con asistencia estimada de hasta 87 mil personas (vía Infobae)"
     }
   ]
 }

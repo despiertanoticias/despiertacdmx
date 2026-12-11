@@ -1,0 +1,22 @@
+{
+  "titulo": "Wall Street cae por temores sobre la IA; Nscale frena un centro de datos con capacidad contratada por Anthropic",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-10T18:23",
+  "resumen": "Nscale, proveedor de infraestructura respaldado por Nvidia, suspendió temporalmente las obras de su centro de datos Monarch, en Virginia Occidental, mientras cierra su financiamiento; espera reanudar en el primer trimestre de 2027. Anthropic había contratado capacidad ahí por hasta 44,600 millones de dólares. El anuncio pesó en los índices tecnológicos de Estados Unidos.",
+  "cuerpo": "",
+  "imagen_tema": "tech2",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Expansión",
+      "enlace": "https://expansion.mx/mercados/2026/12/10/tipo-cambio-hoy-wall-street-cae-ante-fed-temores-ia"
+    },
+    {
+      "medio": "La Jornada",
+      "enlace": "https://www.jornada.com.mx/noticia/2026/12/10/economia/peso-rompe-la-barrera-de-los-20-pesos-por-dolar-su-peor-nivel-desde-abril-de-2025"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
