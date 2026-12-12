@@ -1,14 +1,14 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "06:50 h",
+  "actualizado": "18:35 h",
   "clima": {
     "ahora": 8,
     "max": 24,
     "min": 7,
-    "texto": "Mañana fría a muy fría, con bancos de niebla; tarde templada. Conagua prevé mínima de 7 a 9 °C y máxima de 22 a 24 °C, cielo nublado a medio nublado, sin lluvia, y rachas de viento de hasta 40 km/h. Alerta naranja por frío (1 a 3 °C) en Magdalena Contreras y Tlalpan, y amarilla (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Milpa Alta y Xochimilco, de la 1:00 a las 9:00 (vía N+ y TV Azteca, con datos de Conagua y la SGIRPC).",
-    "aire": "El jueves a las 15:00 fue mala en la mayor parte de la CDMX y la zona conurbada, según el índice Aire y Salud; grupos sensibles deben limitar actividades al aire libre por la tarde (vía El Heraldo de México)",
-    "aire_estado": "bad",
-    "contingencia": "No. Sin contingencia ambiental activa; el viernes aplica el Hoy No Circula normal (vía Publimetro)",
+    "texto": "Tarde templada y noche fría. Conagua previó para el viernes una máxima de 22 a 24 °C, sin lluvia y con rachas de hasta 40 km/h. Para el sábado 12, la SGIRPC activó alerta amarilla por frío (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan, de las 2:00 a las 8:00, por el frente frío 11 (vía Crónica, con datos de la SGIRPC y el SMN).",
+    "aire": "Buena en la mayor parte de la capital y aceptable en Azcapotzalco, según el reporte de las 10:00 del Sistema de Monitoreo Atmosférico; mala en Cuautitlán Izcalli (vía Crónica)",
+    "aire_estado": "ok",
+    "contingencia": "No. Sin contingencia activa; por ahora se descarta para el sábado 12, aunque podría activarse si la pirotecnia eleva la contaminación (vía Crónica)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 con todas sus estaciones abiertas; usuarios reportan atrasos de unos 15 minutos en la Línea 3 (Potrero, dirección Universidad). Por el operativo Basílica 2026 podrían cerrarse accesos cercanos a la Basílica (vía Infobae)",
+      "estado": "Línea 8 con demoras de más de 20 minutos y estaciones saturadas por un objeto en las vías; la Línea 3 reportó alta afluencia y la B marcha lenta por revisión de un tren. Operativo Basílica 2026 activo hasta el sábado (vía Eje Central y El Gráfico)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Inició a las 4:30. Estaciones de las líneas 6 y 7 cercanas a la Basílica, cerradas o con afectaciones el viernes y el sábado por las peregrinaciones; sin incidencias reportadas en el resto (vía Infobae)",
+      "estado": "Línea 6 sin servicio entre La Villa y De los Misterios, y podrían cerrar Gustavo A. Madero y Martín Carrera; Línea 7 opera solo de Talismán a Campo Marte; Línea 4 norte sin ascenso ni descenso entre Alcaldía Cuauhtémoc y Museo San Carlos por la verbena navideña (vía Eje Central)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cerradas hasta el sábado Insurgentes Norte, Cantera, Talismán, Martín Carrera y Ferrocarril Hidalgo; alternativas: Eduardo Molina, Eje 3 Norte, Calzada Vallejo, Eje Central y Periférico. Por la noche, conciertos de Ed Sheeran (Estadio Ciudad de los Deportes) y Gorillaz (Palacio de los Deportes) (vía UnoTV e Infobae)",
+      "estado": "Cerradas hasta el sábado Insurgentes Norte, Cantera, Talismán, Martín Carrera y Ferrocarril Hidalgo; alternativas: Eduardo Molina, Eje 3 Norte, Calzada Vallejo, Eje Central y Periférico. Esta noche, conciertos de Ed Sheeran y Gorillaz y la semifinal femenil Pumas-América en CU a las 19:00 (vía UnoTV e Infobae)",
       "nivel": "warn"
     }
   ],
@@ -41,24 +41,24 @@
   },
   "marchas": [
     {
-      "hora": "09:00",
-      "texto": "Asamblea Nacional de Usuarios de Energía Eléctrica, de la CFE (Reforma 164) a Palacio Nacional; unas 3 mil personas (vía Infobae)"
-    },
-    {
-      "hora": "09:00",
-      "texto": "Alianza Nacional de Jubilados, en la Cámara de Diputados (vía Infobae)"
-    },
-    {
-      "hora": "12:00",
-      "texto": "Luciérnagas Buscadoras, en la Estela de Luz (vía Infobae)"
-    },
-    {
       "hora": "17:00",
-      "texto": "México Unido Contra la Delincuencia en la Estela de Luz; vecinos desalojados de la Roma Norte en la Secretaría de Vivienda, Canela 660 (vía Infobae)"
+      "texto": "México Unido Contra la Delincuencia en la Estela de Luz; vecinos desalojados de la Roma Norte en la Secretaría de Vivienda, Canela 660, Iztacalco (vía Infobae)"
     },
     {
-      "hora": "Noche",
-      "texto": "Rodadas y peregrinaciones hacia la Basílica desde Mixquic, Metro Coyuya y Tláhuac; Mañanitas a la Virgen a las 00:00 (vía Infobae y Récord)"
+      "hora": "18:00",
+      "texto": "Rodada ciclista de Plaza Juárez, San Andrés Mixquic, a la Basílica (vía Infobae)"
+    },
+    {
+      "hora": "18:30",
+      "texto": "Colectivo «Una Luz en el Camino» peregrina del Metro Coyuya a la Basílica para exigir justicia por personas desaparecidas (vía Infobae)"
+    },
+    {
+      "hora": "20:00",
+      "texto": "Segunda rodada hacia la Basílica desde avenida Tláhuac, colonia El Triángulo (vía Infobae)"
+    },
+    {
+      "hora": "00:00",
+      "texto": "Mañanitas a la Virgen en la Basílica de Guadalupe (vía Récord)"
     }
   ]
 }
