@@ -1,14 +1,14 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "18:35 h",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": 8,
-    "max": 24,
-    "min": 7,
-    "texto": "Tarde templada y noche fría. Conagua previó para el viernes una máxima de 22 a 24 °C, sin lluvia y con rachas de hasta 40 km/h. Para el sábado 12, la SGIRPC activó alerta amarilla por frío (4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan, de las 2:00 a las 8:00, por el frente frío 11 (vía Crónica, con datos de la SGIRPC y el SMN).",
-    "aire": "Buena en la mayor parte de la capital y aceptable en Azcapotzalco, según el reporte de las 10:00 del Sistema de Monitoreo Atmosférico; mala en Cuautitlán Izcalli (vía Crónica)",
-    "aire_estado": "ok",
-    "contingencia": "No. Sin contingencia activa; por ahora se descarta para el sábado 12, aunque podría activarse si la pirotecnia eleva la contaminación (vía Crónica)",
+    "max": 22,
+    "min": 9,
+    "texto": "Día de cielo nublado (82% de nubosidad) y apenas 6% de probabilidad de lluvia, con máxima de 22 °C y mínima de 9 °C (vía Infobae). La SGIRPC mantiene alerta amarilla por frío de 4 a 6 °C entre las 2:00 y las 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan. El frente frío 11 se aleja y un nuevo frente se acercará a la frontera norte el domingo.",
+    "aire": "Mala, con riesgo alto, en la estación de Gustavo A. Madero según el reporte de las 05:00; aceptable en Azcapotzalco, Coyoacán e Iztapalapa y buena en el resto de la capital (vía Infobae)",
+    "aire_estado": "warn",
+    "contingencia": "No. Sin contingencia ambiental activa (vía Infobae)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,49 +16,33 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Línea 8 con demoras de más de 20 minutos y estaciones saturadas por un objeto en las vías; la Línea 3 reportó alta afluencia y la B marcha lenta por revisión de un tren. Operativo Basílica 2026 activo hasta el sábado (vía Eje Central y El Gráfico)",
+      "estado": "Las 12 líneas operan de 6:00 a 24:00 sin cierre de estaciones; podrían cerrarse accesos de forma temporal. Atención prioritaria en La Villa-Basílica, Deportivo 18 de Marzo, Martín Carrera e Instituto del Petróleo por el Operativo Basílica (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 6 sin servicio entre La Villa y De los Misterios, y podrían cerrar Gustavo A. Madero y Martín Carrera; Línea 7 opera solo de Talismán a Campo Marte; Línea 4 norte sin ascenso ni descenso entre Alcaldía Cuauhtémoc y Museo San Carlos por la verbena navideña (vía Eje Central)",
+      "estado": "Línea 6 sin servicio en La Villa, De los Misterios, Hospital Infantil La Villa y Gustavo A. Madero; Línea 7 solo entre Talismán y Campo Marte, de 4:30 a 18:00. Nochebús, tarifa de 7 pesos (vía Infobae)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cerradas hasta el sábado Insurgentes Norte, Cantera, Talismán, Martín Carrera y Ferrocarril Hidalgo; alternativas: Eduardo Molina, Eje 3 Norte, Calzada Vallejo, Eje Central y Periférico. Esta noche, conciertos de Ed Sheeran y Gorillaz y la semifinal femenil Pumas-América en CU a las 19:00 (vía UnoTV e Infobae)",
+      "estado": "Cierres en los alrededores de la Basílica (Insurgentes Norte, Cantera, Talismán, Martín Carrera y Ferrocarril Hidalgo) previstos hasta este sábado; alternativas: Eduardo Molina, Eje 3 Norte, Calzada Vallejo, Eje Central y Periférico (vía UnoTV). Se esperan 13 millones de visitantes para el domingo",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Azul",
-    "color": "#2563eb",
-    "placas": "Programa normal, sin contingencia: descansan los autos con engomado azul, placas terminadas en 9 y 0, con holograma 1 o 2, de 5:00 a 22:00 (vía Publimetro)"
+    "engomado": "Sábado",
+    "color": "#6b7280",
+    "placas": "Segundo sábado del mes: no circulan los autos con holograma 2, los de holograma 1 con placa terminada en 0, 2, 4, 6 u 8 y los foráneos, de 5:00 a 22:00 (vía Infobae)"
   },
   "marchas": [
     {
-      "hora": "17:00",
-      "texto": "México Unido Contra la Delincuencia en la Estela de Luz; vecinos desalojados de la Roma Norte en la Secretaría de Vivienda, Canela 660, Iztacalco (vía Infobae)"
-    },
-    {
-      "hora": "18:00",
-      "texto": "Rodada ciclista de Plaza Juárez, San Andrés Mixquic, a la Basílica (vía Infobae)"
-    },
-    {
-      "hora": "18:30",
-      "texto": "Colectivo «Una Luz en el Camino» peregrina del Metro Coyuya a la Basílica para exigir justicia por personas desaparecidas (vía Infobae)"
-    },
-    {
-      "hora": "20:00",
-      "texto": "Segunda rodada hacia la Basílica desde avenida Tláhuac, colonia El Triángulo (vía Infobae)"
-    },
-    {
-      "hora": "00:00",
-      "texto": "Mañanitas a la Virgen en la Basílica de Guadalupe (vía Récord)"
+      "hora": "Todo el día",
+      "texto": "Celebración de la Virgen de Guadalupe en la Basílica, con alta afluencia de peregrinos en la GAM; casi 9 millones de visitantes hasta la madrugada (vía Infobae). La agenda de marchas de la SSC para hoy no estaba publicada a la hora de esta actualización"
     }
   ]
 }

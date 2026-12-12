@@ -1,0 +1,22 @@
+{
+  "titulo": "La Bolsa Mexicana tiene su peor semana desde agosto; el petróleo se desploma más de 6%",
+  "seccion": "economia",
+  "fecha": "2026-12-12T06:45",
+  "resumen": "El S&P/BMV IPC cerró el viernes en 69,131.93 puntos, con una baja de 0.53% en el día y de 3.39% en la semana, su peor caída semanal desde mediados de agosto. El WTI cayó 6.20%, a 76.83 dólares por barril, y el Brent 6.23%, a 84.56 dólares.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TV Azteca",
+      "enlace": "https://www.tvazteca.com/aztecanoticias/la-peor-semana-desde-agosto-bolsa-mexicana-registra-perdidas-este-viernes/"
+    },
+    {
+      "medio": "El CEO",
+      "enlace": "https://elceo.com/mercados/tipo-de-cambio-peso-dolar-hoy-11-de-diciembre-de-2026/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
