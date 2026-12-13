@@ -1,14 +1,14 @@
 {
-  "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "18:20 h",
+  "fecha": "Domingo 13 de diciembre de 2026",
+  "actualizado": "06:25 h",
   "clima": {
-    "ahora": 8,
+    "ahora": 12,
     "max": 25,
-    "min": 8,
-    "texto": "Tarde templada y cielo parcialmente nublado, sin lluvia; máxima de 23 a 25 °C y mínima de 7 a 9 °C, con rachas de viento de hasta 40 km/h (vía Infobae y UnoTV). Madrugadas frías con bruma y bancos de niebla. El frente frío 12 se aproxima a la frontera norte entre la noche del sábado y la madrugada del domingo.",
-    "aire": "Mala, con riesgo alto, en la estación de Gustavo A. Madero según el reporte de las 05:00; aceptable en Azcapotzalco, Coyoacán e Iztapalapa y buena en el resto de la capital (vía Infobae)",
+    "min": 9,
+    "texto": "Mañana fría y nublada con posibles bancos de niebla; tarde seca y sin lluvia. Mínima de 9 a 11 °C y máxima de 23 a 25 °C; en zonas altas, de 0 a 5 °C. Viento del suroeste de 10 a 20 km/h con rachas de hasta 50 km/h (SMN, vía UnoTV). El SIMAT marcaba 12 °C a las 5:00. El frente frío 12 entra por el norte del país.",
+    "aire": "Mala, con riesgo alto, en el Valle de México por partículas PM10 según el índice de las 05:00; en la capital, aceptable en Azcapotzalco y Gustavo A. Madero y buena en la mayoría de las estaciones; mala en Coacalco, Edomex (vía Infobae)",
     "aire_estado": "warn",
-    "contingencia": "No. Sin contingencia ambiental activa (vía Infobae)",
+    "contingencia": "No. Sin contingencia ambiental activa (vía Infobae y Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,57 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Las 12 líneas operan; usuarios reportan esperas de más de 10 minutos en la Línea 7 y avance lento en las líneas 12 y A (vía TV Azteca). Atención prioritaria en La Villa-Basílica, Deportivo 18 de Marzo, Martín Carrera e Instituto del Petróleo por el Operativo Basílica (vía Infobae)",
+      "estado": "Abre a las 7:00 y opera hasta las 24:00; sin avisos de fallas al corte. Por el último día del Operativo Basílica pueden restringirse accesos en Deportivo 18 de Marzo, La Villa-Basílica, Martín Carrera e Instituto del Petróleo (vía Claro Sports y Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 6 sin servicio en La Villa, De los Misterios, Hospital Infantil La Villa y Gustavo A. Madero; Línea 7 solo entre Talismán y Campo Marte, de 4:30 a 18:00. Nochebús, tarifa de 7 pesos (vía Infobae)",
+      "estado": "Línea 7 de Indios Verdes y Hospital Infantil La Villa a Amajac, sin servicio de París a Campo Marte por carreras en Reforma. Línea 4 desviada por Balderas por la Romería Navideña (sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan); sin servicio en Escandón y Goma (L2, dirección Tepalcates) ni en Ingeniero Eduardo Molina (L4 Ruta Sur)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Corte en la Calzada de Guadalupe a la altura del Eje 3 Norte desde las 14:50 por el arribo de peregrinos; alternativas: Ferrocarril Hidalgo, Insurgentes y Eje 1 Oriente (vía Infobae). Siguen cierres intermitentes en los alrededores de la Basílica; se esperan 13 millones de visitantes para el domingo",
+      "estado": "Cortes desde las 6:15 en Reforma, Chivatito, Gandhi y Fernando Alencastre por una carrera (Auditorio Nacional a Campo Marte) y en Zacatépetl, Pedregal; Muévete en Bici desde las 8:00. Siguen cierres en Calzada de Guadalupe, Calzada de los Misterios, Fray Juan de Zumárraga, 5 de Febrero y Garrido por el Operativo Basílica",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Sábado",
+    "engomado": "Domingo",
     "color": "#6b7280",
-    "placas": "Segundo sábado del mes: no circulan los autos con holograma 2, los de holograma 1 con placa terminada en 0, 2, 4, 6 u 8 y los foráneos, de 5:00 a 22:00 (vía Infobae)"
+    "placas": "No aplica: circulan todos los vehículos en la CDMX y el Edomex. Las restricciones regresan el lunes 14 (engomado amarillo, placas 5 y 6) (vía Infobae)"
   },
   "marchas": [
     {
-      "hora": "10:00",
-      "texto": "Mercy For Animals Latinoamérica: concentración en el Palacio de Bellas Artes; afectaciones en avenida Juárez (vía TV Azteca, con agenda de la SSC)"
+      "hora": "9:00",
+      "texto": "Festival político en la Plaza Sebastián Lerdo de Tejada, Centro (agenda SSC, vía Maya Comunicación). La SSC no prevé marchas de protesta: 8 concentraciones, 8 rodadas y 19 eventos"
     },
     {
       "hora": "11:00",
-      "texto": "Brigada Muralista por Palestina «Óscar Guzmán»: Hemiciclo a Juárez, avenida Juárez, Centro"
+      "texto": "Concentración por el fin de la guerra en Ucrania en la Alameda Central y mural por Palestina en el Hemiciclo a Juárez"
     },
     {
       "hora": "12:00",
-      "texto": "Plataforma 4:20: Monumento a la Madre (Insurgentes y Villalongín) y División del Norte y avenida Cuauhtémoc, Narvarte Poniente"
-    },
-    {
-      "hora": "12:00",
-      "texto": "Colectiva Hijas de la Cannabis: Plaza Tlaxcoaque (Fray Servando y Tlaxcoaque), Centro"
+      "texto": "Protesta por derechos animales en la estación Chilpancingo (L1 Metrobús); concentraciones en Tlaxcoaque y el Monumento a la Madre"
     },
     {
       "hora": "14:00",
-      "texto": "Frente de Liberación Ciudadana: afuera del Metro Pino Suárez, sobre Pino Suárez y José María Izazaga"
+      "texto": "Concentración por un «Metro popular» en la estación Zócalo de la Línea 2"
     },
     {
-      "hora": "19:00",
-      "texto": "Clan Mariposas Negras: Cineteca Nacional, avenida México-Coyoacán, Xoco"
+      "hora": "15:00",
+      "texto": "Arranca el festival Luces de Invierno en el Zócalo; concierto de Majo Aguilar a las 20:00"
     },
     {
-      "hora": "Todo el día",
-      "texto": "Celebración de la Virgen de Guadalupe en la Basílica (GAM), con más de 8.5 millones de visitantes al corte del viernes y 13 millones previstos para el domingo"
+      "hora": "18:00",
+      "texto": "Rodada navideña de vehículos del Ángel de la Independencia a la alcaldía Cuauhtémoc; 19:00 marcha cultural de Krampus desde el Callejón de Mesones"
     }
   ]
 }
