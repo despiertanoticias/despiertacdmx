@@ -1,14 +1,14 @@
 {
   "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "06:25 h",
+  "actualizado": "18:25 h",
   "clima": {
-    "ahora": 12,
-    "max": 25,
+    "ahora": 21,
+    "max": 23,
     "min": 9,
-    "texto": "Mañana fría y nublada con posibles bancos de niebla; tarde seca y sin lluvia. Mínima de 9 a 11 °C y máxima de 23 a 25 °C; en zonas altas, de 0 a 5 °C. Viento del suroeste de 10 a 20 km/h con rachas de hasta 50 km/h (SMN, vía UnoTV). El SIMAT marcaba 12 °C a las 5:00. El frente frío 12 entra por el norte del país.",
-    "aire": "Mala, con riesgo alto, en el Valle de México por partículas PM10 según el índice de las 05:00; en la capital, aceptable en Azcapotzalco y Gustavo A. Madero y buena en la mayoría de las estaciones; mala en Coacalco, Edomex (vía Infobae)",
+    "texto": "Tarde seca con cielo despejándose; a las 17:00 se registraban 21 °C y la máxima del día fue de 23 °C. Alerta amarilla por rachas de viento de 50 a 59 km/h de 12:00 a 19:00 en 12 alcaldías. Para la madrugada del lunes 14, alerta amarilla por frío de 4 a 6 °C (2:00 a 8:00) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan; cerca de 11 °C a las 6:00 en el resto de la ciudad (SGIRPC, vía Publimetro y Maya Comunicación).",
+    "aire": "Mala, con riesgo alto, principalmente por partículas PM10, según el índice Aire y Salud de las 17:00 (vía Maya Comunicación)",
     "aire_estado": "warn",
-    "contingencia": "No. Sin contingencia ambiental activa (vía Infobae y Maya Comunicación)",
+    "contingencia": "No. Sin fase de contingencia ambiental activa (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Abre a las 7:00 y opera hasta las 24:00; sin avisos de fallas al corte. Por el último día del Operativo Basílica pueden restringirse accesos en Deportivo 18 de Marzo, La Villa-Basílica, Martín Carrera e Instituto del Petróleo (vía Claro Sports y Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Servicio regular en todas las líneas al corte de las 17:59, sin estaciones afectadas; opera hasta las 24:00 (vía Maya Comunicación)",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 7 de Indios Verdes y Hospital Infantil La Villa a Amajac, sin servicio de París a Campo Marte por carreras en Reforma. Línea 4 desviada por Balderas por la Romería Navideña (sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan); sin servicio en Escandón y Goma (L2, dirección Tepalcates) ni en Ingeniero Eduardo Molina (L4 Ruta Sur)",
+      "estado": "Sin servicio en Escandón y Goma hacia Tepalcates por mantenimiento; Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México-Tenochtitlan por una verbena navideña y Ruta Sur desviada por Balderas y Ayuntamiento; Eduardo Molina sin servicio en ambos sentidos; retrasos de Deportivo 18 de Marzo a De los Misterios (corte de las 17:59, vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cortes desde las 6:15 en Reforma, Chivatito, Gandhi y Fernando Alencastre por una carrera (Auditorio Nacional a Campo Marte) y en Zacatépetl, Pedregal; Muévete en Bici desde las 8:00. Siguen cierres en Calzada de Guadalupe, Calzada de los Misterios, Fray Juan de Zumárraga, 5 de Febrero y Garrido por el Operativo Basílica",
+      "estado": "Se espera más carga vehicular en las entradas a la ciudad por el regreso de fin de semana y en el norte por el retorno de visitantes de la Basílica (vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
