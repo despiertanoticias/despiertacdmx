@@ -1,13 +1,13 @@
 {
-  "fecha": "Domingo 13 de diciembre de 2026",
-  "actualizado": "18:25 h",
+  "fecha": "Lunes 14 de diciembre de 2026",
+  "actualizado": "06:20 h",
   "clima": {
-    "ahora": 21,
-    "max": 23,
-    "min": 9,
-    "texto": "Tarde seca con cielo despejándose; a las 17:00 se registraban 21 °C y la máxima del día fue de 23 °C. Alerta amarilla por rachas de viento de 50 a 59 km/h de 12:00 a 19:00 en 12 alcaldías. Para la madrugada del lunes 14, alerta amarilla por frío de 4 a 6 °C (2:00 a 8:00) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan; cerca de 11 °C a las 6:00 en el resto de la ciudad (SGIRPC, vía Publimetro y Maya Comunicación).",
-    "aire": "Mala, con riesgo alto, principalmente por partículas PM10, según el índice Aire y Salud de las 17:00 (vía Maya Comunicación)",
-    "aire_estado": "warn",
+    "ahora": 13,
+    "max": 24,
+    "min": 4,
+    "texto": "Mañana fría y con bruma, sin lluvia; 13 °C en el reporte de las 5:00. Máxima de 22 a 24 °C por la tarde. Alerta amarilla por frío (mínimas de 4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan. Rachas de viento de hasta 50 km/h. Para la madrugada del martes, de 0 a 5 °C con posibles heladas en zonas altas (SMN/SGIRPC, vía Uno TV y Maya Comunicación).",
+    "aire": "Buena, con riesgo bajo, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
+    "aire_estado": "ok",
     "contingencia": "No. Sin fase de contingencia ambiental activa (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
@@ -16,53 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Servicio regular en todas las líneas al corte de las 17:59, sin estaciones afectadas; opera hasta las 24:00 (vía Maya Comunicación)",
-      "nivel": "ok"
+      "estado": "Inició operaciones con normalidad; Línea B con marcha lenta antes de las 6:00 por maniobras para sofocar un conato de incendio en el exterior de la línea. Zócalo/Tenochtitlan (L2) abierta (vía Maya Comunicación e Infobae)",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Sin servicio en Escandón y Goma hacia Tepalcates por mantenimiento; Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México-Tenochtitlan por una verbena navideña y Ruta Sur desviada por Balderas y Ayuntamiento; Eduardo Molina sin servicio en ambos sentidos; retrasos de Deportivo 18 de Marzo a De los Misterios (corte de las 17:59, vía Maya Comunicación)",
+      "estado": "Línea 7 sin servicio de Campo Marte a París por movilizaciones (ruta Alameda-Tacubaya llega a París); Línea 4 sin servicio de Alcaldía Cuauhtémoc a México-Tenochtitlan por la verbena navideña; Línea 2: Escandón y Goma sin servicio hacia Tepalcates por mantenimiento; Línea 6 restablecida a las 4:53 (corte de las 5:10, vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Se espera más carga vehicular en las entradas a la ciudad por el regreso de fin de semana y en el norte por el retorno de visitantes de la Basílica (vía Maya Comunicación)",
+      "estado": "Reforma reabrió a las 5:22 tras el festejo nocturno de Cruz Azul; desde media mañana se recomienda evitar Reforma, Insurgentes y la colonia Juárez por la celebración de las 12:00 en el Ángel. Alternativas: Circuito Interior, Chapultepec y Eje 1 Poniente (vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Domingo",
-    "color": "#6b7280",
-    "placas": "No aplica: circulan todos los vehículos en la CDMX y el Edomex. Las restricciones regresan el lunes 14 (engomado amarillo, placas 5 y 6) (vía Infobae)"
+    "engomado": "Amarillo",
+    "color": "#eab308",
+    "placas": "Placas terminadas en 5 y 6 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y 40 municipios del Edomex (vía TV Azteca)"
   },
   "marchas": [
     {
-      "hora": "9:00",
-      "texto": "Festival político en la Plaza Sebastián Lerdo de Tejada, Centro (agenda SSC, vía Maya Comunicación). La SSC no prevé marchas de protesta: 8 concentraciones, 8 rodadas y 19 eventos"
+      "hora": "6:30",
+      "texto": "Madres buscadoras se reúnen en el Metro Chabacano para una jornada de búsqueda en el Ajusco (agenda SSC)"
     },
     {
-      "hora": "11:00",
-      "texto": "Concentración por el fin de la guerra en Ucrania en la Alameda Central y mural por Palestina en el Hemiciclo a Juárez"
+      "hora": "8:00",
+      "texto": "Técnicos y profesionistas petroleros frente a Hacienda (Insurgentes Centro 795); padres de familia de una primaria en Tláhuac"
+    },
+    {
+      "hora": "9:00",
+      "texto": "Colectivo frente a los juzgados penales de Dr. Lavista 114, Doctores; familiares en el MP Tlalpan 3"
     },
     {
       "hora": "12:00",
-      "texto": "Protesta por derechos animales en la estación Chilpancingo (L1 Metrobús); concentraciones en Tlaxcoaque y el Monumento a la Madre"
+      "texto": "Festejo de Cruz Azul en el Ángel de la Independencia (hasta 60 mil personas); Plataforma 4:20 en el Monumento a la Madre"
     },
     {
-      "hora": "14:00",
-      "texto": "Concentración por un «Metro popular» en la estación Zócalo de la Línea 2"
+      "hora": "17:00",
+      "texto": "Vecinos cierran el Deportivo Xochimilco; colectivo en la Fiscalía capitalina. Hay 15 plantones, 12 en Cuauhtémoc"
     },
     {
-      "hora": "15:00",
-      "texto": "Arranca el festival Luces de Invierno en el Zócalo; concierto de Majo Aguilar a las 20:00"
-    },
-    {
-      "hora": "18:00",
-      "texto": "Rodada navideña de vehículos del Ángel de la Independencia a la alcaldía Cuauhtémoc; 19:00 marcha cultural de Krampus desde el Callejón de Mesones"
+      "hora": "19:00",
+      "texto": "América vs. Pumas femenil en el Estadio Banorte (35 mil asistentes); 20:00 Capitanes en la Arena CDMX; 20:30 Los Cojolites en el Zócalo"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "titulo": "Vence hoy el plazo de Banxico para homologar las transferencias en las apps bancarias",
+  "seccion": "economia",
+  "fecha": "2026-12-14T06:17",
+  "resumen": "Este lunes 14 de diciembre es la fecha límite para que bancos y demás participantes del SPEI cumplan la Circular 9/2026 de Banxico, que obliga a homologar las transferencias desde aplicaciones móviles. Las instituciones deben mostrar a la vista la opción «Transferencias», dividir el trámite en un máximo de cuatro pasos (autenticación, captura, revisión y resultado), permitir revisar los datos antes de autorizar, mostrar la clave de rastreo y el acceso al comprobante (CEP) y, al capturar una CLABE, identificar automáticamente el banco receptor. Además, podrán aceptar otros datos de destino además de la CLABE, como los 16 dígitos de la tarjeta de débito, el número de celular asociado o códigos QR.",
+  "cuerpo": "",
+  "imagen_tema": "bolsa",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/negocios/banxico-cambia-reglas-de-transferencias-desde-apps-bancarias-conoce-los-cambios/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
