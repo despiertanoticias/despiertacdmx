@@ -1,12 +1,12 @@
 {
-  "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "18:25 h",
+  "fecha": "Martes 15 de diciembre de 2026",
+  "actualizado": "06:26 h",
   "clima": {
-    "ahora": 21,
+    "ahora": 11,
     "max": 24,
-    "min": 4,
-    "texto": "Tarde templada y sin lluvia; 21 °C a las 17:00 (Sedema). La alerta amarilla por frío de la madrugada terminó a las 8:00. Para el martes 15: de 0 a 5 °C en zonas altas y de 9 a 11 °C en el resto de la ciudad al amanecer, con bruma; máxima de 22 a 24 °C y rachas de hasta 40 km/h. Hasta las 18:00 no había alerta por frío para el martes (SMN/SGIRPC, vía Maya Comunicación).",
-    "aire": "Buena, con riesgo bajo, según el índice Aire y Salud de las 17:00 (vía Maya Comunicación)",
+    "min": 9,
+    "texto": "Mañana fría y con bruma, sin lluvia; 11 °C a las 5:00 (SIMAT). Mínima de 9 a 11 °C y de 0 a 5 °C en zonas altas; máxima de 22 a 24 °C. Viento del sur y suroeste con rachas de 30 a 50 km/h: Protección Civil pide asegurar objetos que puedan caer (SMN, vía Maya Comunicación y Uno TV).",
+    "aire": "Buena, con riesgo bajo, según el reporte de las 5:00 de la Dirección de Monitoreo Atmosférico (vía Infobae)",
     "aire_estado": "ok",
     "contingencia": "No. Sin fase de contingencia ambiental activa (vía Maya Comunicación)",
     "contingencia_estado": "ok"
@@ -16,53 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Retrasos en la Línea 3 durante la tarde. Del 16 de diciembre al 6 de enero aplicará el operativo «Cero Pirotecnia» en las 12 líneas (vía Maya Comunicación)",
-      "nivel": "warn"
+      "estado": "Inició a las 5:00 sin cierres anunciados; antes de las 6:00 agilizó la salida de trenes en las líneas B, 9 y 3 (vía Maya Comunicación)",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4 (Ruta Sur): estación Ing. Eduardo Molina sin servicio en ambos sentidos desde la mañana por eventos temporales; Línea 7 recuperó su recorrido completo, con retrasos (corte vespertino, vía Maya Comunicación)",
+      "estado": "Línea 1 restableció a las 5:21 el tramo Manuel González–Buenavista; Línea 2 sin la ruta Rojo Gómez–Dr. Gálvez por movilizaciones y sin la estación Escandón (sentido Tepalcates); Línea 4 sin servicio de Alcaldía Cuauhtémoc a México-Tenochtitlan por la verbena navideña (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Por la tarde: carriles centrales de Reforma cerrados cerca del Ángel por aficionados de Cruz Azul; bloqueos en Atenas y Abraham González (Juárez) y en Av. Cuauhtémoc y Municipio Libre; incidente en Calzada Vallejo y Othón de Mendizábal (GAM). En la Doctores ya se circula (SSC, vía Maya Comunicación)",
+      "estado": "Insurgentes cerrada hacia el norte a la altura de Ángel Urraza por manifestantes (alternativas: Revolución y División del Norte); incendio en Reforma y Allende, colonia Morelos; choque en San Lorenzo y Nautla, Iztapalapa (vía Infobae y Maya Comunicación)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Amarillo",
-    "color": "#eab308",
-    "placas": "Placas terminadas en 5 y 6 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y 40 municipios del Edomex (vía TV Azteca)"
+    "engomado": "Rosa",
+    "color": "#ec4899",
+    "placas": "Placas terminadas en 7 y 8 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía Uno TV)"
   },
   "marchas": [
     {
       "hora": "6:30",
-      "texto": "Madres buscadoras se reúnen en el Metro Chabacano para una jornada de búsqueda en el Ajusco (agenda SSC)"
+      "texto": "Colectivo «La UACM Abraza a las Familias Buscadoras» sale del Metro Chabacano para buscar personas desaparecidas en el Ajusco"
     },
     {
-      "hora": "8:00",
-      "texto": "Técnicos y profesionistas petroleros frente a Hacienda (Insurgentes Centro 795); padres de familia de una primaria en Tláhuac"
+      "hora": "7:30",
+      "texto": "Frente de Trabajadores de Salud y Seguridad Social, afuera de Palacio Nacional"
     },
     {
-      "hora": "9:00",
-      "texto": "Colectivo frente a los juzgados penales de Dr. Lavista 114, Doctores; familiares en el MP Tlalpan 3"
+      "hora": "10:00",
+      "texto": "Colectiva «Las Tonantzin» en el Reclusorio Norte (GAM); Movimiento Antorchista, conferencia en Bucareli 48, Centro"
     },
     {
       "hora": "12:00",
-      "texto": "Festejo de Cruz Azul en el Ángel de la Independencia (hasta 60 mil personas); Plataforma 4:20 en el Monumento a la Madre"
+      "texto": "Alianza de Organizaciones Sociales marcha del Hemiciclo a Juárez al Congreso (Donceles y Allende) por vivienda asequible, unas 200 personas; Plataforma 4:20 en el Monumento a la Madre"
     },
     {
-      "hora": "17:00",
-      "texto": "Vecinos cierran el Deportivo Xochimilco; colectivo en la Fiscalía capitalina. Hay 15 plantones, 12 en Cuauhtémoc"
+      "hora": "14:00",
+      "texto": "Extrabajadores de la Ruta 100 en la Secretaría de Gobierno, frente al Zócalo"
     },
     {
-      "hora": "19:00",
-      "texto": "América vs. Pumas femenil en el Estadio Banorte (35 mil asistentes); 20:00 Capitanes en la Arena CDMX; 20:30 Los Cojolites en el Zócalo"
+      "hora": "19:45",
+      "texto": "Rodadas ciclistas nocturnas del Parque Nido Colibrí y el Planetario Joaquín Gallo a Bellas Artes; por la noche, Luces de Invierno en el Zócalo"
     }
   ]
 }
