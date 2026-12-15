@@ -1,12 +1,12 @@
 {
   "fecha": "Lunes 14 de diciembre de 2026",
-  "actualizado": "06:20 h",
+  "actualizado": "18:25 h",
   "clima": {
-    "ahora": 13,
+    "ahora": 21,
     "max": 24,
     "min": 4,
-    "texto": "Mañana fría y con bruma, sin lluvia; 13 °C en el reporte de las 5:00. Máxima de 22 a 24 °C por la tarde. Alerta amarilla por frío (mínimas de 4 a 6 °C) en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan. Rachas de viento de hasta 50 km/h. Para la madrugada del martes, de 0 a 5 °C con posibles heladas en zonas altas (SMN/SGIRPC, vía Uno TV y Maya Comunicación).",
-    "aire": "Buena, con riesgo bajo, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
+    "texto": "Tarde templada y sin lluvia; 21 °C a las 17:00 (Sedema). La alerta amarilla por frío de la madrugada terminó a las 8:00. Para el martes 15: de 0 a 5 °C en zonas altas y de 9 a 11 °C en el resto de la ciudad al amanecer, con bruma; máxima de 22 a 24 °C y rachas de hasta 40 km/h. Hasta las 18:00 no había alerta por frío para el martes (SMN/SGIRPC, vía Maya Comunicación).",
+    "aire": "Buena, con riesgo bajo, según el índice Aire y Salud de las 17:00 (vía Maya Comunicación)",
     "aire_estado": "ok",
     "contingencia": "No. Sin fase de contingencia ambiental activa (vía Maya Comunicación)",
     "contingencia_estado": "ok"
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició operaciones con normalidad; Línea B con marcha lenta antes de las 6:00 por maniobras para sofocar un conato de incendio en el exterior de la línea. Zócalo/Tenochtitlan (L2) abierta (vía Maya Comunicación e Infobae)",
+      "estado": "Retrasos en la Línea 3 durante la tarde. Del 16 de diciembre al 6 de enero aplicará el operativo «Cero Pirotecnia» en las 12 líneas (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 7 sin servicio de Campo Marte a París por movilizaciones (ruta Alameda-Tacubaya llega a París); Línea 4 sin servicio de Alcaldía Cuauhtémoc a México-Tenochtitlan por la verbena navideña; Línea 2: Escandón y Goma sin servicio hacia Tepalcates por mantenimiento; Línea 6 restablecida a las 4:53 (corte de las 5:10, vía Maya Comunicación)",
+      "estado": "Línea 4 (Ruta Sur): estación Ing. Eduardo Molina sin servicio en ambos sentidos desde la mañana por eventos temporales; Línea 7 recuperó su recorrido completo, con retrasos (corte vespertino, vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Reforma reabrió a las 5:22 tras el festejo nocturno de Cruz Azul; desde media mañana se recomienda evitar Reforma, Insurgentes y la colonia Juárez por la celebración de las 12:00 en el Ángel. Alternativas: Circuito Interior, Chapultepec y Eje 1 Poniente (vía Maya Comunicación)",
+      "estado": "Por la tarde: carriles centrales de Reforma cerrados cerca del Ángel por aficionados de Cruz Azul; bloqueos en Atenas y Abraham González (Juárez) y en Av. Cuauhtémoc y Municipio Libre; incidente en Calzada Vallejo y Othón de Mendizábal (GAM). En la Doctores ya se circula (SSC, vía Maya Comunicación)",
       "nivel": "warn"
     }
   ],
