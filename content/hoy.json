@@ -1,14 +1,14 @@
 {
-  "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "18:30 h",
+  "fecha": "Miércoles 16 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
-    "ahora": 22,
+    "ahora": 11,
     "max": 25,
-    "min": 10,
-    "texto": "Tarde templada y sin lluvia: 22 °C a las 17:00 (Sedema). Para el miércoles 16 se esperan unos 10 °C al amanecer en el valle y de 0 a 5 °C en zonas altas, con máxima de 23 a 25 °C y rachas de hasta 40 km/h. Alerta amarilla por frío de la SGIRPC en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan, con 4 a 6 °C en la madrugada (SMN y SGIRPC, vía Maya Comunicación y Crónica).",
-    "aire": "Aceptable, con riesgo moderado por ozono, según el índice Aire y Salud de las 17:00 (vía Maya Comunicación)",
-    "aire_estado": "warn",
-    "contingencia": "No. Sin fase de contingencia ambiental activa (vía Maya Comunicación)",
+    "min": 9,
+    "texto": "Mañana fría y sin lluvia: 11 °C a las 5:00 (SIMAT). El SMN prevé mínima de 9 a 11 °C y máxima de 23 a 25 °C, con 0 a 5 °C y posibles heladas en zonas altas, bancos de niebla y cielo parcialmente nublado. Para el jueves 17 se esperan de nuevo 0 a 5 °C en zonas serranas de madrugada (SMN, vía Maya Comunicación y Publimetro).",
+    "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
+    "aire_estado": "bad",
+    "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,53 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Alta afluencia y esperas largas en hora pico en las líneas 3, 7, 12 y B (vía Maya Comunicación)",
+      "estado": "Todas las líneas operan; estación Zócalo/Tenochtitlan de la Línea 2 cerrada (alternativas: Pino Suárez, Allende, Bellas Artes y San Juan de Letrán). Afluencia moderada en L1, L2, L7, L8, L9, L12 y A (reporte de las 6:00, vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 1 sin servicio entre Ciudad de los Deportes y Félix Cuevas; Línea 2 sin la ruta Rojo Gómez–Dr. Gálvez; Línea 7 sin el tramo Amajac–El Ahuehuete (reporte de la tarde, vía Maya Comunicación)",
+      "estado": "Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; Línea 2 sin servicio de Escandón hacia Tepalcates por mantenimiento; Línea 4 Ruta Sur sin parada en Ing. Eduardo Molina (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cierres por manifestantes en Reforma a la altura de Budapest, Calzada San Antonio Abad e Izazaga y Pino Suárez; bloqueo vecinal en Insurgentes Sur y Eje 6 Sur; tránsito lento en Circuito Interior de Oceanía a La Raza (SSC y OVIAL, vía Maya Comunicación)",
+      "estado": "Accidente en carriles centrales de Circuito Interior y Calle 13, Venustiano Carranza (5:20, C5); carga peatonal en el Centro Histórico por Luces de Invierno; posibles afectaciones en Av. Universidad, Calzada de Tlalpan y División del Norte por concentraciones (vía Maya Comunicación e Infobae)",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rosa",
-    "color": "#ec4899",
-    "placas": "Placas terminadas en 7 y 8 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía Uno TV)"
+    "engomado": "Rojo",
+    "color": "#dc2626",
+    "placas": "Placas terminadas en 3 y 4 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía Publimetro)"
   },
   "marchas": [
     {
-      "hora": "6:30",
-      "texto": "Colectivo «La UACM Abraza a las Familias Buscadoras» sale del Metro Chabacano para buscar personas desaparecidas en el Ajusco"
+      "hora": "4:45",
+      "texto": "Jubilados y pensionados del IPN, costado sur de Palacio Nacional, por pagos de gratificaciones"
     },
     {
-      "hora": "7:30",
-      "texto": "Frente de Trabajadores de Salud y Seguridad Social, afuera de Palacio Nacional"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Colectiva «Las Tonantzin» en el Reclusorio Norte (GAM); Movimiento Antorchista, conferencia en Bucareli 48, Centro"
+      "hora": "7:00",
+      "texto": "Frente Nacional de Sindicatos de la Educación frente a la SEP (Av. Universidad 1200, Xoco), unas 300 personas"
     },
     {
       "hora": "12:00",
-      "texto": "Alianza de Organizaciones Sociales marcha del Hemiciclo a Juárez al Congreso (Donceles y Allende) por vivienda asequible, unas 200 personas; Plataforma 4:20 en el Monumento a la Madre"
+      "texto": "Plataforma 4:20 en el Monumento a la Madre / División del Norte y Av. Cuauhtémoc; vecinos de Sector Popular y Escuadrón 201 en la estación Escuadrón 201 (Línea 8)"
     },
     {
       "hora": "14:00",
-      "texto": "Extrabajadores de la Ruta 100 en la Secretaría de Gobierno, frente al Zócalo"
+      "texto": "Suma Construyendo Sociedad en la Secretaría de Vivienda (Iztacalco), por presupuesto para vivienda social"
     },
     {
-      "hora": "19:45",
-      "texto": "Rodadas ciclistas nocturnas del Parque Nido Colibrí y el Planetario Joaquín Gallo a Bellas Artes; por la noche, Luces de Invierno en el Zócalo"
+      "hora": "16:00",
+      "texto": "Pueblos y barrios originarios de Culhuacán en la Secretaría de Gobierno (Zócalo), contra el Plan General de Desarrollo"
+    },
+    {
+      "hora": "17:45",
+      "texto": "Rodadas ciclistas y en patines por la tarde y noche: Roma Norte–Chapultepec, Xochimilco–Zócalo, Coyoacán–Lindavista y Tlatelolco–San Juanico"
     }
   ]
 }
