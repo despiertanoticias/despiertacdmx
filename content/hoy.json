@@ -1,11 +1,11 @@
 {
   "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 11,
     "max": 25,
     "min": 9,
-    "texto": "Mañana fría y sin lluvia: 11 °C a las 5:00 (SIMAT). El SMN prevé mínima de 9 a 11 °C y máxima de 23 a 25 °C, con 0 a 5 °C y posibles heladas en zonas altas, bancos de niebla y cielo parcialmente nublado. Para el jueves 17 se esperan de nuevo 0 a 5 °C en zonas serranas de madrugada (SMN, vía Maya Comunicación y Publimetro).",
+    "texto": "Tarde templada y sin lluvia, con máxima de 22 a 25 °C y viento del sur y suroeste con rachas de hasta 40 km/h (SMN, vía Cadena Política). Por la noche la temperatura baja a 13–15 °C en zonas urbanas; la alerta amarilla por frío de esta mañana aplicó en cuatro alcaldías. Para el jueves 17 se prevé un ligero aumento de temperatura diurna, con heladas en zonas altas (vía Infobae).",
     "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
     "aire_estado": "bad",
     "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
@@ -16,7 +16,7 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Todas las líneas operan; estación Zócalo/Tenochtitlan de la Línea 2 cerrada (alternativas: Pino Suárez, Allende, Bellas Artes y San Juan de Letrán). Afluencia moderada en L1, L2, L7, L8, L9, L12 y A (reporte de las 6:00, vía Maya Comunicación)",
+      "estado": "Desde hoy y hasta el 6 de enero opera el operativo Cero Pirotecnia en las 12 líneas, con revisiones reforzadas en Candelaria, Merced, Pino Suárez, Balderas, Hidalgo, Indios Verdes y Jamaica (vía Infobae). Por la mañana, estación Zócalo/Tenochtitlan de la Línea 2 cerrada.",
       "nivel": "warn"
     },
     {
@@ -30,7 +30,7 @@
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Accidente en carriles centrales de Circuito Interior y Calle 13, Venustiano Carranza (5:20, C5); carga peatonal en el Centro Histórico por Luces de Invierno; posibles afectaciones en Av. Universidad, Calzada de Tlalpan y División del Norte por concentraciones (vía Maya Comunicación e Infobae)",
+      "estado": "Por la tarde, artesanos bloquearon Eje Central en sus cruces con Madero, Tacuba e Hidalgo (alternativas: Reforma y Congreso de la Unión), y militantes del PAN cerraron Carlota Armero frente al Tribunal Electoral, en Coyoacán (vía Publimetro). Carga peatonal en el Centro Histórico por Luces de Invierno.",
       "nivel": "warn"
     }
   ],
@@ -57,12 +57,20 @@
       "texto": "Suma Construyendo Sociedad en la Secretaría de Vivienda (Iztacalco), por presupuesto para vivienda social"
     },
     {
+      "hora": "14:58",
+      "texto": "Artesanos indígenas bloquean Eje Central y avenida Juárez, Centro Histórico; PAN protesta en Carlota Armero, Coyoacán"
+    },
+    {
       "hora": "16:00",
       "texto": "Pueblos y barrios originarios de Culhuacán en la Secretaría de Gobierno (Zócalo), contra el Plan General de Desarrollo"
     },
     {
       "hora": "17:45",
       "texto": "Rodadas ciclistas y en patines por la tarde y noche: Roma Norte–Chapultepec, Xochimilco–Zócalo, Coyoacán–Lindavista y Tlatelolco–San Juanico"
+    },
+    {
+      "hora": "18:00",
+      "texto": "Trabajadores activos y jubilados del IMSS en el SNTSS (Zamora 107, Condesa), unas 70 personas"
     }
   ]
 }
