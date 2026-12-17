@@ -1,0 +1,18 @@
+{
+  "titulo": "OpenAI presenta una prueba de la conjetura de Beal; un matemático del MIT dice que pasó la verificación formal",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-17T06:40",
+  "resumen": "Un manuscrito firmado por OpenAI asegura haber demostrado la conjetura de Beal, un problema de teoría de números planteado en 1993 que tiene un premio de un millón de dólares. Andrew Sutherland, del MIT, reportó que los archivos de prueba formal superaron la revisión automática; la evaluación matemática y la elegibilidad para el premio son procesos aparte que siguen pendientes.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "The Neuron",
+      "enlace": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,11 +1,11 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "07:00 h",
   "clima": {
     "ahora": 11,
-    "max": 25,
+    "max": 26,
     "min": 9,
-    "texto": "Tarde templada y sin lluvia, con máxima de 22 a 25 °C y viento del sur y suroeste con rachas de hasta 40 km/h (SMN, vía Cadena Política). Por la noche la temperatura baja a 13–15 °C en zonas urbanas; la alerta amarilla por frío de esta mañana aplicó en cuatro alcaldías. Para el jueves 17 se prevé un ligero aumento de temperatura diurna, con heladas en zonas altas (vía Infobae).",
+    "texto": "Mañana fría, con 11 °C a las 5:00 (SIMAT) y posibles heladas de 0 a 5 °C en zonas altas. Máxima de 24 a 26 °C con viento del este y sureste y rachas de hasta 40 km/h (vía Maya Comunicación). El SMN prevé nubosidad y posibles lluvias ligeras en el norte, oeste y sur de la ciudad (vía Publimetro).",
     "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
     "aire_estado": "bad",
     "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
@@ -16,61 +16,65 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Desde hoy y hasta el 6 de enero opera el operativo Cero Pirotecnia en las 12 líneas, con revisiones reforzadas en Candelaria, Merced, Pino Suárez, Balderas, Hidalgo, Indios Verdes y Jamaica (vía Infobae). Por la mañana, estación Zócalo/Tenochtitlan de la Línea 2 cerrada.",
+      "estado": "Inició a las 5:00 con todas las estaciones abiertas, incluida Zócalo/Tenochtitlan. Las líneas 9 y 12 tuvieron un cortocircuito temprano, al parecer por un objeto metálico en las vías; el servicio ya se restableció (vía Maya Comunicación e Infobae). Sigue el operativo Cero Pirotecnia.",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; Línea 2 sin servicio de Escandón hacia Tepalcates por mantenimiento; Línea 4 Ruta Sur sin parada en Ing. Eduardo Molina (vía Maya Comunicación)",
+      "estado": "Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; Línea 2 sin servicio de Escandón hacia Tepalcates por mantenimiento. Líneas 3, 6 y 7 y Ruta Norte de la Línea 4 operan con normalidad (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Por la tarde, artesanos bloquearon Eje Central en sus cruces con Madero, Tacuba e Hidalgo (alternativas: Reforma y Congreso de la Unión), y militantes del PAN cerraron Carlota Armero frente al Tribunal Electoral, en Coyoacán (vía Publimetro). Carga peatonal en el Centro Histórico por Luces de Invierno.",
+      "estado": "Temprano se reportaron una volcadura en avenida Oceanía a la altura del Metro Oceanía y un choque en Doctor Río de la Loza y Vértiz, en la Doctores. Carriles reversibles en Circuito Interior (La Raza–Leibnitz, 6:30 a 9:00) y bloqueo anunciado en Periférico a las 15:00 (vía Maya Comunicación e Infobae).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rojo",
-    "color": "#dc2626",
-    "placas": "Placas terminadas en 3 y 4 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía Publimetro)"
+    "engomado": "Verde",
+    "color": "#16a34a",
+    "placas": "Placas terminadas en 1 y 2 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía El Financiero)"
   },
   "marchas": [
     {
-      "hora": "4:45",
-      "texto": "Jubilados y pensionados del IPN, costado sur de Palacio Nacional, por pagos de gratificaciones"
+      "hora": "6:30",
+      "texto": "Búsqueda del colectivo La UACM Abraza a las Familias Buscadoras, de la estación Chabacano al Ajusco"
     },
     {
       "hora": "7:00",
-      "texto": "Frente Nacional de Sindicatos de la Educación frente a la SEP (Av. Universidad 1200, Xoco), unas 300 personas"
+      "texto": "Estudiantes de la UAM Cuajimalpa en el plantel Contadero; podrían bloquear las inmediaciones"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Extrabajadores de Ruta 100 en la Secretaría de Gobierno (Zócalo); Unidad Nacional Independiente en Resistencia en Gobernación (Juárez), unas 170 personas"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Comuneros de Eloxochitlán de Flores Magón, Oaxaca, frente a la Suprema Corte"
+    },
+    {
+      "hora": "11:20",
+      "texto": "La Comuna 4:20 frente al Congreso de la CDMX"
     },
     {
       "hora": "12:00",
-      "texto": "Plataforma 4:20 en el Monumento a la Madre / División del Norte y Av. Cuauhtémoc; vecinos de Sector Popular y Escuadrón 201 en la estación Escuadrón 201 (Línea 8)"
+      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (Narvarte)"
     },
     {
       "hora": "14:00",
-      "texto": "Suma Construyendo Sociedad en la Secretaría de Vivienda (Iztacalco), por presupuesto para vivienda social"
+      "texto": "Cubo Violeta Parra de la UAM Xochimilco, en Calzada del Hueso"
     },
     {
-      "hora": "14:58",
-      "texto": "Artesanos indígenas bloquean Eje Central y avenida Juárez, Centro Histórico; PAN protesta en Carlota Armero, Coyoacán"
+      "hora": "15:00",
+      "texto": "Bloqueo anunciado sobre Anillo Periférico"
     },
     {
-      "hora": "16:00",
-      "texto": "Pueblos y barrios originarios de Culhuacán en la Secretaría de Gobierno (Zócalo), contra el Plan General de Desarrollo"
-    },
-    {
-      "hora": "17:45",
-      "texto": "Rodadas ciclistas y en patines por la tarde y noche: Roma Norte–Chapultepec, Xochimilco–Zócalo, Coyoacán–Lindavista y Tlatelolco–San Juanico"
-    },
-    {
-      "hora": "18:00",
-      "texto": "Trabajadores activos y jubilados del IMSS en el SNTSS (Zamora 107, Condesa), unas 70 personas"
+      "hora": "17:00",
+      "texto": "Rodada en patines de Amazonas Rollers desde el Jardín Cuitláhuac, Iztapalapa; por la noche, rodadas ciclistas"
     }
   ]
 }
