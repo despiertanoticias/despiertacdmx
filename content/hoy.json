@@ -1,11 +1,11 @@
 {
   "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "07:00 h",
+  "actualizado": "18:45 h",
   "clima": {
     "ahora": 11,
     "max": 26,
     "min": 9,
-    "texto": "Mañana fría, con 11 °C a las 5:00 (SIMAT) y posibles heladas de 0 a 5 °C en zonas altas. Máxima de 24 a 26 °C con viento del este y sureste y rachas de hasta 40 km/h (vía Maya Comunicación). El SMN prevé nubosidad y posibles lluvias ligeras en el norte, oeste y sur de la ciudad (vía Publimetro).",
+    "texto": "Tarde templada tras una mañana fría (11 °C a las 5:00, SIMAT). Para la madrugada del viernes 18, la SGIRPC activó alerta amarilla por frío en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan, con mínimas de 4 a 6 °C entre las 3:00 y las 8:00 y posibles heladas de 0 a 5 °C en zonas altas (vía El Financiero).",
     "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
     "aire_estado": "bad",
     "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
@@ -16,7 +16,7 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Inició a las 5:00 con todas las estaciones abiertas, incluida Zócalo/Tenochtitlan. Las líneas 9 y 12 tuvieron un cortocircuito temprano, al parecer por un objeto metálico en las vías; el servicio ya se restableció (vía Maya Comunicación e Infobae). Sigue el operativo Cero Pirotecnia.",
+      "estado": "Todas las estaciones abiertas. Por la mañana hubo alta afluencia en las líneas 3 y 7 y marcha lenta en la Línea 8 por la revisión de un tren, ya concluida (vía El Gráfico); temprano, un cortocircuito en las líneas 9 y 12 ya se resolvió. Sigue el operativo Cero Pirotecnia.",
       "nivel": "warn"
     },
     {
@@ -46,7 +46,11 @@
     },
     {
       "hora": "7:00",
-      "texto": "Estudiantes de la UAM Cuajimalpa en el plantel Contadero; podrían bloquear las inmediaciones"
+      "texto": "Estudiantes de la UAM Cuajimalpa en el plantel Contadero"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Estudiantes de la UAM Cuajimalpa bloquearon Vasco de Quiroga, en Santa Fe; según los manifestantes, la protesta se disolvió tras una agresión (vía La Jornada)"
     },
     {
       "hora": "10:00",
