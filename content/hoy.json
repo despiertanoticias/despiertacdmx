@@ -1,12 +1,12 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "18:45 h",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 11,
-    "max": 26,
-    "min": 9,
-    "texto": "Tarde templada tras una mañana fría (11 °C a las 5:00, SIMAT). Para la madrugada del viernes 18, la SGIRPC activó alerta amarilla por frío en Álvaro Obregón, Cuajimalpa, Magdalena Contreras y Tlalpan, con mínimas de 4 a 6 °C entre las 3:00 y las 8:00 y posibles heladas de 0 a 5 °C en zonas altas (vía El Financiero).",
-    "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (vía Maya Comunicación)",
+    "ahora": 9,
+    "max": 25,
+    "min": 10,
+    "texto": "Mañana fría: 9 °C a las 5:00 (SIMAT). El SMN prevé mínima de 9 a 11 °C y máxima de 23 a 25 °C, cielo medio nublado, viento de 10 a 20 km/h con rachas de hasta 35 km/h y posibles heladas de 0 a 5 °C en zonas altas (vía Maya Comunicación y Publimetro).",
+    "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (SIMAT, vía Maya Comunicación)",
     "aire_estado": "bad",
     "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
     "contingencia_estado": "ok"
@@ -16,69 +16,69 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Todas las estaciones abiertas. Por la mañana hubo alta afluencia en las líneas 3 y 7 y marcha lenta en la Línea 8 por la revisión de un tren, ya concluida (vía El Gráfico); temprano, un cortocircuito en las líneas 9 y 12 ya se resolvió. Sigue el operativo Cero Pirotecnia.",
-      "nivel": "warn"
+      "estado": "Todas las estaciones abiertas desde las 5:00, incluida Zócalo/Tenochtitlan. Al corte de las 6:00, más afluencia en las líneas 3 y B y circulación constante en el resto (vía Infobae y Maya Comunicación). Sigue el operativo Cero Pirotecnia.",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4 sin servicio entre Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; Línea 2 sin servicio de Escandón hacia Tepalcates por mantenimiento. Líneas 3, 6 y 7 y Ruta Norte de la Línea 4 operan con normalidad (vía Maya Comunicación)",
+      "estado": "Línea 4 sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; a las 5:35, suspensión temporal en Ciudad Universitaria (Línea 1, hacia Indios Verdes) por un carril obstruido. Líneas 2, 3, 5 y 6 con servicio regular (vía Maya Comunicación)",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Temprano se reportaron una volcadura en avenida Oceanía a la altura del Metro Oceanía y un choque en Doctor Río de la Loza y Vértiz, en la Doctores. Carriles reversibles en Circuito Interior (La Raza–Leibnitz, 6:30 a 9:00) y bloqueo anunciado en Periférico a las 15:00 (vía Maya Comunicación e Infobae).",
+      "estado": "Manifestantes en Abraham González (Juárez), Zamora (Condesa) y República de Cuba (Centro); volcadura en Minas y Correntinos; percances en Santa Fe y Luis Barragán. Eje 5 Sur reversible de 18:00 a 21:00 y desfile navideño a las 18:00 de Pino Suárez a Calzada de Tlalpan (vía Maya Comunicación y SinEmbargo).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Verde",
-    "color": "#16a34a",
-    "placas": "Placas terminadas en 1 y 2 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos (vía El Financiero)"
+    "engomado": "Azul",
+    "color": "#2563eb",
+    "placas": "Placas terminadas en 9 y 0 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos"
   },
   "marchas": [
     {
       "hora": "6:30",
-      "texto": "Búsqueda del colectivo La UACM Abraza a las Familias Buscadoras, de la estación Chabacano al Ajusco"
+      "texto": "Colectivo La UACM Abraza a las Familias Buscadoras sale del Metro Chabacano rumbo a una búsqueda en el Ajusco"
     },
     {
-      "hora": "7:00",
-      "texto": "Estudiantes de la UAM Cuajimalpa en el plantel Contadero"
+      "hora": "8:00",
+      "texto": "Sección 11 del SNTE (educación inicial y preescolar) en Isabel la Católica 165, Centro, unas 300 personas"
+    },
+    {
+      "hora": "8:00",
+      "texto": "Colectivo Dignidad Politécnica en el IPN Lázaro Cárdenas (Manuel Carpio y Circuito Interior)"
+    },
+    {
+      "hora": "9:00",
+      "texto": "Conductores de Uber en el Ángel de la Independencia, unas 100 personas; La Tercera Cara de la Moneda Trans en la Secretaría de Gobierno (Zócalo)"
     },
     {
       "hora": "10:00",
-      "texto": "Estudiantes de la UAM Cuajimalpa bloquearon Vasco de Quiroga, en Santa Fe; según los manifestantes, la protesta se disolvió tras una agresión (vía La Jornada)"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Extrabajadores de Ruta 100 en la Secretaría de Gobierno (Zócalo); Unidad Nacional Independiente en Resistencia en Gobernación (Juárez), unas 170 personas"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Comuneros de Eloxochitlán de Flores Magón, Oaxaca, frente a la Suprema Corte"
-    },
-    {
-      "hora": "11:20",
-      "texto": "La Comuna 4:20 frente al Congreso de la CDMX"
+      "texto": "Movimiento Antorchista en la Secretaría de Vivienda (Canela 660, Granjas México)"
     },
     {
       "hora": "12:00",
       "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (Narvarte)"
     },
     {
-      "hora": "14:00",
-      "texto": "Cubo Violeta Parra de la UAM Xochimilco, en Calzada del Hueso"
+      "hora": "13:00",
+      "texto": "Vecinos de la colonia Renovación en Eje 5 Sur, Iztapalapa; artesanos otomíes en Diagonal 20 de Noviembre 294"
     },
     {
       "hora": "15:00",
-      "texto": "Bloqueo anunciado sobre Anillo Periférico"
+      "texto": "Madres Ajusco reparten fichas de búsqueda en el Metro Chabacano"
     },
     {
-      "hora": "17:00",
-      "texto": "Rodada en patines de Amazonas Rollers desde el Jardín Cuitláhuac, Iztapalapa; por la noche, rodadas ciclistas"
+      "hora": "18:00",
+      "texto": "Gran Desfile Navideño Utopías, de la Suprema Corte al Jardín Flotante Tlallipan (Calzada de Tlalpan)"
+    },
+    {
+      "hora": "19:00",
+      "texto": "Rodadas en moto y bici: Parque de los Periodistas Ilustres (V. Carranza) a la GAM; a las 20:00, del Parque México"
     }
   ]
 }
