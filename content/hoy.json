@@ -1,14 +1,14 @@
 {
   "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:15 h",
   "clima": {
     "ahora": 9,
     "max": 25,
     "min": 10,
-    "texto": "Mañana fría: 9 °C a las 5:00 (SIMAT). El SMN prevé mínima de 9 a 11 °C y máxima de 23 a 25 °C, cielo medio nublado, viento de 10 a 20 km/h con rachas de hasta 35 km/h y posibles heladas de 0 a 5 °C en zonas altas (vía Maya Comunicación y Publimetro).",
-    "aire": "Mala, con riesgo alto por partículas PM10, según el índice Aire y Salud de las 5:00 (SIMAT, vía Maya Comunicación)",
+    "texto": "Tarde templada tras una mañana fría (9 °C a las 5:00, SIMAT). El SMN prevé máxima de 23 a 25 °C, cielo medio nublado a nublado y lluvias ligeras aisladas de 0.1 a 5 mm. Para el sábado 19, mínima de 9 a 11 °C, posibles heladas de 0 a 5 °C en zonas altas y rachas de hasta 30 km/h (vía Publimetro y N+).",
+    "aire": "Mala, con riesgo alto para la salud en 10 alcaldías (Azcapotzalco, Cuajimalpa, GAM, V. Carranza, Iztacalco, Iztapalapa, Tláhuac, Tlalpan, Coyoacán y Benito Juárez) al corte de las 14:52 (vía Uno TV)",
     "aire_estado": "bad",
-    "contingencia": "No. Sin fase de contingencia ambiental activa (CAMe, vía Maya Comunicación)",
+    "contingencia": "No. Sin fase de contingencia ambiental activa al corte de la tarde (CAMe, vía Uno TV)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -23,14 +23,14 @@
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4 sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña; a las 5:35, suspensión temporal en Ciudad Universitaria (Línea 1, hacia Indios Verdes) por un carril obstruido. Líneas 2, 3, 5 y 6 con servicio regular (vía Maya Comunicación)",
+      "estado": "Línea 4 sin servicio en Delegación Cuauhtémoc y México Tenochtitlan por la verbena navideña. San Lázaro sin servicio rumbo al AICM hoy y el lunes 21 desde las 20:00 hasta el cierre, por mantenimiento: abordar en la plataforma Oriente, junto a la TAPO (vía Tele Urban).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Manifestantes en Abraham González (Juárez), Zamora (Condesa) y República de Cuba (Centro); volcadura en Minas y Correntinos; percances en Santa Fe y Luis Barragán. Eje 5 Sur reversible de 18:00 a 21:00 y desfile navideño a las 18:00 de Pino Suárez a Calzada de Tlalpan (vía Maya Comunicación y SinEmbargo).",
+      "estado": "Desfile Navideño Utopías a las 18:00, de la Suprema Corte por Pino Suárez hacia Calzada de Tlalpan; Eje 5 Sur reversible de 18:00 a 21:00; rodadas nocturnas desde Tláhuac (18:15), V. Carranza (19:00) y Parque México (20:00) (vía Maya Comunicación, SinEmbargo e Infobae).",
       "nivel": "warn"
     }
   ],
@@ -75,6 +75,10 @@
     {
       "hora": "18:00",
       "texto": "Gran Desfile Navideño Utopías, de la Suprema Corte al Jardín Flotante Tlallipan (Calzada de Tlalpan)"
+    },
+    {
+      "hora": "18:15",
+      "texto": "Rodada Chirimixquic's Biker de San Bartolo (Tláhuac) hacia Ayapango, Edomex"
     },
     {
       "hora": "19:00",
