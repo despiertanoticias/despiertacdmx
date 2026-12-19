@@ -1,0 +1,18 @@
+{
+  "titulo": "Mistral presenta Nano y Flash 5, sus nuevos modelos abiertos de IA entrenados junto con Nvidia",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-19T06:20",
+  "resumen": "La empresa francesa liberó los pesos de dos modelos preentrenados desde cero en colaboración con Nvidia. Nano cabe en una sola tarjeta H100, mientras que Flash 5 tiene 422 mil millones de parámetros y requiere ocho H100 o equipos equivalentes. Según la compañía, Nano rinde a la par de modelos con muchos más parámetros y Flash 5 se compara con el V4.1 Flash de DeepSeek, en su apuesta por competir con los modelos abiertos chinos.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "TechCrunch",
+      "enlace": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

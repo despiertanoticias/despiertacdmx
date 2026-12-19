@@ -1,14 +1,14 @@
 {
-  "fecha": "Viernes 18 de diciembre de 2026",
-  "actualizado": "18:15 h",
+  "fecha": "Sábado 19 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 9,
-    "max": 25,
-    "min": 10,
-    "texto": "Tarde templada tras una mañana fría (9 °C a las 5:00, SIMAT). El SMN prevé máxima de 23 a 25 °C, cielo medio nublado a nublado y lluvias ligeras aisladas de 0.1 a 5 mm. Para el sábado 19, mínima de 9 a 11 °C, posibles heladas de 0 a 5 °C en zonas altas y rachas de hasta 30 km/h (vía Publimetro y N+).",
-    "aire": "Mala, con riesgo alto para la salud en 10 alcaldías (Azcapotzalco, Cuajimalpa, GAM, V. Carranza, Iztacalco, Iztapalapa, Tláhuac, Tlalpan, Coyoacán y Benito Juárez) al corte de las 14:52 (vía Uno TV)",
-    "aire_estado": "bad",
-    "contingencia": "No. Sin fase de contingencia ambiental activa al corte de la tarde (CAMe, vía Uno TV)",
+    "ahora": 11,
+    "max": 24,
+    "min": 8,
+    "texto": "Mañana fresca (11 °C a las 5:00, SIMAT) y tarde templada. El SMN prevé mínima de 8 a 10 °C, máxima de 22 a 24 °C, cielo medio nublado, lluvias aisladas de 0.1 a 5 mm y viento del sur y sureste de 10 a 25 km/h con rachas de hasta 40 km/h. Para el domingo 20, mínima de 10 a 12 °C y máxima de 22 a 24 °C (vía Uno TV y Maya Comunicación).",
+    "aire": "Buena, con riesgo bajo para la salud en todas las estaciones con datos al corte de las 5:00 (vía Infobae)",
+    "aire_estado": "ok",
+    "contingencia": "No. Sin contingencia ambiental vigente al corte de las 5:00 (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,73 +16,49 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Todas las estaciones abiertas desde las 5:00, incluida Zócalo/Tenochtitlan. Al corte de las 6:00, más afluencia en las líneas 3 y B y circulación constante en el resto (vía Infobae y Maya Comunicación). Sigue el operativo Cero Pirotecnia.",
+      "estado": "Opera con normalidad en sus 12 líneas, sin reportes de fallas al inicio del servicio (vía Maya Comunicación). Sigue el operativo de revisión de pirotecnia con perros de la SSC en Metro y microbuses hasta el 6 de enero.",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4 sin servicio en Delegación Cuauhtémoc y México Tenochtitlan por la verbena navideña. San Lázaro sin servicio rumbo al AICM hoy y el lunes 21 desde las 20:00 hasta el cierre, por mantenimiento: abordar en la plataforma Oriente, junto a la TAPO (vía Tele Urban).",
+      "estado": "Línea 7 solo entre Indios Verdes/Hospital Infantil La Villa y La Diana; sin servicio de Chapultepec a Campo Marte ni en la ruta Alameda Tacubaya–París. Línea 4 sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña (vía Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Desfile Navideño Utopías a las 18:00, de la Suprema Corte por Pino Suárez hacia Calzada de Tlalpan; Eje 5 Sur reversible de 18:00 a 21:00; rodadas nocturnas desde Tláhuac (18:15), V. Carranza (19:00) y Parque México (20:00) (vía Maya Comunicación, SinEmbargo e Infobae).",
+      "estado": "Cortes en Reforma desde las 6:15 por la Christmas Run (Torre Mayor a Torre BBVA); Paseo Nocturno Navideño en bici de 18:00 a 22:00 de la Fuente de Petróleos al Centro Histórico; Circuito Interior reversible de La Raza a Leibnitz (6:30-9:00) y de Marina Nacional a La Raza (17:00-20:00) (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Azul",
-    "color": "#2563eb",
-    "placas": "Placas terminadas en 9 y 0 (y hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y municipios del Edomex; exentos hologramas 00 y 0, eléctricos e híbridos"
+    "engomado": "Sábado",
+    "color": "#6b7280",
+    "placas": "Tercer sábado del mes: no circulan los autos con holograma 2, los de holograma 1 con placa terminada en 1, 3, 5, 7 o 9 y los foráneos, de 5:00 a 22:00 (vía Uno TV y Maya Comunicación)"
   },
   "marchas": [
     {
-      "hora": "6:30",
-      "texto": "Colectivo La UACM Abraza a las Familias Buscadoras sale del Metro Chabacano rumbo a una búsqueda en el Ajusco"
+      "hora": "6:15",
+      "texto": "Christmas Run en Paseo de la Reforma, de Torre Mayor a Torre BBVA"
     },
     {
-      "hora": "8:00",
-      "texto": "Sección 11 del SNTE (educación inicial y preescolar) en Isabel la Católica 165, Centro, unas 300 personas"
+      "hora": "Mañana",
+      "texto": "Manifestantes cierran Zamora entre Juan Escutia y Fernando Montes de Oca, y República de Cuba en Héroes del 57 (Cuauhtémoc)"
     },
     {
-      "hora": "8:00",
-      "texto": "Colectivo Dignidad Politécnica en el IPN Lázaro Cárdenas (Manuel Carpio y Circuito Interior)"
-    },
-    {
-      "hora": "9:00",
-      "texto": "Conductores de Uber en el Ángel de la Independencia, unas 100 personas; La Tercera Cara de la Moneda Trans en la Secretaría de Gobierno (Zócalo)"
-    },
-    {
-      "hora": "10:00",
-      "texto": "Movimiento Antorchista en la Secretaría de Vivienda (Canela 660, Granjas México)"
-    },
-    {
-      "hora": "12:00",
-      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (Narvarte)"
-    },
-    {
-      "hora": "13:00",
-      "texto": "Vecinos de la colonia Renovación en Eje 5 Sur, Iztapalapa; artesanos otomíes en Diagonal 20 de Noviembre 294"
-    },
-    {
-      "hora": "15:00",
-      "texto": "Madres Ajusco reparten fichas de búsqueda en el Metro Chabacano"
+      "hora": "16:00",
+      "texto": "Madres buscadoras, EZLN, CNTE Sección 9 y OPFVII marchan del Metro Zapata por av. México-Coyoacán a la Casa de los Pueblos Samir Flores (México Coyoacán 343)"
     },
     {
       "hora": "18:00",
-      "texto": "Gran Desfile Navideño Utopías, de la Suprema Corte al Jardín Flotante Tlallipan (Calzada de Tlalpan)"
-    },
-    {
-      "hora": "18:15",
-      "texto": "Rodada Chirimixquic's Biker de San Bartolo (Tláhuac) hacia Ayapango, Edomex"
+      "texto": "Paseo Nocturno Navideño \"Muévete en Bici\" (hasta las 22:00), de la Fuente de Petróleos por Reforma al Centro Histórico"
     },
     {
       "hora": "19:00",
-      "texto": "Rodadas en moto y bici: Parque de los Periodistas Ilustres (V. Carranza) a la GAM; a las 20:00, del Parque México"
+      "texto": "Concierto gratuito de Carlos Vives en el Deportivo Francisco I. Madero, Iztapalapa (Metro Guelatao); festival sonidero desde las 14:00"
     }
   ]
 }
