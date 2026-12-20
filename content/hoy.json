@@ -1,14 +1,14 @@
 {
   "fecha": "Sábado 19 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 11,
     "max": 24,
     "min": 8,
     "texto": "Mañana fresca (11 °C a las 5:00, SIMAT) y tarde templada. El SMN prevé mínima de 8 a 10 °C, máxima de 22 a 24 °C, cielo medio nublado, lluvias aisladas de 0.1 a 5 mm y viento del sur y sureste de 10 a 25 km/h con rachas de hasta 40 km/h. Para el domingo 20, mínima de 10 a 12 °C y máxima de 22 a 24 °C (vía Uno TV y Maya Comunicación).",
-    "aire": "Buena, con riesgo bajo para la salud en todas las estaciones con datos al corte de las 5:00 (vía Infobae)",
-    "aire_estado": "ok",
-    "contingencia": "No. Sin contingencia ambiental vigente al corte de las 5:00 (vía Maya Comunicación)",
+    "aire": "Mala en nueve estaciones de la CDMX (Tlalpan, Benito Juárez, Coyoacán, Cuajimalpa, GAM, Iztacalco, V. Carranza, Álvaro Obregón e Iztapalapa) al corte de las 16:00 del SIMAT (vía La Razón)",
+    "aire_estado": "warn",
+    "contingencia": "No. Sin contingencia ambiental activada al corte de la tarde (vía La Razón)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,14 +16,14 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Opera con normalidad en sus 12 líneas, sin reportes de fallas al inicio del servicio (vía Maya Comunicación). Sigue el operativo de revisión de pirotecnia con perros de la SSC en Metro y microbuses hasta el 6 de enero.",
-      "nivel": "ok"
+      "estado": "Línea B con servicio provisional desde las 16:30 por revisión de vías: solo corre Buenavista–Oceanía y Ciudad Azteca–Múzquiz; cerradas de Deportivo Oceanía a Río de los Remedios (vía La Razón). El resto de la red sin reportes de fallas.",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 7 solo entre Indios Verdes/Hospital Infantil La Villa y La Diana; sin servicio de Chapultepec a Campo Marte ni en la ruta Alameda Tacubaya–París. Línea 4 sin servicio en Alcaldía Cuauhtémoc y México Tenochtitlan por la verbena navideña (vía Maya Comunicación).",
+      "estado": "Corte de las 14:30: Línea 7 con retrasos en toda la ruta; Línea 4 afectada por manifestación entre Museo San Carlos y Archivo General de la Nación; Línea 2 con obstrucción de carril entre Etiopía y Amores; Líneas 1, 3, 5 y 6 regulares (vía Infobae).",
       "nivel": "warn"
     },
     {
@@ -50,11 +50,15 @@
     },
     {
       "hora": "16:00",
-      "texto": "Madres buscadoras, EZLN, CNTE Sección 9 y OPFVII marchan del Metro Zapata por av. México-Coyoacán a la Casa de los Pueblos Samir Flores (México Coyoacán 343)"
+      "texto": "En curso: madres buscadoras, EZLN, CNTE y OPFVII marchan del Metro Zapata por av. México-Coyoacán a la Casa de los Pueblos Samir Flores (México Coyoacán 343)"
     },
     {
       "hora": "18:00",
       "texto": "Paseo Nocturno Navideño \"Muévete en Bici\" (hasta las 22:00), de la Fuente de Petróleos por Reforma al Centro Histórico"
+    },
+    {
+      "hora": "19:25",
+      "texto": "Concierto gratuito de La Castañeda en el escenario del Zócalo (antes, Nunca Jamás a las 18:05)"
     },
     {
       "hora": "19:00",

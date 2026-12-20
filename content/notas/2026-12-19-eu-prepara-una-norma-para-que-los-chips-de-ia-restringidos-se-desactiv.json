@@ -1,0 +1,22 @@
+{
+  "titulo": "EU prepara una norma para que los chips de IA restringidos se desactiven si llegan a China",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-19T18:23",
+  "resumen": "El secretario de Comercio de Estados Unidos, Howard Lutnick, dijo ante el Comité de Banca del Senado que su departamento redacta una regla que obligará a los fabricantes de chips avanzados a incluir software de ubicación capaz de inutilizarlos si son desviados a China. Mencionó directamente a Nvidia y estimó que la norma se conocerá en aproximadamente un mes.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Factioz",
+      "enlace": "https://factioz.com/news/lutnick-tells-senate-panel-commerce-is-drafting-rule-to-disable-export-restricted-chips-if-they-reach-china"
+    },
+    {
+      "medio": "Cryptobriefing",
+      "enlace": "https://cryptobriefing.com/lutnick-rule-remote-kill-switches-ai-chips/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

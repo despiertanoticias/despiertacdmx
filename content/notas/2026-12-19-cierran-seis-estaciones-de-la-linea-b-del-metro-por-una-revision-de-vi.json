@@ -1,0 +1,22 @@
+{
+  "titulo": "Cierran seis estaciones de la Línea B del Metro por una revisión de vías; el servicio corre en dos tramos",
+  "seccion": "ciudad",
+  "fecha": "2026-12-19T18:38",
+  "resumen": "Alrededor de las 16:30 de este sábado, el Metro suspendió el servicio entre Deportivo Oceanía y Río de los Remedios por una revisión en la zona de vías. Quedaron cerradas Deportivo Oceanía, Bosque de Aragón, Villa de Aragón, Nezahualcóyotl, Impulsora y Río de los Remedios. La línea opera de forma provisional de Buenavista a Oceanía y de Ciudad Azteca a Múzquiz. El Metro informó que su personal trabaja para restablecer el servicio completo, sin dar una hora estimada.",
+  "cuerpo": "",
+  "imagen_tema": "metro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Razón",
+      "enlace": "https://www.razon.com.mx/ciudad/2026/12/19/metro-cdmx-cierra-6-estaciones-de-la-linea-b-por-revision-en-vias-ofrece-servicio-provisional/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/20/revision-en-vias-provoca-interrupcion-del-servicio-en-la-linea-b-del-metro-cdmx-estas-son-las-estaciones-afectadas/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
