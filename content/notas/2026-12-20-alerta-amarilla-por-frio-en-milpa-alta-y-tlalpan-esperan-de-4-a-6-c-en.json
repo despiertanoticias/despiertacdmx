@@ -1,0 +1,26 @@
+{
+  "titulo": "Alerta amarilla por frío en Milpa Alta y Tlalpan: esperan de 4 a 6 °C entre las 4:00 y las 8:00",
+  "seccion": "ciudad",
+  "fecha": "2026-12-20T06:39",
+  "resumen": "La Secretaría de Gestión Integral de Riesgos y Protección Civil mantiene la alerta amarilla por bajas temperaturas en Milpa Alta y Tlalpan, donde se esperan de 4 a 6 °C entre las 4:00 y las 8:00 de este domingo. Para el resto de la capital, el SMN prevé mínimas de 9 a 11 °C en el centro, oriente y norte y de 5 a 7 °C en el sur, máxima de 22 a 24 °C y lluvias aisladas de hasta 5 mm. Protección Civil recomienda abrigarse en capas y cubrir nariz y boca al salir.",
+  "cuerpo": "",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Maya Comunicación",
+      "enlace": "https://mayacomunicacion.com.mx/trafico-y-clima-cdmx-esta-noche-19-diciembre-2026/"
+    },
+    {
+      "medio": "TV Azteca",
+      "enlace": "https://www.tvazteca.com/aztecanoticias/saca-la-chamarra-el-frio-golpea-a-la-cdmx-estas-son-las-alcaldias-mas-afectadas-este-domingo-20-de-diciembre-2026/"
+    },
+    {
+      "medio": "Publimetro",
+      "enlace": "https://www.publimetro.com.mx/noticias/2026/12/20/clima-cdmx-regresan-las-lluvias-y-el-frio-este-domingo-20-de-diciembre/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}
