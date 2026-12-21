@@ -1,14 +1,14 @@
 {
   "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
-    "ahora": 11,
-    "max": 24,
-    "min": 9,
-    "texto": "Amanecer frío y tarde templada. El SMN prevé mínima de 9 a 11 °C en el centro, oriente y norte, de 6 a 8 °C en el poniente y de 5 a 7 °C en el sur; máxima de 22 a 24 °C, cielo nublado y lluvias aisladas de 0.1 a 5 mm. Alerta amarilla por frío en Milpa Alta y Tlalpan, con 4 a 6 °C de 4:00 a 8:00 (SGIRPC, vía Maya Comunicación y Publimetro).",
-    "aire": "De aceptable a mala, con riesgo moderado a alto, al corte de las 17:00 del sábado (vía Maya Comunicación). Sin pronóstico publicado para el domingo.",
+    "ahora": 20,
+    "max": 23,
+    "min": 8,
+    "texto": "Tarde templada, con nubes y claros: 20 °C a las 17:00 y sin lluvia prevista; el lunes, mínima de 9 °C y máxima de 22 °C (Meteored). Alerta amarilla por frío para la madrugada del lunes en Álvaro Obregón, Cuajimalpa, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C de 4:00 a 8:00 (SGIRPC, vía Primera Línea y Diario de México).",
+    "aire": "Mala en Gustavo A. Madero, Iztapalapa, Venustiano Carranza y Tláhuac; aceptable en Álvaro Obregón, Benito Juárez, Coyoacán y Tlalpan, según el reporte publicado a las 13:16 del domingo (vía TV Azteca).",
     "aire_estado": "warn",
-    "contingencia": "No. La CAMe no ha activado contingencia ambiental (vía Infobae y Maya Comunicación)",
+    "contingencia": "No hay contingencia ambiental activa (vía TV Azteca)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "La Línea B reabrió el sábado sus seis estaciones cerradas y corre de Buenavista a Ciudad Azteca; el Metro pide prever tiempo extra mientras se regulariza (vía Publimetro). Sin reportes de fallas en el resto de la red al cierre del sábado.",
-      "nivel": "ok"
+      "estado": "Sin reportes de estaciones cerradas al corte de las 16:50. La Línea B tuvo retrasos durante el día tras una revisión en la zona de vías y la Línea 7 se regularizaba después de revisar un tren (vía N+).",
+      "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Cierres temporales de 5:00 a 10:00 en estaciones de las Líneas 1, 4 y 7 por eventos en Reforma y el Centro (vía Maya Comunicación).",
+      "estado": "Línea 4: Alcaldía Cuauhtémoc y México-Tenochtitlán, cerradas hasta el 8 de enero por la romería navideña (vía La Silla Rota). El lunes, San Lázaro no dará servicio hacia el AICM desde las 20:00 (Metrobús).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cortes matutinos en Paseo de la Reforma y sus cruces principales por el desfile del Día del Policía, desde las 8:30 en el Ángel de la Independencia (SSC, vía Maya Comunicación).",
+      "estado": "Prevea carga vehicular cerca del Estadio Banorte por el concierto de las 21:00 y entre el Ángel y la Alameda por una rodada de autos convocada a las 18:00 (vía Infobae).",
       "nivel": "warn"
     }
   ],
@@ -41,16 +41,24 @@
   },
   "marchas": [
     {
-      "hora": "8:30",
-      "texto": "Desfile del Día del Policía en el Ángel de la Independencia, con cortes en Reforma"
+      "hora": "17:00",
+      "texto": "Posada-protesta contra el proyecto Skyline en Calzada de Tlalpan 2169, Coyoacán"
     },
     {
-      "hora": "17:00",
-      "texto": "Función gratuita del Circo Atayde en la Utopía La Soberana, Deportivo Hermanos Galeana (GAM)"
+      "hora": "18:00",
+      "texto": "Rodada navideña de autos del Ángel de la Independencia a la Alameda Central"
     },
     {
       "hora": "19:55",
       "texto": "Concierto gratuito de JotDog en el Zócalo (Luces de Invierno 2026)"
+    },
+    {
+      "hora": "21:00",
+      "texto": "Concierto de Ricardo Arjona en el Estadio Banorte, Coyoacán"
+    },
+    {
+      "hora": "23:00",
+      "texto": "Rodada motociclista desde el Monumento Cabeza de Juárez, Iztapalapa"
     }
   ]
 }
