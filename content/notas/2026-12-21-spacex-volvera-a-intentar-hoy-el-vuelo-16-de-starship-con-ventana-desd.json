@@ -1,0 +1,22 @@
+{
+  "titulo": "SpaceX volverá a intentar hoy el vuelo 16 de Starship, con ventana desde las 15:00",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-21T06:23",
+  "resumen": "La compañía apunta a despegar a las 15:10, hora del centro de Estados Unidos y de la Ciudad de México, dentro de una ventana de 75 minutos en Starbase, Texas. El intento del domingo se canceló por una fuga en el sistema de propelente en tierra. La misión busca atrapar con la torre tanto el propulsor como la nave y desplegar 24 satélites Starlink V3. Si no despega, hay otra oportunidad el martes; después, sería hasta el 4 de enero.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Starlust",
+      "enlace": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
+    },
+    {
+      "medio": "Tesla North",
+      "enlace": "https://teslanorth.com/2026/12/20/spacex-starship-flight-16-monday-scrub/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

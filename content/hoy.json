@@ -1,14 +1,14 @@
 {
-  "fecha": "Domingo 20 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Lunes 21 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 20,
-    "max": 23,
-    "min": 8,
-    "texto": "Tarde templada, con nubes y claros: 20 °C a las 17:00 y sin lluvia prevista; el lunes, mínima de 9 °C y máxima de 22 °C (Meteored). Alerta amarilla por frío para la madrugada del lunes en Álvaro Obregón, Cuajimalpa, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C de 4:00 a 8:00 (SGIRPC, vía Primera Línea y Diario de México).",
-    "aire": "Mala en Gustavo A. Madero, Iztapalapa, Venustiano Carranza y Tláhuac; aceptable en Álvaro Obregón, Benito Juárez, Coyoacán y Tlalpan, según el reporte publicado a las 13:16 del domingo (vía TV Azteca).",
+    "ahora": 13,
+    "max": 25,
+    "min": 9,
+    "texto": "Amanecer frío, 13 °C a las 5:00, y tarde templada sin lluvia: mínima de 9 a 12 °C y máxima de 23 a 25 °C (SMN, vía Infobae). Alerta amarilla por frío de 4:00 a 8:00 en Álvaro Obregón, Cuajimalpa, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C.",
+    "aire": "Mala en el Valle de México por la estación FAR de Nezahualcóyotl; en la CDMX, las estaciones con datos marcan buena o aceptable, según el reporte de las 5:00 (vía Infobae).",
     "aire_estado": "warn",
-    "contingencia": "No hay contingencia ambiental activa (vía TV Azteca)",
+    "contingencia": "No hay contingencia ambiental activa (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,49 +16,49 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Sin reportes de estaciones cerradas al corte de las 16:50. La Línea B tuvo retrasos durante el día tras una revisión en la zona de vías y la Línea 7 se regularizaba después de revisar un tren (vía N+).",
+      "estado": "Abrió a las 5:00 sin cierres ni fallas. Al corte de las 6:00, las líneas 3 y A tenían demanda creciente y posibles esperas más largas (vía Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4: Alcaldía Cuauhtémoc y México-Tenochtitlán, cerradas hasta el 8 de enero por la romería navideña (vía La Silla Rota). El lunes, San Lázaro no dará servicio hacia el AICM desde las 20:00 (Metrobús).",
+      "estado": "San Lázaro no dará servicio hacia el AICM desde las 20:00 por mantenimiento (Metrobús). Línea 4: Alcaldía Cuauhtémoc y México-Tenochtitlán, cerradas hasta el 8 de enero por la romería navideña (vía La Silla Rota).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Prevea carga vehicular cerca del Estadio Banorte por el concierto de las 21:00 y entre el Ángel y la Alameda por una rodada de autos convocada a las 18:00 (vía Infobae).",
+      "estado": "Cierre junto a la alcaldía Cuauhtémoc por la romería y plantones en accesos del Centro, cerca del Zócalo y Pino Suárez. Eje 5 Sur será reversible de 18:00 a 21:00, de Gabriel Mancera a Río Churubusco (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Domingo",
-    "color": "#16a34a",
-    "placas": "No aplica: circulan todos los vehículos en la CDMX y el Edomex (vía Infobae)"
+    "engomado": "Amarillo",
+    "color": "#eab308",
+    "placas": "Placas terminadas en 5 y 6 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Maya Comunicación)"
   },
   "marchas": [
     {
+      "hora": "10:00",
+      "texto": "Concentración contra el Plan General de Desarrollo en el Metro San Antonio Abad"
+    },
+    {
+      "hora": "12:00",
+      "texto": "Campamento solidario con Cuba frente a Palacio Nacional"
+    },
+    {
+      "hora": "12:00",
+      "texto": "Jornada de Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc"
+    },
+    {
+      "hora": "16:00",
+      "texto": "Conferencia contra el Cablebús en San Pedro Atocpan, Milpa Alta"
+    },
+    {
       "hora": "17:00",
-      "texto": "Posada-protesta contra el proyecto Skyline en Calzada de Tlalpan 2169, Coyoacán"
-    },
-    {
-      "hora": "18:00",
-      "texto": "Rodada navideña de autos del Ángel de la Independencia a la Alameda Central"
-    },
-    {
-      "hora": "19:55",
-      "texto": "Concierto gratuito de JotDog en el Zócalo (Luces de Invierno 2026)"
-    },
-    {
-      "hora": "21:00",
-      "texto": "Concierto de Ricardo Arjona en el Estadio Banorte, Coyoacán"
-    },
-    {
-      "hora": "23:00",
-      "texto": "Rodada motociclista desde el Monumento Cabeza de Juárez, Iztapalapa"
+      "texto": "Concentración por presunto despojo de predios en Digna Ochoa y Plácido 56, colonia Doctores"
     }
   ]
 }
