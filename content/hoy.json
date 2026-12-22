@@ -1,14 +1,14 @@
 {
-  "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "18:15 h",
+  "fecha": "Martes 22 de diciembre de 2026",
+  "actualizado": "06:45 h",
   "clima": {
     "ahora": 20,
-    "max": 25,
-    "min": 9,
-    "texto": "20 °C a las 17:00, cielo medio nublado y baja probabilidad de lluvia (SGIRPC). Esta noche bajará a 16–18 °C. Martes 22: mínima de 9 a 11 °C, con posibles heladas en zonas serranas, y máxima de 23 a 25 °C sin lluvia (SMN). Hasta las 18:00 no había alerta por frío para la madrugada (vía Maya Comunicación).",
-    "aire": "Buena en la CDMX y la zona conurbada, con riesgo bajo; aceptable en Cuautitlán Izcalli, según el reporte de las 17:00 del SIMAT (vía Maya Comunicación).",
-    "aire_estado": "ok",
-    "contingencia": "No hay contingencia ambiental activa en el Valle de México (CAMe, vía Maya Comunicación)",
+    "max": 26,
+    "min": 10,
+    "texto": "Mínima de 10 a 12 °C y máxima de 24 a 26 °C, cielo medio nublado y sin lluvia. Viento del suroeste de 20 a 30 km/h con rachas de 40 a 60 km/h; en zonas serranas, de 0 a 5 °C con posibles heladas (SMN, vía Maya Comunicación). La SGIRPC no emitió alerta amarilla por frío para esta madrugada.",
+    "aire": "Buena en la mayor parte de la CDMX y la zona conurbada, según el último corte del SIMAT (vía Maya Comunicación); en algunas zonas del Valle se reporta de aceptable a mala (CAMe, vía Crónica).",
+    "aire_estado": "warn",
+    "contingencia": "No hay contingencia ambiental activa en el Valle de México (CAMe, vía Maya Comunicación y Crónica)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,49 +16,53 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Opera sin averías mayores al corte de las 17:45. Nochebuena: última salida a las 22:30; Navidad: de 7:00 a 24:00 (vía Maya Comunicación y Expansión).",
+      "estado": "Operación regular en toda la red al corte de las 6:00; afluencia en aumento en las líneas 3 y B. Zócalo/Tenochtitlan abierta. Nochebuena: última salida a las 22:30 (vía Maya Comunicación).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Línea 4: sin servicio entre Alcaldía Cuauhtémoc y México-Tenochtitlán por la verbena navideña, y suspensión temporal en Calle 6 por movilizaciones. Línea 1: sin servicio en José María Velasco hacia Indios Verdes (vía Infobae y Maya Comunicación).",
+      "estado": "Las siete líneas operan; la estación De Los Misterios (Línea 7) permanece cerrada (vía Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Choque en Calzada de Tlalpan a la altura de Soria con reducción de carriles. Carga en 20 de Noviembre, Izazaga, Viaducto y Calzada Zaragoza. Carril reversible de Circuito Interior suspendido por vacaciones (vía Maya Comunicación).",
+      "estado": "Carril derecho de avenida Hidalgo cerrado por manifestantes a la altura de Eje Central (alternativa: calle Mina). Percances en Calzada Ignacio Zaragoza (Agua Caliente) y Calzada de Tlalpan (Xotepingo). Se prevé carga en el Centro por Luces de Invierno (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Amarillo",
-    "color": "#eab308",
-    "placas": "Placas terminadas en 5 y 6 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Maya Comunicación)"
+    "engomado": "Rosa",
+    "color": "#ec4899",
+    "placas": "Placas terminadas en 7 y 8 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Maya Comunicación y Crónica)"
   },
   "marchas": [
     {
       "hora": "10:00",
-      "texto": "Concentración contra el Plan General de Desarrollo en el Metro San Antonio Abad"
+      "texto": "Extrabajadores de Ruta 100 frente a la Secretaría de Gobierno, Plaza de la Constitución"
+    },
+    {
+      "hora": "10:00",
+      "texto": "Colectivo Dignidad Politécnica en Eje Central y avenida Juárez"
     },
     {
       "hora": "12:00",
-      "texto": "Campamento solidario con Cuba frente a Palacio Nacional"
+      "texto": "Alianza Nacional de Jubilados en el corporativo de la CFE, Reforma 164"
     },
     {
       "hora": "12:00",
-      "texto": "Jornada de Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc"
+      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc"
     },
     {
-      "hora": "16:00",
-      "texto": "Conferencia contra el Cablebús en San Pedro Atocpan, Milpa Alta"
+      "hora": "12:00",
+      "texto": "Colectivo Mujeres y la Sexta en el Palacio de Bellas Artes"
     },
     {
-      "hora": "17:00",
-      "texto": "Concentración por presunto despojo de predios en Digna Ochoa y Plácido 56, colonia Doctores"
+      "hora": "15:00",
+      "texto": "Movimiento Estudiantil Calix en la UAM Cuajimalpa"
     }
   ]
 }

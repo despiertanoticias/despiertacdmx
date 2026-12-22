@@ -1,0 +1,22 @@
+{
+  "titulo": "Martes templado y con viento: máxima de hasta 26 °C y rachas de 40 a 60 km/h en la capital",
+  "seccion": "ciudad",
+  "fecha": "2026-12-22T06:30",
+  "resumen": "El Servicio Meteorológico Nacional prevé para la Ciudad de México una mínima de 10 a 12 °C y una máxima de 24 a 26 °C, con cielo medio nublado y sin lluvia. El viento soplará del suroeste a 20-30 km/h, con rachas de 40 a 60 km/h. En las zonas serranas la temperatura bajará a entre 0 y 5 °C, con posibles heladas al amanecer. La Secretaría de Gestión Integral de Riesgos no emitió alerta amarilla por frío para esta madrugada.",
+  "cuerpo": "",
+  "imagen_tema": "centro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Maya Comunicación",
+      "enlace": "https://mayacomunicacion.com.mx/trafico-y-clima-cdmx-hoy-22-diciembre-2026/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/pronostico-frio-cdmx-22-diciembre/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
