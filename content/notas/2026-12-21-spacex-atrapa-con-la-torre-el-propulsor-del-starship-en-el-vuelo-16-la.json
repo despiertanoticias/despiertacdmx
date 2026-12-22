@@ -1,0 +1,22 @@
+{
+  "titulo": "SpaceX atrapa con la torre el propulsor del Starship en el vuelo 16; la nave ya está en órbita",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-21T18:36",
+  "resumen": "El Starship despegó este lunes desde Texas en su vuelo 16 de prueba y la torre de lanzamiento atrapó con sus brazos mecánicos al propulsor Super Heavy, la primera captura exitosa de un Super Heavy V3, según Uno TV. Los seis motores de la nave se apagaron unos 8 minutos después del despegue y, tras un encendido de inserción orbital, SpaceX informó que la nave orbita la Tierra. Su regreso a Starbase se espera unas 22.5 horas después del lanzamiento; en el vuelo también desplegará 24 satélites Starlink V3.",
+  "cuerpo": "",
+  "imagen_tema": "texas",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/ciencia-y-tecnologia/uno-menos-starship-recupera-con-exito-el-propulsor-super-heavy-y-va-por-su-siguiente-objetivo/"
+    },
+    {
+      "medio": "El Universal",
+      "enlace": "https://www.eluniversal.com.mx/mundo/starship-de-spacex-supera-primera-fase-de-su-vuelo-16-busca-recuperar-sus-dos-etapas-en-un-solo-lanzamiento/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

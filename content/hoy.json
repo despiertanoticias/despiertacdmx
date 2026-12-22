@@ -1,14 +1,14 @@
 {
   "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:15 h",
   "clima": {
-    "ahora": 13,
+    "ahora": 20,
     "max": 25,
     "min": 9,
-    "texto": "Amanecer frío, 13 °C a las 5:00, y tarde templada sin lluvia: mínima de 9 a 12 °C y máxima de 23 a 25 °C (SMN, vía Infobae). Alerta amarilla por frío de 4:00 a 8:00 en Álvaro Obregón, Cuajimalpa, La Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C.",
-    "aire": "Mala en el Valle de México por la estación FAR de Nezahualcóyotl; en la CDMX, las estaciones con datos marcan buena o aceptable, según el reporte de las 5:00 (vía Infobae).",
-    "aire_estado": "warn",
-    "contingencia": "No hay contingencia ambiental activa (vía Maya Comunicación)",
+    "texto": "20 °C a las 17:00, cielo medio nublado y baja probabilidad de lluvia (SGIRPC). Esta noche bajará a 16–18 °C. Martes 22: mínima de 9 a 11 °C, con posibles heladas en zonas serranas, y máxima de 23 a 25 °C sin lluvia (SMN). Hasta las 18:00 no había alerta por frío para la madrugada (vía Maya Comunicación).",
+    "aire": "Buena en la CDMX y la zona conurbada, con riesgo bajo; aceptable en Cuautitlán Izcalli, según el reporte de las 17:00 del SIMAT (vía Maya Comunicación).",
+    "aire_estado": "ok",
+    "contingencia": "No hay contingencia ambiental activa en el Valle de México (CAMe, vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Abrió a las 5:00 sin cierres ni fallas. Al corte de las 6:00, las líneas 3 y A tenían demanda creciente y posibles esperas más largas (vía Maya Comunicación).",
-      "nivel": "warn"
+      "estado": "Opera sin averías mayores al corte de las 17:45. Nochebuena: última salida a las 22:30; Navidad: de 7:00 a 24:00 (vía Maya Comunicación y Expansión).",
+      "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "San Lázaro no dará servicio hacia el AICM desde las 20:00 por mantenimiento (Metrobús). Línea 4: Alcaldía Cuauhtémoc y México-Tenochtitlán, cerradas hasta el 8 de enero por la romería navideña (vía La Silla Rota).",
+      "estado": "Línea 4: sin servicio entre Alcaldía Cuauhtémoc y México-Tenochtitlán por la verbena navideña, y suspensión temporal en Calle 6 por movilizaciones. Línea 1: sin servicio en José María Velasco hacia Indios Verdes (vía Infobae y Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cierre junto a la alcaldía Cuauhtémoc por la romería y plantones en accesos del Centro, cerca del Zócalo y Pino Suárez. Eje 5 Sur será reversible de 18:00 a 21:00, de Gabriel Mancera a Río Churubusco (vía Maya Comunicación).",
+      "estado": "Choque en Calzada de Tlalpan a la altura de Soria con reducción de carriles. Carga en 20 de Noviembre, Izazaga, Viaducto y Calzada Zaragoza. Carril reversible de Circuito Interior suspendido por vacaciones (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
