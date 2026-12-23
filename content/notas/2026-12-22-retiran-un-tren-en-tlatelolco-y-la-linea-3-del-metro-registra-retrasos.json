@@ -1,0 +1,26 @@
+{
+  "titulo": "Retiran un tren en Tlatelolco y la Línea 3 del Metro registra retrasos de más de 10 minutos",
+  "seccion": "ciudad",
+  "fecha": "2026-12-22T18:23",
+  "resumen": "El Metro retiró un tren para revisión en la estación Tlatelolco de la Línea 3 durante la mañana, lo que provocó un desalojo y alta afluencia en la ruta Universidad–Indios Verdes. A primera hora de la tarde, usuarios reportaban esperas de más de 10 minutos por estación. Al corte de las 18:00, la red operaba de forma habitual, sin cierres reportados.",
+  "cuerpo": "",
+  "imagen_tema": "metro",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "El Gráfico",
+      "enlace": "https://www.elgrafico.mx/al-dia/2026/12/22/metro-cdmx-hoy-desalojan-linea-3-y-esta-detenida-este-es-el-reporte-del-stc/"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/22/que-esta-pasando-en-el-metro-y-metrobus-hoy-22-de-diciembre/"
+    },
+    {
+      "medio": "Maya Comunicación",
+      "enlace": "https://mayacomunicacion.com.mx/trafico-y-clima-cdmx-esta-noche-22-diciembre-2026/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}

@@ -1,14 +1,14 @@
 {
   "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "06:45 h",
+  "actualizado": "18:20 h",
   "clima": {
-    "ahora": 20,
+    "ahora": 23,
     "max": 26,
     "min": 10,
-    "texto": "Mínima de 10 a 12 °C y máxima de 24 a 26 °C, cielo medio nublado y sin lluvia. Viento del suroeste de 20 a 30 km/h con rachas de 40 a 60 km/h; en zonas serranas, de 0 a 5 °C con posibles heladas (SMN, vía Maya Comunicación). La SGIRPC no emitió alerta amarilla por frío para esta madrugada.",
-    "aire": "Buena en la mayor parte de la CDMX y la zona conurbada, según el último corte del SIMAT (vía Maya Comunicación); en algunas zonas del Valle se reporta de aceptable a mala (CAMe, vía Crónica).",
+    "texto": "Al corte de las 17:00, 23 °C, humedad de 34% y viento del sureste de 18 km/h. Para el miércoles 23, el SMN prevé mínima de 10 a 12 °C con bruma al amanecer, máxima de 23 a 25 °C, sin lluvia y rachas de hasta 40 km/h (vía Maya Comunicación y N+).",
+    "aire": "Mala en Gustavo A. Madero, Iztacalco, Coacalco y Nezahualcóyotl, y buena en el resto de la capital, al corte de las 17:00 (vía Maya Comunicación).",
     "aire_estado": "warn",
-    "contingencia": "No hay contingencia ambiental activa en el Valle de México (CAMe, vía Maya Comunicación y Crónica)",
+    "contingencia": "No hay contingencia ambiental activa en el Valle de México y no aplica el Doble Hoy No Circula (CAMe, vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,21 +16,21 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Operación regular en toda la red al corte de las 6:00; afluencia en aumento en las líneas 3 y B. Zócalo/Tenochtitlan abierta. Nochebuena: última salida a las 22:30 (vía Maya Comunicación).",
+      "estado": "Operación habitual al corte de las 18:00, sin cierres reportados. En la mañana se retiró un tren en Tlatelolco y la Línea 3 tuvo retrasos de más de 10 minutos (vía Maya Comunicación, El Gráfico e Infobae).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Las siete líneas operan; la estación De Los Misterios (Línea 7) permanece cerrada (vía Maya Comunicación).",
+      "estado": "Opera de forma habitual al corte de las 18:00. Durante el día, la Línea 4 dejó sin servicio Hidalgo y Bellas Artes por un bloqueo de comerciantes en avenida Hidalgo, y la Línea 7 tuvo afectaciones en De Los Misterios (vía Maya Comunicación e Infobae).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Carril derecho de avenida Hidalgo cerrado por manifestantes a la altura de Eje Central (alternativa: calle Mina). Percances en Calzada Ignacio Zaragoza (Agua Caliente) y Calzada de Tlalpan (Xotepingo). Se prevé carga en el Centro por Luces de Invierno (vía Maya Comunicación).",
+      "estado": "Carga en Circuito Interior de Eje Central a Eje 2 Oriente; carril reversible suspendido por temporada decembrina. Asentamientos en Eje Central y Eje 2 Norte. Cierre cerca de la alcaldía Cuauhtémoc por la romería. Eventos en Arena México (19:30) y Estadio Banorte (20:30, final femenil) (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
