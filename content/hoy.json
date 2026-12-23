@@ -1,11 +1,11 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "18:20 h",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
     "ahora": 23,
-    "max": 26,
+    "max": 25,
     "min": 10,
-    "texto": "Al corte de las 17:00, 23 °C, humedad de 34% y viento del sureste de 18 km/h. Para el miércoles 23, el SMN prevé mínima de 10 a 12 °C con bruma al amanecer, máxima de 23 a 25 °C, sin lluvia y rachas de hasta 40 km/h (vía Maya Comunicación y N+).",
+    "texto": "El SMN prevé para este miércoles mínima de 10 a 12 °C (de 6 a 8 °C en el sur), máxima de 23 a 25 °C, cielo parcialmente nublado y sin lluvia, con viento del sur y rachas de 40 a 50 km/h; hay aviso de bajas temperaturas en el Valle de México. Protección Civil anticipa para Nochebuena y Navidad mínimas de 7 a 10 °C, de 3 a 6 °C en zonas serranas, y lluvias aisladas (vía Ámbito, N+ y Publimetro).",
     "aire": "Mala en Gustavo A. Madero, Iztacalco, Coacalco y Nezahualcóyotl, y buena en el resto de la capital, al corte de las 17:00 (vía Maya Comunicación).",
     "aire_estado": "warn",
     "contingencia": "No hay contingencia ambiental activa en el Valle de México y no aplica el Doble Hoy No Circula (CAMe, vía Maya Comunicación)",
@@ -16,53 +16,49 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Operación habitual al corte de las 18:00, sin cierres reportados. En la mañana se retiró un tren en Tlatelolco y la Línea 3 tuvo retrasos de más de 10 minutos (vía Maya Comunicación, El Gráfico e Infobae).",
+      "estado": "Inició operaciones a las 5:00 con todas sus estaciones abiertas, según el STC. El jueves 24 dará servicio de 5:00 a 23:00 (últimos trenes a las 22:30) y el viernes 25 de 7:00 a 24:00 (vía Infobae y Claro Sports).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Opera de forma habitual al corte de las 18:00. Durante el día, la Línea 4 dejó sin servicio Hidalgo y Bellas Artes por un bloqueo de comerciantes en avenida Hidalgo, y la Línea 7 tuvo afectaciones en De Los Misterios (vía Maya Comunicación e Infobae).",
-      "nivel": "warn"
+      "estado": "Inició servicio a las 4:30. El jueves 24 la última salida desde cada terminal será a las 21:00 y el viernes 25 operará de 5:00 a 0:00 (vía Infobae y Claro Sports).",
+      "nivel": "ok"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Carga en Circuito Interior de Eje Central a Eje 2 Oriente; carril reversible suspendido por temporada decembrina. Asentamientos en Eje Central y Eje 2 Norte. Cierre cerca de la alcaldía Cuauhtémoc por la romería. Eventos en Arena México (19:30) y Estadio Banorte (20:30, final femenil) (vía Maya Comunicación).",
+      "estado": "La SSC prevé afectaciones puntuales en Xoco, la colonia Obrera, Narvarte, Granjas México y el Centro por concentraciones, y aglomeraciones por eventos navideños en el Centro Histórico, el Zócalo, el Monumento a la Revolución, el Palacio de los Deportes, el WTC y el Auditorio Nacional (vía Infobae).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Rosa",
-    "color": "#ec4899",
-    "placas": "Placas terminadas en 7 y 8 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Maya Comunicación y Crónica)"
+    "engomado": "Rojo",
+    "color": "#dc2626",
+    "placas": "Placas terminadas en 3 y 4 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Expansión)"
   },
   "marchas": [
     {
-      "hora": "10:00",
-      "texto": "Extrabajadores de Ruta 100 frente a la Secretaría de Gobierno, Plaza de la Constitución"
+      "hora": "09:00",
+      "texto": "Mercadita feminista en la Plaza de San Martín, San Pedro Atocpan, Milpa Alta"
     },
     {
-      "hora": "10:00",
-      "texto": "Colectivo Dignidad Politécnica en Eje Central y avenida Juárez"
+      "hora": "11:00",
+      "texto": "Anti-Bazar Navideño en Plaza Real Mayorazgo, junto a Torre Mítikah, colonia Xoco"
     },
     {
       "hora": "12:00",
-      "texto": "Alianza Nacional de Jubilados en el corporativo de la CFE, Reforma 164"
+      "texto": "Artesanos de Reforma en Diagonal 20 de Noviembre 294, colonia Obrera"
     },
     {
       "hora": "12:00",
       "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc"
     },
     {
-      "hora": "12:00",
-      "texto": "Colectivo Mujeres y la Sexta en el Palacio de Bellas Artes"
-    },
-    {
-      "hora": "15:00",
-      "texto": "Movimiento Estudiantil Calix en la UAM Cuajimalpa"
+      "hora": "16:00",
+      "texto": "Movimiento Sin Techo frente a la Secretaría de Vivienda, Canela 660, Granjas México"
     }
   ]
 }

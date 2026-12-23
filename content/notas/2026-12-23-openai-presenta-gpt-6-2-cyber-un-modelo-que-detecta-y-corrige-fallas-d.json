@@ -1,0 +1,18 @@
+{
+  "titulo": "OpenAI presenta GPT-6.2 Cyber, un modelo que detecta y corrige fallas de seguridad",
+  "seccion": "tecnologia",
+  "fecha": "2026-12-23T06:20",
+  "resumen": "OpenAI lanzó GPT-6.2 Cyber, actualización del modelo de ciberseguridad que presentó en noviembre dentro de su programa Daybreak. Según la empresa, encuentra vulnerabilidades, propone y prueba parches, y puede analizar programas y firmware sin el código fuente. Estará disponible para ciertos clientes con aprobación previa y por medio de Amazon Bedrock. En una prueba de explotación de una falla conocida, OpenAI reporta 82.7% de éxito, frente a 63.5% de Gemini Titanium y 36.5% de Mythos 5.2.",
+  "cuerpo": "",
+  "imagen_tema": "tech",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Noticias de Bariloche",
+      "enlace": "https://www.noticiasdebariloche.com.ar/openai-presenta-una-ia-capaz-de-encontrar-fallos-de-seguridad-y-corregirlos-por-si-sola/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
