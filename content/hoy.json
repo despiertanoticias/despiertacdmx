@@ -1,14 +1,14 @@
 {
   "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:30 h",
   "clima": {
-    "ahora": 23,
+    "ahora": 22,
     "max": 25,
     "min": 10,
-    "texto": "El SMN prevé para este miércoles mínima de 10 a 12 °C (de 6 a 8 °C en el sur), máxima de 23 a 25 °C, cielo parcialmente nublado y sin lluvia, con viento del sur y rachas de 40 a 50 km/h; hay aviso de bajas temperaturas en el Valle de México. Protección Civil anticipa para Nochebuena y Navidad mínimas de 7 a 10 °C, de 3 a 6 °C en zonas serranas, y lluvias aisladas (vía Ámbito, N+ y Publimetro).",
-    "aire": "Mala en Gustavo A. Madero, Iztacalco, Coacalco y Nezahualcóyotl, y buena en el resto de la capital, al corte de las 17:00 (vía Maya Comunicación).",
-    "aire_estado": "warn",
-    "contingencia": "No hay contingencia ambiental activa en el Valle de México y no aplica el Doble Hoy No Circula (CAMe, vía Maya Comunicación)",
+    "texto": "Al corte de las 17:00, la SGIRPC reportó 22 °C, cielo mayormente nublado, sin lluvia y viento del sur de hasta 14 km/h, sin alertas por frío. Para el jueves 24 se esperan amanecer frío con mínimas de 0 a 5 °C en zonas altas y posibles heladas, algunas lluvias por la tarde y rachas de 40 a 60 km/h, según el SMN y la SGIRPC (vía Maya Comunicación).",
+    "aire": "Buena en la Ciudad de México al corte de las 17:00, según el SIMAT (vía Maya Comunicación).",
+    "aire_estado": "ok",
+    "contingencia": "No hay contingencia ambiental activa en el Valle de México, según la CAMe (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
