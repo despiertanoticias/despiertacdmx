@@ -1,0 +1,22 @@
+{
+  "titulo": "Nochebuena con máxima de 23 °C y lluvias aisladas por la tarde; la calidad del aire es aceptable",
+  "seccion": "ciudad",
+  "fecha": "2026-12-24T06:34",
+  "resumen": "El Servicio Meteorológico Nacional pronostica para este jueves en la capital una mínima de 11 a 13 °C y una máxima de 21 a 23 °C, cielo medio nublado con neblina al amanecer y lluvias ligeras aisladas por la tarde, con rachas de viento de 30 a 50 km/h. No hay alertas activas por la mañana. El Sistema de Monitoreo Atmosférico reportó a las 5:00 calidad del aire aceptable, con partículas PM2.5 como principal contaminante, y no hay contingencia ambiental. Para el viernes 25 se esperan lluvias aisladas.",
+  "cuerpo": "",
+  "imagen_tema": "lluvia",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "Maya Comunicación",
+      "enlace": "https://mayacomunicacion.com.mx/trafico-y-clima-cdmx-hoy-24-diciembre-2026/"
+    },
+    {
+      "medio": "Uno TV",
+      "enlace": "https://www.unotv.com/clima/pronostico-clima-cdmx-nochebuena/"
+    }
+  ],
+  "destacada": false,
+  "autor": "Redacción"
+}
