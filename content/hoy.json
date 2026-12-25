@@ -1,11 +1,11 @@
 {
   "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "06:40 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 22,
     "max": 23,
     "min": 11,
-    "texto": "Para este jueves 24, el SMN pronostica mínima de 11 a 13 °C y máxima de 21 a 23 °C, cielo medio nublado con neblina al amanecer, lluvias ligeras aisladas por la tarde y rachas de 30 a 50 km/h. No hay alertas meteorológicas activas por la mañana, según el SMN y la SGIRPC (vía Maya Comunicación). Para el viernes 25 se esperan lluvias aisladas.",
+    "texto": "La SGIRPC emitió un aviso especial para Nochebuena y Navidad: mínimas de 7 a 10 °C esta noche y al amanecer del viernes, y de 3 a 6 °C con posibles heladas en zonas serranas; lluvias ligeras aisladas desde la tarde del jueves hasta la tarde del viernes, cuando la máxima será de 18 a 20 °C, y rachas de 30 a 45 km/h que podrían acercarse a 50 km/h en las partes altas del sur (vía N+).",
     "aire": "Aceptable en la Ciudad de México al corte de las 5:00, con PM2.5 como principal contaminante y riesgo moderado, según el SIMAT (vía Maya Comunicación).",
     "aire_estado": "warn",
     "contingencia": "No hay contingencia ambiental activa en el Valle de México, según la CAMe (vía Maya Comunicación)",
@@ -16,14 +16,14 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Trenes con avance constante y la estación Zócalo de la Línea 2 abierta. Horario especial de Nochebuena de 5:00 a 23:00, con últimas salidas desde terminales a las 22:30 (vía Maya Comunicación).",
+      "estado": "Horario especial de Nochebuena de 5:00 a 23:00, con últimas salidas desde terminales a las 22:30 (vía Maya Comunicación). El viernes 25 abrirá a las 7:00 y cerrará a las 24:00, con acceso para bicicletas todo el día (vía N+).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "La Línea 4 no da servicio entre Alcaldía Cuauhtémoc y Bellas Artes por una feria navideña y la Ruta Sur solo opera de San Pablo a San Lázaro. La Línea 7 se restableció a las 5:33. Última salida de las siete líneas a las 21:00 (vía Maya Comunicación).",
+      "estado": "Por la tarde, la Línea 4 reportó afectaciones por una manifestación en Plaza de la República y Pino Suárez Sur, y la Línea 7 una obstrucción de carril en De los Misterios; las líneas 1, 2, 3, 5 y 6 operaban con normalidad (vía Infobae). Última salida a las 21:00; el viernes 25 dará servicio de 5:00 a 0:00 (vía Claro Sports).",
       "nivel": "warn"
     },
     {
