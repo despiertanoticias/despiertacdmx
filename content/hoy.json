@@ -1,14 +1,14 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "06:30 h",
   "clima": {
-    "ahora": 22,
-    "max": 23,
-    "min": 11,
-    "texto": "La SGIRPC emitió un aviso especial para Nochebuena y Navidad: mínimas de 7 a 10 °C esta noche y al amanecer del viernes, y de 3 a 6 °C con posibles heladas en zonas serranas; lluvias ligeras aisladas desde la tarde del jueves hasta la tarde del viernes, cuando la máxima será de 18 a 20 °C, y rachas de 30 a 45 km/h que podrían acercarse a 50 km/h en las partes altas del sur (vía N+).",
-    "aire": "Aceptable en la Ciudad de México al corte de las 5:00, con PM2.5 como principal contaminante y riesgo moderado, según el SIMAT (vía Maya Comunicación).",
-    "aire_estado": "warn",
-    "contingencia": "No hay contingencia ambiental activa en el Valle de México, según la CAMe (vía Maya Comunicación)",
+    "ahora": 9,
+    "max": 22,
+    "min": 8,
+    "texto": "Alerta amarilla por frío de 1:00 a 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C. Mínima de 8 a 10 °C y máxima de 20 a 22 °C por la tarde, con lluvias aisladas y rachas del norte de 30 a 50 km/h. El sábado, sin lluvia y máxima de 22 a 24 °C (vía Maya Comunicación).",
+    "aire": "Mala, con riesgo alto, en siete alcaldías (Benito Juárez, Coyoacán, Cuauhtémoc, GAM, Iztacalco, Tláhuac y Venustiano Carranza) al corte de las 5:00 por PM2.5, PM10 y SO2, según el SIMAT (vía Maya Comunicación).",
+    "aire_estado": "bad",
+    "contingencia": "La CAMe no ha activado ninguna fase de contingencia ambiental (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
   "transporte": [
@@ -16,33 +16,37 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Horario especial de Nochebuena de 5:00 a 23:00, con últimas salidas desde terminales a las 22:30 (vía Maya Comunicación). El viernes 25 abrirá a las 7:00 y cerrará a las 24:00, con acceso para bicicletas todo el día (vía N+).",
+      "estado": "Horario especial de Navidad de 7:00 a 24:00 en las 12 líneas, sin fallas reportadas antes de la apertura y con acceso para bicicletas (vía Maya Comunicación).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Por la tarde, la Línea 4 reportó afectaciones por una manifestación en Plaza de la República y Pino Suárez Sur, y la Línea 7 una obstrucción de carril en De los Misterios; las líneas 1, 2, 3, 5 y 6 operaban con normalidad (vía Infobae). Última salida a las 21:00; el viernes 25 dará servicio de 5:00 a 0:00 (vía Claro Sports).",
+      "estado": "Servicio de 5:00 a 24:00. Al corte de las 5:35, Línea 4 sin servicio de Buenavista a Bellas Artes (ruta norte) por verbena y de Buenavista a Pino Suárez Sur (ruta sur) por movilizaciones; Línea 2 sin parada en CCH Oriente hacia Tepalcates y Línea 7 sin servicio en De los Misterios hacia Campo Marte por obstrucción de carril (vía Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cerrada la calle Zamora entre Juan Escutia y Fernando Montes de Oca por manifestantes, cierre en República de Cuba a la altura de Héroes del 57 y un carril reducido en avenida México-Coyoacán en el puente de Xoco, según la SSC (vía Maya Comunicación). Se espera afluencia en avenida Juárez, la Alameda, Arcos de Belén y el Zócalo por ferias y Luces de Invierno (vía Infobae).",
+      "estado": "Cerrada la avenida Hidalgo entre Reforma y Eje Central y laterales de Reforma por romería; laterales de Fray Servando cerrados de Congreso de la Unión a Cucurpe por verbena; cierre total en Calzada Minas de Arena por obras y un carril menos en México-Coyoacán en el puente de Xoco (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Verde",
-    "color": "#16a34a",
-    "placas": "Placas terminadas en 1 y 2 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex (vía Maya Comunicación)"
+    "engomado": "Azul",
+    "color": "#2563eb",
+    "placas": "Placas terminadas en 9 y 0 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex; exentos hologramas 0 y 00 (vía Maya Comunicación)"
   },
   "marchas": [
     {
       "hora": "12:00",
-      "texto": "Plataforma 4:20 en el Monumento a la Madre (Insurgentes Sur y Villalongín) y en División del Norte y Cuauhtémoc, Narvarte Poniente"
+      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (unas 45 personas)"
+    },
+    {
+      "hora": "20:50",
+      "texto": "Rodada motociclista de la Pemex de La Viga al Parque Lincoln, Polanco (unos 60 motociclistas)"
     }
   ]
 }
