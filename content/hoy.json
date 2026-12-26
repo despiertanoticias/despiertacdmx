@@ -1,13 +1,13 @@
 {
-  "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "18:40 h",
+  "fecha": "Sábado 26 de diciembre de 2026",
+  "actualizado": "06:40 h",
   "clima": {
-    "ahora": 9,
-    "max": 22,
-    "min": 8,
-    "texto": "Tarde templada tras una mañana con alerta amarilla por frío. Para el sábado 26, Protección Civil emitió alerta naranja en Tlalpan (1 a 3 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) en la madrugada y mañana; mínima de 7 a 9 °C y máxima de 22 a 24 °C, sin lluvia (vía N+).",
-    "aire": "Mala, con riesgo alto, en siete alcaldías (Benito Juárez, Coyoacán, Cuauhtémoc, GAM, Iztacalco, Tláhuac y Venustiano Carranza) al corte de las 5:00 por PM2.5, PM10 y SO2, según el SIMAT (vía Maya Comunicación).",
-    "aire_estado": "bad",
+    "ahora": 10,
+    "max": 23,
+    "min": 11,
+    "texto": "Mañana fría con alerta naranja en Tlalpan (1 a 3 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) de 2:00 a 8:00. Tarde templada con máxima de 21 a 23 °C, sin lluvia y rachas de 30 a 50 km/h. El domingo, mínima de 5 a 7 °C y máxima de 19 a 21 °C (SMN y SGIRPC, vía Maya Comunicación). Temperatura actual: promedio de la red SIMAT a las 5:00.",
+    "aire": "Buena en Tlalpan, Benito Juárez, Cuauhtémoc, Miguel Hidalgo, Álvaro Obregón, Iztapalapa y Tláhuac; aceptable en GAM, Venustiano Carranza, Coyoacán (PM2.5) e Iztacalco (SO2), al corte de las 5:00 del SIMAT. En el Edomex, mala en Nezahualcóyotl por PM2.5 (vía Maya Comunicación).",
+    "aire_estado": "ok",
     "contingencia": "La CAMe no ha activado ninguna fase de contingencia ambiental (vía Maya Comunicación)",
     "contingencia_estado": "ok"
   },
@@ -16,37 +16,33 @@
       "nombre": "Metro",
       "icono": "M",
       "color": "#f37021",
-      "estado": "Horario especial de Navidad de 7:00 a 24:00 en las 12 líneas, sin fallas reportadas antes de la apertura y con acceso para bicicletas (vía Maya Comunicación).",
+      "estado": "Las 12 líneas operan con normalidad desde las 6:00, sin reportes de fallas, retrasos extraordinarios ni cierres de estaciones (vía Maya Comunicación).",
       "nivel": "ok"
     },
     {
       "nombre": "Metrobús",
       "icono": "MB",
       "color": "#b9272b",
-      "estado": "Servicio de 5:00 a 24:00. Al corte de las 5:35, Línea 4 sin servicio de Buenavista a Bellas Artes (ruta norte) por verbena y de Buenavista a Pino Suárez Sur (ruta sur) por movilizaciones; Línea 2 sin parada en CCH Oriente hacia Tepalcates y Línea 7 sin servicio en De los Misterios hacia Campo Marte por obstrucción de carril (vía Maya Comunicación).",
+      "estado": "Línea 4, ruta norte, solo de Teatro Blanquita hacia San Lázaro, Pantitlán y Alameda Oriente, sin servicio de Buenavista a Bellas Artes por la verbena navideña (aviso de las 4:52). El resto de las líneas opera con normalidad (vía Maya Comunicación).",
       "nivel": "warn"
     },
     {
       "nombre": "Vialidades",
       "icono": "V",
       "color": "#6b7280",
-      "estado": "Cerrada la avenida Hidalgo entre Reforma y Eje Central y laterales de Reforma por romería; laterales de Fray Servando cerrados de Congreso de la Unión a Cucurpe por verbena; cierre total en Calzada Minas de Arena por obras y un carril menos en México-Coyoacán en el puente de Xoco (vía Maya Comunicación).",
+      "estado": "Cierre total por manifestantes en República de Cuba y Héroes del 57, Centro (alternativa: Tacuba), y en Zamora entre Juan Escutia y Fernando Montes de Oca, Condesa (alternativas: Circuito Interior y Mazatlán). Por obras, cierre total en Calzada Minas de Arena y un carril menos en México-Coyoacán en el puente de Xoco (vía Maya Comunicación).",
       "nivel": "warn"
     }
   ],
   "hoy_no_circula": {
-    "engomado": "Azul",
-    "color": "#2563eb",
-    "placas": "Placas terminadas en 9 y 0 (hologramas 1 y 2), de 5:00 a 22:00 en la CDMX y el Edomex; exentos hologramas 0 y 00 (vía Maya Comunicación)"
+    "engomado": "Sábado",
+    "color": "#6b7280",
+    "placas": "Descansan los holograma 1 con terminación par (0, 2, 4, 6 y 8), todos los holograma 2 y las placas foráneas, de 5:00 a 22:00; exentos hologramas 0 y 00 (vía Maya Comunicación)"
   },
   "marchas": [
     {
-      "hora": "12:00",
-      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (unas 45 personas), única concentración en la agenda de la SSC"
-    },
-    {
-      "hora": "20:50",
-      "texto": "Rodada motociclista de la Pemex de La Viga al Parque Lincoln, Polanco (unos 60 motociclistas)"
+      "hora": "06:10",
+      "texto": "Al corte de la mañana, manifestantes mantenían cerradas República de Cuba (Centro) y la calle Zamora (Condesa); la agenda completa de la SSC aún no estaba publicada (vía Maya Comunicación)"
     }
   ]
 }
