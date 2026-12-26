@@ -1,0 +1,22 @@
+{
+  "titulo": "Un microsismo de magnitud 2.1 se registra en la capital la mañana de Navidad; no hay daños",
+  "seccion": "ciudad",
+  "fecha": "2026-12-25T18:37",
+  "resumen": "El Servicio Sismológico Nacional reportó un microsismo de magnitud 2.1 a las 9:23 de este viernes, con profundidad preliminar de 1.6 kilómetros. La Jornada, con datos del SASSLA, ubicó el epicentro en la Tercera Sección del Bosque de Chapultepec, en Miguel Hidalgo, mientras que otros reportes lo situaron en Álvaro Obregón. El SASSLA indicó que su sistema no emitió alerta; el C5 activó sus protocolos de revisión con cámaras y no se informaron daños ni lesionados.",
+  "cuerpo": "",
+  "imagen_tema": "angel",
+  "imagen": "",
+  "credito": "",
+  "fuentes": [
+    {
+      "medio": "La Jornada",
+      "enlace": "https://www.jornada.com.mx/noticia/2026/12/25/capital/microsismo-en-cdmx-hoy-25-de-diciembre-magnitud-y-donde-fue-el-epicentro"
+    },
+    {
+      "medio": "Infobae",
+      "enlace": "https://www.infobae.com/mexico/2026/12/25/captan-momento-del-microsismo-de-magnitud-21-en-alvaro-obregon/"
+    }
+  ],
+  "destacada": true,
+  "autor": "Redacción"
+}

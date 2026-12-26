@@ -1,11 +1,11 @@
 {
   "fecha": "Viernes 25 de diciembre de 2026",
-  "actualizado": "06:30 h",
+  "actualizado": "18:40 h",
   "clima": {
     "ahora": 9,
     "max": 22,
     "min": 8,
-    "texto": "Alerta amarilla por frío de 1:00 a 8:00 en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta, Tlalpan y Xochimilco, con 4 a 6 °C. Mínima de 8 a 10 °C y máxima de 20 a 22 °C por la tarde, con lluvias aisladas y rachas del norte de 30 a 50 km/h. El sábado, sin lluvia y máxima de 22 a 24 °C (vía Maya Comunicación).",
+    "texto": "Tarde templada tras una mañana con alerta amarilla por frío. Para el sábado 26, Protección Civil emitió alerta naranja en Tlalpan (1 a 3 °C) y amarilla en Álvaro Obregón, Cuajimalpa, Magdalena Contreras, Milpa Alta y Xochimilco (4 a 6 °C) en la madrugada y mañana; mínima de 7 a 9 °C y máxima de 22 a 24 °C, sin lluvia (vía N+).",
     "aire": "Mala, con riesgo alto, en siete alcaldías (Benito Juárez, Coyoacán, Cuauhtémoc, GAM, Iztacalco, Tláhuac y Venustiano Carranza) al corte de las 5:00 por PM2.5, PM10 y SO2, según el SIMAT (vía Maya Comunicación).",
     "aire_estado": "bad",
     "contingencia": "La CAMe no ha activado ninguna fase de contingencia ambiental (vía Maya Comunicación)",
@@ -42,7 +42,7 @@
   "marchas": [
     {
       "hora": "12:00",
-      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (unas 45 personas)"
+      "texto": "Plataforma 4:20 en el Monumento a la Madre y en División del Norte y Cuauhtémoc (unas 45 personas), única concentración en la agenda de la SSC"
     },
     {
       "hora": "20:50",
